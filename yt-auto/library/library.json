@@ -9503,6 +9503,209 @@
    },
    "source": "learned",
    "added": "2026-12-02"
+  },
+  "exhaust_pipe": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "circle",
+      "c": [
+       86.0,
+       38.0
+      ],
+      "r": 5.0,
+      "fill": "#A9CCE3",
+      "stroke": "#2C3E50",
+      "w": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       75.0,
+       29.0
+      ],
+      "r": 7.0,
+      "fill": "#AED6F1",
+      "stroke": "#2C3E50",
+      "w": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       88.0,
+       22.0
+      ],
+      "r": 10.0,
+      "fill": "#D6EAF8",
+      "stroke": "#2C3E50",
+      "w": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       75.0,
+       17.0
+      ],
+      "r": 6.0,
+      "fill": "#EBF5FB",
+      "stroke": "#2C3E50",
+      "w": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       86.0,
+       19.0
+      ],
+      "r": 3.0,
+      "fill": "#FFFFFF",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       8.0,
+       51.0,
+       18.0,
+       10.0
+      ],
+      "radius": 2.0,
+      "fill": "#95A5A6",
+      "stroke": "#2C3E50",
+      "w": 3.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       60.0,
+       51.0,
+       18.0,
+       10.0
+      ],
+      "radius": 2.0,
+      "fill": "#95A5A6",
+      "stroke": "#2C3E50",
+      "w": 3.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       22.0,
+       43.0,
+       40.0,
+       26.0
+      ],
+      "radius": 6.0,
+      "fill": "#BDC3C7",
+      "stroke": "#2C3E50",
+      "w": 3.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       32.0,
+       43.0,
+       4.0,
+       26.0
+      ],
+      "radius": 0,
+      "fill": "#7F8C8D",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       48.0,
+       43.0,
+       4.0,
+       26.0
+      ],
+      "radius": 0,
+      "fill": "#7F8C8D",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       26.0,
+       46.0,
+       32.0,
+       3.0
+      ],
+      "radius": 1.5,
+      "fill": "#FFFFFF",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       74.0,
+       48.0,
+       14.0,
+       16.0
+      ],
+      "radius": 3.0,
+      "fill": "#E0E0E0",
+      "stroke": "#2C3E50",
+      "w": 3.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       75.0,
+       50.0,
+       11.0,
+       2.0
+      ],
+      "radius": 1.0,
+      "fill": "#FFFFFF",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       88.0,
+       56.0
+      ],
+      "rx": 2.5,
+      "ry": 7.0,
+      "fill": "#2C3E50",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        12.0,
+        68.0
+       ],
+       [
+        22.0,
+        68.0
+       ]
+      ],
+      "stroke": "#BDC3C7",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        26.0,
+        73.0
+       ],
+       [
+        40.0,
+        73.0
+       ]
+      ],
+      "stroke": "#BDC3C7",
+      "w": 2.0
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-03"
   }
  },
  "examples": [
@@ -9753,13 +9956,13 @@
   "anchor": 1,
   "chain": 1,
   "propeller": 1,
-  "glass_layer": 45,
-  "stylus_pen": 45,
-  "glass_panel": 45,
-  "transparent_layer": 45,
-  "sponge": 45,
-  "grid_paper": 45,
-  "winter_glove": 45,
+  "glass_layer": 55,
+  "stylus_pen": 55,
+  "glass_panel": 55,
+  "transparent_layer": 55,
+  "sponge": 55,
+  "grid_paper": 55,
+  "winter_glove": 55,
   "hand": 1,
   "glass_cutter": 1,
   "glass_sheet": 1,
@@ -9774,23 +9977,28 @@
   "cow": 1,
   "curd_pot": 1,
   "wooden_churner": 1,
-  "fire": 31,
+  "fire": 41,
   "butter_block": 1,
   "ghee_spoon": 1,
-  "hatchback": 40,
-  "muscle_car": 40,
-  "turbocharger": 120,
-  "oxygen": 40,
-  "exhaust_gas": 100,
-  "fan": 40,
-  "turbine": 35,
-  "compressor_fan": 35,
-  "air": 35,
-  "suitcase": 35,
-  "turbine_wheel": 40,
-  "compressor_wheel": 20,
-  "air_molecules": 15,
-  "smooth_tyre": 45
+  "hatchback": 50,
+  "muscle_car": 50,
+  "turbocharger": 150,
+  "oxygen": 50,
+  "exhaust_gas": 140,
+  "fan": 50,
+  "turbine": 45,
+  "compressor_fan": 45,
+  "air": 45,
+  "suitcase": 45,
+  "turbine_wheel": 60,
+  "compressor_wheel": 30,
+  "air_molecules": 25,
+  "smooth_tyre": 75,
+  "fuel": 30,
+  "cylinder": 10,
+  "pressure": 10,
+  "washing_machine": 10,
+  "shirt": 10
  },
  "attempts": {
   "microscope": 3,
