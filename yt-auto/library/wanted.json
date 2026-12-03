@@ -26,5 +26,8 @@
  "cylinder": 1,
  "pressure": 1,
  "washing_machine": 1,
- "shirt": 1
+ "shirt": 1,
+ "exhaust_pipe": 1,
+ "crankshaft": 1,
+ "oil_can": 1
 }
