@@ -159,7 +159,7 @@ def _providers():
             # each model is tried with every key: a limited key is skipped, the next key answers
             out.append((f"gemini:{m}", lambda p, m=m: _gemini_any_key(p, m)))
     if os.getenv("GROQ_API_KEY"):
-        for m in os.getenv("GROQ_MODELS", "llama-3.3-70b-versatile").split(","):
+       for m in os.getenv("GROQ_MODELS", "openai/gpt-oss-120b,qwen/qwen3.6-27b").split(","):
             m = m.strip()
             if m:
                 out.append((f"groq:{m}", lambda p, m=m: _groq(p, m)))
