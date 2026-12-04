@@ -25,9 +25,13 @@
  "fuel": 3,
  "cylinder": 1,
  "pressure": 1,
- "washing_machine": 1,
+ "washing_machine": 2,
  "shirt": 1,
  "exhaust_pipe": 1,
  "crankshaft": 1,
- "oil_can": 1
+ "oil_can": 1,
+ "wheel_rim": 2,
+ "weight_scale": 1,
+ "clothes": 1,
+ "balance_weight": 2
 }
