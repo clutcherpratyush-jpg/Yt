@@ -918,5 +918,27 @@
    "why_different": "Focuses on a verified, self-contained explanation rather than repeating trending clickbait titles.",
    "avoid_patterns": []
   }
+ },
+ "500d0750351735fc": {
+  "ts": 1796445348.200598,
+  "date": "2026-12-05",
+  "niche": "Cartoon",
+  "main_topic": "Motu patlu",
+  "sub_topic": "His cycle",
+  "category_type": "Story",
+  "format_kind": "short",
+  "category_top": [],
+  "topic_top": [],
+  "winners": [],
+  "weak": [],
+  "synthesis": {
+   "category_themes": [],
+   "youtube_ideas": [],
+   "viewer_questions": [],
+   "chosen_topic": "His cycle",
+   "unique_angle": "Fresh Story angle on Motu patlu: focus on the overlooked cause-and-effect or common misconception in His cycle.",
+   "why_different": "Focuses on a verified, self-contained explanation rather than repeating trending clickbait titles.",
+   "avoid_patterns": []
+  }
  }
 }
