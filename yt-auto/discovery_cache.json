@@ -940,5 +940,27 @@
    "why_different": "Focuses on a verified, self-contained explanation rather than repeating trending clickbait titles.",
    "avoid_patterns": []
   }
+ },
+ "9b991996ef19b27e": {
+  "ts": 1796456535.742003,
+  "date": "2026-12-05",
+  "niche": "Gaming",
+  "main_topic": "Roblox horror story",
+  "sub_topic": "The player in the house",
+  "category_type": "Story",
+  "format_kind": "short",
+  "category_top": [],
+  "topic_top": [],
+  "winners": [],
+  "weak": [],
+  "synthesis": {
+   "category_themes": [],
+   "youtube_ideas": [],
+   "viewer_questions": [],
+   "chosen_topic": "The player in the house",
+   "unique_angle": "Fresh Story angle on Roblox horror story: focus on the overlooked cause-and-effect or common misconception in The player in the house.",
+   "why_different": "Focuses on a verified, self-contained explanation rather than repeating trending clickbait titles.",
+   "avoid_patterns": []
+  }
  }
 }
