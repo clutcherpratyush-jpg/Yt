@@ -18,8 +18,11 @@ from pathlib import Path
 import requests
 
 import config
+import discover
+import focus
 import keys
 import llm
+import niche
 
 PROFILE = Path(__file__).with_name("style_profile.json")
 KEEP = 6                 # rolling number of learned trend profiles
@@ -61,10 +64,10 @@ def _search_ids(key, q, since):
     return [i["id"]["videoId"] for i in r.json().get("items", [])]
 
 
-def find_trending(key):
+def find_trending(key, queries=None):
     """Short search phrases work far better than the long NICHE sentence (that one found nothing)."""
     since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    queries = getattr(config, "TREND_QUERIES", None) or [str(getattr(config, "NICHE", "science"))[:40]]
+    queries = queries or getattr(config, "TREND_QUERIES", None) or [str(getattr(config, "NICHE", "science"))[:40]]
     ids = []
     for q in queries:
         try:
@@ -89,15 +92,22 @@ def find_trending(key):
     return [vid for _, vid in scored[:PICK]]
 
 
-def analyse(video_id):
+def analyse(video_id=None, prompt=None, path=None):
     """Asks Gemini to watch the public Short by URL. Watching a video is the most expensive thing the free quota does, so:
     low video resolution, and at the first 'limit reached' this STOPS (the daily video needs that quota more than this does)."""
     last = None
+    if path:                                                 # a local video (e.g. a reel you saved): sent inline, so keep it small
+        import base64
+        raw = Path(path).read_bytes()
+        if len(raw) > 18 * 1024 * 1024:
+            raise RuntimeError(f"{Path(path).name} is over 18 MB - trim it to its first 60-90 seconds")
+        part = {"inline_data": {"mime_type": "video/mp4", "data": base64.b64encode(raw).decode()}}
+    else:
+        part = {"file_data": {"file_uri": f"https://www.youtube.com/watch?v={video_id}"}}
     models = (llm._auto_pick(llm._gemini_available_models()) or ["gemini-3.5-flash"])[:2]
     for model in models:
         body = {"contents": [{"parts": [
-            {"file_data": {"file_uri": f"https://www.youtube.com/watch?v={video_id}"}},
-            {"text": PROMPT}]}],
+            part, {"text": prompt or PROMPT}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2,
                                  "mediaResolution": "MEDIA_RESOLUTION_LOW"}}
         key = keys.first()
@@ -124,7 +134,7 @@ def _num(v, lo, hi, default):
         return default
 
 
-def to_profile(d):
+def to_profile(d, mode="general"):
     """Gemini's description -> the same 'style' knobs style_analyzer.derive() makes."""
     shot = _num(d.get("avg_shot_seconds"), 1.0, 6.0, 3.0)
     zoom = {"none": 0.05, "subtle": 0.07, "strong": 0.11}.get(d.get("punch_in"), 0.08)
@@ -141,6 +151,7 @@ def to_profile(d):
             caption_highlight=cap, caption_y=cy if cap else None),
         visual_types=[str(x)[:40] for x in (d.get("visual_types") or [])][:6],
         notes=str(d.get("notes", ""))[:300],
+        mode=mode,
         learned=dt.date.today().isoformat())
 
 
@@ -150,18 +161,24 @@ def main():
         print("[trend] YOUTUBE_API_KEY / GEMINI_API_KEY not set - keeping existing style profile")
         return 0
     try:
+        prof = niche.active_from_env()
+        mode = "ramayana" if prof.get("is_ramayana") else prof.get("key", "general")
         data = json.loads(PROFILE.read_text(encoding="utf-8")) if PROFILE.exists() else {"profiles": {}}
         profs = data.setdefault("profiles", {})
-        newest = max((p.get("learned", "") for k, p in profs.items() if k.startswith("trend_")), default="")
+        newest = max((p.get("learned", "") for k, p in profs.items() if k.startswith("trend_") and p.get("mode") == mode), default="")
         if newest and (dt.date.today() - dt.date.fromisoformat(newest)).days < REFRESH_DAYS:
-            print(f"[trend] style was learned on {newest} (refreshes every {REFRESH_DAYS} days) - skipping, saving the free quota")
+            print(f"[trend] style for '{mode}' was learned on {newest} (refreshes every {REFRESH_DAYS} days) - skipping, saving the free quota")
             return 0
-        ids = find_trending(ykey)
-        print(f"[trend] trending Shorts picked: {ids}")
+        cached_disc = discover.cached_for(prof, os.getenv("BRIEF_CATEGORY", ""), "short")
+        if cached_disc and cached_disc.get("winners"):
+            ids = [w["id"] for w in cached_disc["winners"][:PICK]]
+        else:
+            ids = find_trending(ykey, prof.get("yt_queries") or None)
+        print(f"[trend] trending Shorts picked for '{mode}': {ids}")
         got = 0
         for vid in ids:
             try:
-                p = to_profile(analyse(vid))
+                p = to_profile(analyse(vid), mode=mode)
                 profs[f"trend_{vid}"] = p
                 got += 1
                 print(f"[trend] {vid}: shot {p['style']['shot_len']}s, zoom {p['style']['zoom']}, {p['visual_types']}")

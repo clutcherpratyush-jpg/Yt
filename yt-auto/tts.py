@@ -1,5 +1,6 @@
 import asyncio
 import json
+import pathlib
 import subprocess
 import time
 
@@ -27,9 +28,61 @@ def _remap(words, shown):
         out.append({"t": t0, "d": max(0.12, t1 - t0) * 0.95, "w": tok})
     return out
 
+_KPIPE = None
 
-def synth(text: str, out_path: str, dry_run: bool = False, rate: str | None = None,
-          speech: str | None = None, pitch: str | None = None) -> str:
+
+def _kokoro_synth(text: str, out_path: str, rate: str | None):
+    """Free, natural English voice (Kokoro-82M, runs on the CPU). Writes out_path + the per-word timings.
+    Raises on any problem so the caller can fall back to edge-tts."""
+    global _KPIPE
+    import numpy as np
+    import soundfile as sf
+    from kokoro import KPipeline
+
+    if _KPIPE is None:
+        _KPIPE = KPipeline(lang_code=getattr(config, "KOKORO_LANG", "a"))
+    try:
+        speed = 1 + float((rate or config.VOICE_RATE).replace("%", "").replace("+", "")) / 100
+    except ValueError:
+        speed = 1.0
+    speed = max(0.7, min(1.3, speed * getattr(config, "KOKORO_SPEED", 1.0)))
+    sr = 24000
+    audio, words, t0 = [], [], 0.0
+    for res in _KPIPE(text.strip(), voice=config.KOKORO_VOICE, speed=speed):
+        a = res.audio
+        if a is None:
+            continue
+        a = np.asarray(a, dtype="float32")
+        dur = len(a) / sr
+        chunk_words = (res.graphemes or "").split()
+        toks = [t for t in (getattr(res, "tokens", None) or [])
+                if any(c.isalnum() for c in (t.text or "")) and getattr(t, "start_ts", None) is not None
+                and getattr(t, "end_ts", None) is not None]
+        if chunk_words and len(toks) == len(chunk_words):          # exact per-word times from the model
+            for w, t in zip(chunk_words, toks):
+                words.append({"t": t0 + t.start_ts, "d": max(0.08, t.end_ts - t.start_ts), "w": w})
+        elif chunk_words:                                          # spread over the chunk by word length
+            total = sum(len(w) + 1 for w in chunk_words)
+            pos = t0
+            for w in chunk_words:
+                d = dur * (len(w) + 1) / total
+                words.append({"t": pos, "d": d * 0.9, "w": w})
+                pos += d
+        audio.append(a)
+        t0 += dur
+    if not audio:
+        raise RuntimeError("kokoro produced no audio")
+    wav = str(out_path) + ".tmp.wav"
+    sf.write(wav, np.concatenate(audio), sr)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ar", "24000", "-ac", "1",
+                    "-b:a", "96k", str(out_path)], check=True)
+    pathlib.Path(wav).unlink(missing_ok=True)
+    with open(words_path(out_path), "w", encoding="utf-8") as f:
+        json.dump(words, f)
+
+
+def _synth(text: str, out_path: str, dry_run: bool = False, rate: str | None = None,
+           speech: str | None = None, pitch: str | None = None) -> str:
     """Writes the voiceover to out_path and the per-word timings to out_path + '.words.json'
     (used for the highlighted captions and the cuts).
     text   = what is shown (Roman letters, used for captions and the animation triggers)
@@ -50,6 +103,14 @@ def synth(text: str, out_path: str, dry_run: bool = False, rate: str | None = No
         return out_path
 
     import edge_tts
+
+    if (getattr(config, "TTS_ENGINE", "edge") == "kokoro"
+            and str(getattr(config, "LANGUAGE", "")).lower() == "english"):
+        try:
+            _kokoro_synth(text, out_path, rate)
+            return out_path
+        except Exception as e:  # noqa: BLE001
+            print(f"[tts] Kokoro failed ({str(e)[:200]}); using the edge-tts voice instead")
 
     async def _go_timed():
         kw = {"rate": rate or config.VOICE_RATE}
@@ -88,3 +149,28 @@ def synth(text: str, out_path: str, dry_run: bool = False, rate: str | None = No
             last = e
             time.sleep(4)
     raise RuntimeError(f"edge-tts failed: {last}")
+
+
+# Studio colour for the voice (warm low end, slightly softer top, a touch of room) so the narration sounds like a
+# storyteller in a hall rather than a bare TTS voice. Timings are unchanged. Skipped if ffmpeg fails.
+_FX = ("highpass=f=70,equalizer=f=140:width_type=q:width=1:g=3,equalizer=f=3500:width_type=q:width=1.2:g=-2,"
+       "aecho=0.8:0.3:80:0.16,loudnorm=I=-16:TP=-1.5:LRA=9")
+
+
+def _voice_fx(path: str):
+    tmp = str(path) + ".fx.mp3"
+    try:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-af", _FX, "-ar", "24000",
+                        "-ac", "1", "-b:a", "96k", tmp], check=True)
+        pathlib.Path(tmp).replace(path)
+    except Exception as e:  # noqa: BLE001
+        print(f"[tts] voice fx skipped: {str(e)[:120]}")
+        pathlib.Path(tmp).unlink(missing_ok=True)
+
+
+def synth(text: str, out_path: str, dry_run: bool = False, rate: str | None = None,
+          speech: str | None = None, pitch: str | None = None) -> str:
+    out = _synth(text, out_path, dry_run=dry_run, rate=rate, speech=speech, pitch=pitch)
+    if not dry_run and getattr(config, "VOICE_FX", False):
+        _voice_fx(out)
+    return out

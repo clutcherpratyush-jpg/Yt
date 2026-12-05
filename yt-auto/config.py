@@ -7,7 +7,7 @@ MAKE_SHORT = True                         # a separate 9:16 YouTube Short on its
 # ---- Channel content ----
 NICHE = "how cars, video games, 3D graphics (Blender) and gadgets work"          # what your channel is about
 AUDIENCE = "Indian teens and young adults who love cars, gaming and tech"            # who you are explaining to
-LANGUAGE = "Hinglish"                      # script language
+LANGUAGE = "English"                       # script language ("Hinglish" = Hindi voice, "English" = Kokoro af_heart voice)
 # Long video: ~150 words per minute of narration.  900 words ~ 6 minutes.
 TARGET_WORDS = 900
 SCENES = 12                               # number of scenes in the long video
@@ -18,9 +18,13 @@ SHORT_SCENES = 5
 
 # ---- Voice (edge-tts, free). List all voices:  edge-tts --list-voices ----
 # Free Hindi voices: "hi-IN-SwaraNeural" (female) and "hi-IN-MadhurNeural" (male). Change this ONE line to switch.
-VOICE = "hi-IN-SwaraNeural"
+VOICE = "en-US-AvaMultilingualNeural"   # edge-tts voice, also the backup if Kokoro fails. Hinglish: "hi-IN-SwaraNeural"
+# Main voice for English: Kokoro (free, natural, runs on the GitHub runner CPU). Used only when LANGUAGE = "English".
+TTS_ENGINE = "kokoro"                     # "kokoro" | "edge"
+KOKORO_VOICE = "af_heart"                 # other good ones: af_bella, am_michael, af_nicole
+KOKORO_SPEED = 1.0
 # The voice reads Devanagari (real Hindi spelling) far more naturally than Roman letters; captions stay Roman.
-SPEECH_DEVANAGARI = True
+SPEECH_DEVANAGARI = False                # only for Hinglish with a Hindi voice
 VOICE_RATE = "+0%"                        # e.g. "-5%" slower, "+10%" faster
 SHORT_VOICE_RATE = "+8%"                  # Shorts feel better a little faster
 
@@ -96,3 +100,122 @@ ON_DEMAND_BUDGET_S = 150       # TOTAL seconds a whole video run may spend drawi
 ON_DEMAND_MAX = 4              # at most this many missing objects are drawn during one video run
 # short search phrases for trending Shorts (a long sentence finds nothing)
 TREND_QUERIES = ["cars explained", "gaming explained", "how it works", "blender 3d"]
+
+# =====================================================================================================
+# CONTENT MODE: "auto"     = follows your selected niche, topic, content type and output format (recommended)
+#               "ramayana" = legacy automatic Ramayana rotation when no brief/niche is given
+#               "tech"     = cars / gaming / gadgets explainers
+# =====================================================================================================
+CONTENT_MODE = "auto"
+ACTIVE_NICHE = NICHE
+ACTIVE_PROFILE = {}
+CAPTION_FONT = "DejaVu Sans"
+CAPTION_ACTIVE = "{\\1c&H00141210&\\3c&H0032E2FA&\\3a&H00&}"
+VOICE_PITCH_OFFSET = 0
+VOICE_FX = False
+PUBLISH_TARGETS = {"long": ["youtube"], "short": ["youtube"]}
+INSTAGRAM_PUBLISH = False
+MY_CONTENT_FIRST = True
+MY_CONTENT_BLOCK_CONTRADICTED = True
+RECIPE_REFRESH_DAYS = 2
+RECIPE_PER_FOCUS = 3
+CONTENT_FOCUS = "auto"
+FOCI_ENABLED = ["ramayana", "hanuman", "angad"]
+TREND_REFRESH_DAYS = 3
+STYLE_ONLY_RAMAYANA = False
+
+
+def is_ramayana():
+    """True only when the active profile/mode is explicitly the Ramayana folk-puppet preset."""
+    if isinstance(ACTIVE_PROFILE, dict) and ACTIVE_PROFILE:
+        return bool(ACTIVE_PROFILE.get("is_ramayana"))
+    return CONTENT_MODE == "ramayana"
+
+
+def apply_ramayana_preset():
+    """Apply the folk-puppet Ramayana look, voice and pacing (used only when Ramayana preset is active)."""
+    global NICHE, AUDIENCE, LANGUAGE, TTS_ENGINE, KOKORO_VOICE, VOICE, SPEECH_DEVANAGARI
+    global VOICE_RATE, SHORT_VOICE_RATE, VOICE_PITCH_OFFSET, VOICE_FX
+    global VISUAL_STYLE, BLENDER_3D, BROLL, CAPTION_FONT, CAPTION_ACTIVE
+    global SHORT_WORDS, SHORT_SCENES, TARGET_WORDS, SCENES, MAX_3D_SCENES, MAX_3D_SCENES_SHORT
+    global CATEGORY_ID, DEFAULT_TAGS, SHORT_TAGS, TREND_QUERIES, STYLE_ONLY_RAMAYANA
+
+    NICHE = "Ramayana stories retold as short animated folk-puppet tales: little-known moments, a character's point of view, and the life lessons inside them"
+    AUDIENCE = "Indian youth and families who love mythology, devotion and good storytelling"
+    LANGUAGE = "Hinglish"
+    TTS_ENGINE = "edge"
+    VOICE = "hi-IN-MadhurNeural"
+    SPEECH_DEVANAGARI = True
+    VOICE_RATE = "-6%"
+    SHORT_VOICE_RATE = "-3%"
+    VOICE_PITCH_OFFSET = -4
+    VOICE_FX = True
+    VISUAL_STYLE = "ramayana"
+    BLENDER_3D = False
+    LONG_FORMAT["max_3d"] = 0
+    SHORT_FORMAT["max_3d"] = 0
+    BROLL = False
+    CAPTION_FONT = "DejaVu Serif"
+    CAPTION_ACTIVE = "{\\1c&H00C8DC50&\\3c&H00101010&}"
+    SHORT_FORMAT.update(cap_upper=False, words_per_caption=4)
+    LONG_FORMAT.update(words_per_caption=5)
+    SHORT_WORDS = 190
+    SHORT_SCENES = 14
+    TARGET_WORDS = 900
+    SCENES = 14
+    MAX_3D_SCENES = MAX_3D_SCENES_SHORT = 0
+    CATEGORY_ID = "24"
+    DEFAULT_TAGS = ["ramayan", "ramayana", "ram", "hanuman", "sita", "ravan", "indian mythology", "hindu mythology stories"]
+    SHORT_TAGS = ["shorts", "ramayan", "ramayana", "hanuman", "indianmythology"]
+    TREND_QUERIES = ["ramayan story", "ramayana explained", "hanuman story", "ram sita story", "ravan story"]
+    STYLE_ONLY_RAMAYANA = True
+
+
+def apply_general_preset(profile):
+    """Apply niche-neutral settings for any custom niche/category (Mythology, Cars, Finance, Tech, etc.)."""
+    global VISUAL_STYLE, BLENDER_3D, BROLL, CAPTION_FONT, CAPTION_ACTIVE
+    global VOICE_PITCH_OFFSET, VOICE_FX, STYLE_ONLY_RAMAYANA, SHORT_WORDS, SHORT_SCENES, TARGET_WORDS, SCENES
+    global LANGUAGE, TTS_ENGINE, VOICE, SPEECH_DEVANAGARI, VOICE_RATE, SHORT_VOICE_RATE
+
+    niche_low = str((profile or {}).get("niche", "") + " " + (profile or {}).get("main_topic", "")).lower()
+    is_myth = any(k in niche_low for k in ("myth", "hindu", "shiva", "krishna", "vishnu", "puran", "epic"))
+    VISUAL_STYLE = "studio"
+    BLENDER_3D = False
+    LONG_FORMAT["max_3d"] = 0
+    SHORT_FORMAT["max_3d"] = 0
+    BROLL = bool(__import__("os").getenv("PEXELS_API_KEY", "").strip())
+    CAPTION_FONT = "DejaVu Serif" if is_myth else "DejaVu Sans"
+    CAPTION_ACTIVE = "{\\1c&H00141210&\\3c&H0032E2FA&\\3a&H00&}"
+    STYLE_ONLY_RAMAYANA = False
+    if is_myth:
+        LANGUAGE = "Hinglish"
+        TTS_ENGINE = "edge"
+        VOICE = "hi-IN-MadhurNeural"
+        SPEECH_DEVANAGARI = True
+        VOICE_RATE = "-4%"
+        SHORT_VOICE_RATE = "-2%"
+        VOICE_PITCH_OFFSET = -2
+        VOICE_FX = True
+        SHORT_WORDS = 160
+        SHORT_SCENES = 10
+        TARGET_WORDS = 850
+        SCENES = 12
+        SHORT_FORMAT.update(cap_upper=False, words_per_caption=4)
+    else:
+        LANGUAGE = "English"
+        TTS_ENGINE = "kokoro"
+        VOICE = "en-US-AvaMultilingualNeural"
+        SPEECH_DEVANAGARI = False
+        VOICE_RATE = "+0%"
+        SHORT_VOICE_RATE = "+8%"
+        VOICE_PITCH_OFFSET = 0
+        VOICE_FX = False
+        SHORT_WORDS = 115
+        SHORT_SCENES = 6
+        TARGET_WORDS = 900
+        SCENES = 12
+        SHORT_FORMAT.update(cap_upper=True, words_per_caption=3)
+
+
+if CONTENT_MODE == "ramayana":
+    apply_ramayana_preset()
