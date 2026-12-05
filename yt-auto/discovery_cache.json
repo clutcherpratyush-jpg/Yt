@@ -896,5 +896,27 @@
     "Low-effort text-to-speech narration over unedited gameplay"
    ]
   }
+ },
+ "dbcbdcbae1ae1c7f": {
+  "ts": 1796444050.0835412,
+  "date": "2026-12-05",
+  "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
+  "main_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
+  "sub_topic": "",
+  "category_type": "Story",
+  "format_kind": "short",
+  "category_top": [],
+  "topic_top": [],
+  "winners": [],
+  "weak": [],
+  "synthesis": {
+   "category_themes": [],
+   "youtube_ideas": [],
+   "viewer_questions": [],
+   "chosen_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
+   "unique_angle": "Fresh Story angle on how cars, video games, 3D graphics (Blender) and gadgets work: focus on the overlooked cause-and-effect or common misconception in how cars, video games, 3D graphics (Blender) and gadgets work.",
+   "why_different": "Focuses on a verified, self-contained explanation rather than repeating trending clickbait titles.",
+   "avoid_patterns": []
+  }
  }
 }
