@@ -9504,202 +9504,226 @@
    "source": "learned",
    "added": "2026-12-02"
   },
-  "exhaust_pipe": {
+  "pump": {
    "recipe": {
     "parts": [
      {
-      "t": "circle",
+      "t": "ellipse",
       "c": [
-       86.0,
-       38.0
+       50.0,
+       88.0
       ],
-      "r": 5.0,
-      "fill": "#A9CCE3",
-      "stroke": "#2C3E50",
-      "w": 2.5
-     },
-     {
-      "t": "circle",
-      "c": [
-       75.0,
-       29.0
-      ],
-      "r": 7.0,
-      "fill": "#AED6F1",
-      "stroke": "#2C3E50",
-      "w": 2.5
-     },
-     {
-      "t": "circle",
-      "c": [
-       88.0,
-       22.0
-      ],
-      "r": 10.0,
-      "fill": "#D6EAF8",
-      "stroke": "#2C3E50",
-      "w": 2.5
-     },
-     {
-      "t": "circle",
-      "c": [
-       75.0,
-       17.0
-      ],
-      "r": 6.0,
-      "fill": "#EBF5FB",
-      "stroke": "#2C3E50",
-      "w": 2.5
-     },
-     {
-      "t": "circle",
-      "c": [
-       86.0,
-       19.0
-      ],
-      "r": 3.0,
-      "fill": "#FFFFFF",
+      "rx": 28.0,
+      "ry": 3.5,
+      "fill": "#CBD5E1",
       "w": 1.2
      },
      {
-      "t": "rect",
-      "p": [
-       8.0,
-       51.0,
-       18.0,
-       10.0
+      "t": "line",
+      "pts": [
+       [
+        42.0,
+        72.0
+       ],
+       [
+        20.0,
+        72.0
+       ],
+       [
+        16.0,
+        56.0
+       ],
+       [
+        24.0,
+        44.0
+       ]
       ],
-      "radius": 2.0,
-      "fill": "#95A5A6",
-      "stroke": "#2C3E50",
+      "stroke": "#1E293B",
+      "w": 6.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        42.0,
+        72.0
+       ],
+       [
+        20.0,
+        72.0
+       ],
+       [
+        16.0,
+        56.0
+       ],
+       [
+        24.0,
+        44.0
+       ]
+      ],
+      "stroke": "#475569",
       "w": 3.0
      },
      {
       "t": "rect",
       "p": [
-       60.0,
-       51.0,
-       18.0,
-       10.0
+       21.0,
+       38.0,
+       6.0,
+       8.0
       ],
-      "radius": 2.0,
-      "fill": "#95A5A6",
-      "stroke": "#2C3E50",
-      "w": 3.0
-     },
-     {
-      "t": "rect",
-      "p": [
-       22.0,
-       43.0,
-       40.0,
-       26.0
-      ],
-      "radius": 6.0,
-      "fill": "#BDC3C7",
-      "stroke": "#2C3E50",
-      "w": 3.0
-     },
-     {
-      "t": "rect",
-      "p": [
-       32.0,
-       43.0,
-       4.0,
-       26.0
-      ],
-      "radius": 0,
-      "fill": "#7F8C8D",
-      "w": 1.2
-     },
-     {
-      "t": "rect",
-      "p": [
-       48.0,
-       43.0,
-       4.0,
-       26.0
-      ],
-      "radius": 0,
-      "fill": "#7F8C8D",
-      "w": 1.2
+      "radius": 1.0,
+      "fill": "#F59E0B",
+      "stroke": "#1E293B",
+      "w": 2.0
      },
      {
       "t": "rect",
       "p": [
        26.0,
-       46.0,
-       32.0,
-       3.0
-      ],
-      "radius": 1.5,
-      "fill": "#FFFFFF",
-      "w": 1.2
-     },
-     {
-      "t": "rect",
-      "p": [
-       74.0,
+       78.0,
        48.0,
-       14.0,
-       16.0
+       8.0
       ],
       "radius": 3.0,
-      "fill": "#E0E0E0",
-      "stroke": "#2C3E50",
-      "w": 3.0
-     },
-     {
-      "t": "rect",
-      "p": [
-       75.0,
-       50.0,
-       11.0,
-       2.0
-      ],
-      "radius": 1.0,
-      "fill": "#FFFFFF",
-      "w": 1.2
-     },
-     {
-      "t": "ellipse",
-      "c": [
-       88.0,
-       56.0
-      ],
-      "rx": 2.5,
-      "ry": 7.0,
-      "fill": "#2C3E50",
-      "w": 1.2
-     },
-     {
-      "t": "line",
-      "pts": [
-       [
-        12.0,
-        68.0
-       ],
-       [
-        22.0,
-        68.0
-       ]
-      ],
-      "stroke": "#BDC3C7",
+      "fill": "#334155",
+      "stroke": "#1E293B",
       "w": 2.0
      },
      {
+      "t": "rect",
+      "p": [
+       47.0,
+       18.0,
+       6.0,
+       20.0
+      ],
+      "radius": 0,
+      "fill": "#94A3B8",
+      "stroke": "#1E293B",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       41.0,
+       36.0,
+       18.0,
+       43.0
+      ],
+      "radius": 2.0,
+      "fill": "#EF4444",
+      "stroke": "#1E293B",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       43.0,
+       38.0,
+       3.0,
+       39.0
+      ],
+      "radius": 1.0,
+      "fill": "#FCA5A5",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       39.0,
+       34.0,
+       22.0,
+       5.0
+      ],
+      "radius": 2.0,
+      "fill": "#334155",
+      "stroke": "#1E293B",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       59.0,
+       61.0,
+       6.0,
+       5.0
+      ],
+      "radius": 0,
+      "fill": "#334155",
+      "stroke": "#1E293B",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       71.0,
+       63.5
+      ],
+      "r": 10.0,
+      "fill": "#334155",
+      "stroke": "#1E293B",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       71.0,
+       63.5
+      ],
+      "r": 7.5,
+      "fill": "#FFFFFF",
+      "w": 1.2
+     },
+     {
       "t": "line",
       "pts": [
        [
-        26.0,
-        73.0
+        71.0,
+        63.5
        ],
        [
-        40.0,
-        73.0
+        75.0,
+        59.5
        ]
       ],
-      "stroke": "#BDC3C7",
+      "stroke": "#EF4444",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       71.0,
+       63.5
+      ],
+      "r": 1.5,
+      "fill": "#1E293B",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       45.0,
+       12.0,
+       10.0,
+       8.0
+      ],
+      "radius": 2.0,
+      "fill": "#D97706",
+      "stroke": "#1E293B",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       24.0,
+       14.0,
+       52.0,
+       7.0
+      ],
+      "radius": 3.5,
+      "fill": "#F59E0B",
+      "stroke": "#1E293B",
       "w": 2.0
      }
     ]
@@ -9707,277 +9731,1756 @@
    "source": "learned",
    "added": "2026-12-03"
   },
-  "balance_weight": {
+  "star": {
    "recipe": {
     "parts": [
      {
-      "t": "ellipse",
-      "c": [
-       50.0,
-       87.0
+      "t": "poly",
+      "pts": [
+       [
+        50.0,
+        8.0
+       ],
+       [
+        57.0,
+        33.0
+       ],
+       [
+        77.0,
+        23.0
+       ],
+       [
+        67.0,
+        43.0
+       ],
+       [
+        92.0,
+        50.0
+       ],
+       [
+        67.0,
+        57.0
+       ],
+       [
+        77.0,
+        77.0
+       ],
+       [
+        57.0,
+        67.0
+       ],
+       [
+        50.0,
+        92.0
+       ],
+       [
+        43.0,
+        67.0
+       ],
+       [
+        23.0,
+        77.0
+       ],
+       [
+        33.0,
+        57.0
+       ],
+       [
+        8.0,
+        50.0
+       ],
+       [
+        33.0,
+        43.0
+       ],
+       [
+        23.0,
+        23.0
+       ],
+       [
+        43.0,
+        33.0
+       ]
       ],
-      "rx": 27.0,
-      "ry": 4.5,
-      "fill": "#CBD5E1",
-      "w": 1.2
+      "fill": "#800000",
+      "stroke": "#331100",
+      "w": 2.0
      },
      {
-      "t": "rect",
-      "p": [
-       46.5,
-       20.0,
-       7.0,
-       13.0
+      "t": "poly",
+      "pts": [
+       [
+        50.0,
+        16.0
+       ],
+       [
+        56.0,
+        36.0
+       ],
+       [
+        71.0,
+        29.0
+       ],
+       [
+        64.0,
+        44.0
+       ],
+       [
+        84.0,
+        50.0
+       ],
+       [
+        64.0,
+        56.0
+       ],
+       [
+        71.0,
+        71.0
+       ],
+       [
+        56.0,
+        64.0
+       ],
+       [
+        50.0,
+        84.0
+       ],
+       [
+        44.0,
+        64.0
+       ],
+       [
+        29.0,
+        71.0
+       ],
+       [
+        36.0,
+        56.0
+       ],
+       [
+        16.0,
+        50.0
+       ],
+       [
+        36.0,
+        44.0
+       ],
+       [
+        29.0,
+        29.0
+       ],
+       [
+        44.0,
+        36.0
+       ]
       ],
-      "radius": 0,
-      "fill": "#FFC72C",
-      "stroke": "#1E293B",
-      "w": 3.0
+      "fill": "#FFD700",
+      "stroke": "#800000",
+      "w": 1.0
      },
      {
-      "t": "rect",
-      "p": [
-       50.0,
-       21.0,
-       2.0,
-       9.0
+      "t": "poly",
+      "pts": [
+       [
+        50.0,
+        24.0
+       ],
+       [
+        55.0,
+        39.0
+       ],
+       [
+        66.0,
+        34.0
+       ],
+       [
+        61.0,
+        45.0
+       ],
+       [
+        76.0,
+        50.0
+       ],
+       [
+        61.0,
+        55.0
+       ],
+       [
+        66.0,
+        66.0
+       ],
+       [
+        55.0,
+        61.0
+       ],
+       [
+        50.0,
+        76.0
+       ],
+       [
+        45.0,
+        61.0
+       ],
+       [
+        34.0,
+        66.0
+       ],
+       [
+        39.0,
+        55.0
+       ],
+       [
+        24.0,
+        50.0
+       ],
+       [
+        39.0,
+        45.0
+       ],
+       [
+        34.0,
+        34.0
+       ],
+       [
+        45.0,
+        39.0
+       ]
       ],
-      "radius": 0,
-      "fill": "#E5A93C",
-      "w": 1.2
+      "fill": "#008080",
+      "stroke": "#FFD700",
+      "w": 1.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        50.0,
+        8.0
+       ],
+       [
+        50.0,
+        92.0
+       ]
+      ],
+      "stroke": "#FFD700",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        8.0,
+        50.0
+       ],
+       [
+        92.0,
+        50.0
+       ]
+      ],
+      "stroke": "#FFD700",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        23.0,
+        23.0
+       ],
+       [
+        77.0,
+        77.0
+       ]
+      ],
+      "stroke": "#FFD700",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        77.0,
+        23.0
+       ],
+       [
+        23.0,
+        77.0
+       ]
+      ],
+      "stroke": "#FFD700",
+      "w": 1.5
      },
      {
       "t": "circle",
       "c": [
        50.0,
-       16.5
+       50.0
       ],
-      "r": 7.5,
-      "fill": "#FFC72C",
-      "stroke": "#1E293B",
-      "w": 3.0
+      "r": 14.0,
+      "fill": "#800000",
+      "stroke": "#FFD700",
+      "w": 1.5
      },
      {
       "t": "circle",
       "c": [
-       47.5,
-       14.0
+       50.0,
+       50.0
       ],
-      "r": 2.0,
+      "r": 9.0,
+      "fill": "#008080",
+      "stroke": "#FFD700",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       50.0
+      ],
+      "r": 5.0,
+      "fill": "#FFD700",
+      "stroke": "#331100",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       48.0,
+       48.0
+      ],
+      "r": 1.5,
       "fill": "#FFFFFF",
       "w": 1.2
      },
      {
+      "t": "circle",
+      "c": [
+       50.0,
+       8.0
+      ],
+      "r": 3.0,
+      "fill": "#FFD700",
+      "stroke": "#331100",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       92.0,
+       50.0
+      ],
+      "r": 3.0,
+      "fill": "#FFD700",
+      "stroke": "#331100",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       92.0
+      ],
+      "r": 3.0,
+      "fill": "#FFD700",
+      "stroke": "#331100",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       8.0,
+       50.0
+      ],
+      "r": 3.0,
+      "fill": "#FFD700",
+      "stroke": "#331100",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       77.0,
+       23.0
+      ],
+      "r": 2.5,
+      "fill": "#FF9933",
+      "stroke": "#331100",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       77.0,
+       77.0
+      ],
+      "r": 2.5,
+      "fill": "#FF9933",
+      "stroke": "#331100",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       23.0,
+       77.0
+      ],
+      "r": 2.5,
+      "fill": "#FF9933",
+      "stroke": "#331100",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       23.0,
+       23.0
+      ],
+      "r": 2.5,
+      "fill": "#FF9933",
+      "stroke": "#331100",
+      "w": 1.0
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-04"
+  },
+  "turbocharger": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "line",
+      "pts": [
+       [
+        18.0,
+        72.0
+       ],
+       [
+        42.0,
+        78.0
+       ]
+      ],
+      "stroke": "#3E2723",
+      "w": 2.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       10.0,
+       62.0,
+       14.0,
+       20.0
+      ],
+      "radius": 3.0,
+      "fill": "#DAA520",
+      "stroke": "#3E2723",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       6.0,
+       64.0,
+       4.0,
+       16.0
+      ],
+      "radius": 1.0,
+      "fill": "#800000",
+      "stroke": "#3E2723",
+      "w": 1.0
+     },
+     {
       "t": "poly",
       "pts": [
        [
+        46.0,
+        22.0
+       ],
+       [
+        70.0,
+        22.0
+       ],
+       [
+        70.0,
+        56.0
+       ],
+       [
+        46.0,
+        56.0
+       ]
+      ],
+      "fill": "#800000",
+      "stroke": "#3E2723",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       54.0,
+       16.0,
+       20.0,
+       6.0
+      ],
+      "radius": 1.0,
+      "fill": "#FFD700",
+      "stroke": "#3E2723",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       46.0,
+       56.0
+      ],
+      "r": 31.0,
+      "fill": "#800000",
+      "stroke": "#FFD700",
+      "w": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       46.0,
+       56.0
+      ],
+      "r": 24.0,
+      "fill": "#E65100",
+      "stroke": "#3E2723",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       46.0,
+       56.0
+      ],
+      "r": 18.0,
+      "fill": "#006666",
+      "stroke": "#FFD700",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       46.0,
+       56.0
+      ],
+      "r": 12.0,
+      "fill": "#1A237E",
+      "stroke": "#3E2723",
+      "w": 1.5
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        46.0,
+        56.0
+       ],
+       [
+        42.0,
+        45.0
+       ],
+       [
+        49.0,
+        45.0
+       ]
+      ],
+      "fill": "#FFD700",
+      "stroke": "#3E2723",
+      "w": 1.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        46.0,
+        56.0
+       ],
+       [
+        57.0,
+        51.0
+       ],
+       [
+        57.0,
+        58.0
+       ]
+      ],
+      "fill": "#FFD700",
+      "stroke": "#3E2723",
+      "w": 1.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        46.0,
+        56.0
+       ],
+       [
+        50.0,
+        67.0
+       ],
+       [
+        43.0,
+        67.0
+       ]
+      ],
+      "fill": "#FFD700",
+      "stroke": "#3E2723",
+      "w": 1.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        46.0,
+        56.0
+       ],
+       [
         35.0,
-        37.0
+        61.0
+       ],
+       [
+        35.0,
+        54.0
+       ]
+      ],
+      "fill": "#FFD700",
+      "stroke": "#3E2723",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       46.0,
+       56.0
+      ],
+      "r": 3.5,
+      "fill": "#E65100",
+      "stroke": "#FFD700",
+      "w": 1.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        20.0,
+        42.0
+       ],
+       [
+        32.0,
+        28.0
+       ],
+       [
+        54.0,
+        24.0
+       ]
+      ],
+      "stroke": "#FFD700",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       46.0,
+       27.0
+      ],
+      "r": 2.0,
+      "fill": "#FFD700",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       46.0,
+       85.0
+      ],
+      "r": 2.0,
+      "fill": "#FFD700",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       32.0,
+       38.0
+      ],
+      "rx": 5.0,
+      "ry": 2.5,
+      "fill": "#FFF59D",
+      "w": 1.2
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-04"
+  },
+  "exhaust_gas": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "rect",
+      "p": [
+       8.0,
+       64.0,
+       20.0,
+       14.0
+      ],
+      "radius": 2.0,
+      "fill": "#1A2B4C",
+      "stroke": "#0D1B2A",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       14.0,
+       64.0,
+       3.0,
+       14.0
+      ],
+      "radius": 0,
+      "fill": "#FFD700",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       28.0,
+       71.0
+      ],
+      "rx": 3.5,
+      "ry": 7.0,
+      "fill": "#800000",
+      "stroke": "#FFD700",
+      "w": 1.5
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       28.0,
+       71.0
+      ],
+      "rx": 1.8,
+      "ry": 4.5,
+      "fill": "#050505",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        28.0,
+        68.0
+       ],
+       [
+        42.0,
+        60.0
+       ],
+       [
+        58.0,
+        55.0
+       ]
+      ],
+      "stroke": "#FF9933",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        28.0,
+        74.0
+       ],
+       [
+        45.0,
+        76.0
        ],
        [
         65.0,
-        37.0
-       ],
-       [
-        74.0,
-        74.0
-       ],
-       [
-        26.0,
-        74.0
+        72.0
        ]
       ],
-      "fill": "#FFC72C",
-      "stroke": "#1E293B",
-      "w": 3.0
+      "stroke": "#FFD700",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       40.0,
+       68.0
+      ],
+      "r": 11.0,
+      "fill": "#008080",
+      "stroke": "#004D4D",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       56.0,
+       62.0
+      ],
+      "r": 14.0,
+      "fill": "#008080",
+      "stroke": "#004D4D",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       44.0
+      ],
+      "r": 13.0,
+      "fill": "#008080",
+      "stroke": "#004D4D",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       68.0,
+       42.0
+      ],
+      "r": 17.0,
+      "fill": "#008080",
+      "stroke": "#004D4D",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       80.0,
+       26.0
+      ],
+      "r": 13.0,
+      "fill": "#008080",
+      "stroke": "#004D4D",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       42.0,
+       66.0
+      ],
+      "r": 8.0,
+      "fill": "#800000",
+      "stroke": "#4A0000",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       56.0,
+       59.0
+      ],
+      "r": 10.0,
+      "fill": "#FF9933",
+      "stroke": "#B35900",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       42.0
+      ],
+      "r": 9.0,
+      "fill": "#800000",
+      "stroke": "#4A0000",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       68.0,
+       40.0
+      ],
+      "r": 12.0,
+      "fill": "#FF9933",
+      "stroke": "#B35900",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       80.0,
+       25.0
+      ],
+      "r": 9.0,
+      "fill": "#800000",
+      "stroke": "#4A0000",
+      "w": 1.0
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       55.0,
+       55.0
+      ],
+      "rx": 5.0,
+      "ry": 3.0,
+      "fill": "#FFD700",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       67.0,
+       35.0
+      ],
+      "rx": 7.0,
+      "ry": 4.0,
+      "fill": "#FFD700",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       88.0,
+       16.0
+      ],
+      "r": 5.0,
+      "fill": "#FF9933",
+      "stroke": "#FFD700",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       92.0,
+       10.0
+      ],
+      "r": 3.0,
+      "fill": "#008080",
+      "stroke": "#FFD700",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       33.0,
+       54.0
+      ],
+      "r": 1.5,
+      "fill": "#FFD700",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       46.0,
+       32.0
+      ],
+      "r": 2.0,
+      "fill": "#FFD700",
+      "w": 1.2
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-04"
+  },
+  "diya": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "poly",
+      "pts": [
+       [
+        25.0,
+        76.0
+       ],
+       [
+        32.0,
+        85.0
+       ],
+       [
+        42.0,
+        76.0
+       ]
+      ],
+      "fill": "#008080",
+      "stroke": "#FFD700",
+      "w": 1.5
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        58.0,
+        76.0
+       ],
+       [
+        68.0,
+        85.0
+       ],
+       [
+        75.0,
+        76.0
+       ]
+      ],
+      "fill": "#008080",
+      "stroke": "#FFD700",
+      "w": 1.5
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        40.0,
+        76.0
+       ],
+       [
+        50.0,
+        88.0
+       ],
+       [
+        60.0,
+        76.0
+       ]
+      ],
+      "fill": "#008080",
+      "stroke": "#FFD700",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       35.0,
+       71.0,
+       30.0,
+       6.0
+      ],
+      "radius": 2.0,
+      "fill": "#DAA520",
+      "stroke": "#4A0E17",
+      "w": 1.5
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        12.0,
+        46.0
+       ],
+       [
+        20.0,
+        66.0
+       ],
+       [
+        50.0,
+        76.0
+       ],
+       [
+        80.0,
+        66.0
+       ],
+       [
+        88.0,
+        46.0
+       ],
+       [
+        50.0,
+        56.0
+       ]
+      ],
+      "fill": "#800020",
+      "stroke": "#FFD700",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       28.0,
+       60.0
+      ],
+      "r": 2.5,
+      "fill": "#FFD700",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       38.0,
+       66.0
+      ],
+      "r": 3.0,
+      "fill": "#008080",
+      "stroke": "#FFD700",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       68.0
+      ],
+      "r": 3.5,
+      "fill": "#FFD700",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       62.0,
+       66.0
+      ],
+      "r": 3.0,
+      "fill": "#008080",
+      "stroke": "#FFD700",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       72.0,
+       60.0
+      ],
+      "r": 2.5,
+      "fill": "#FFD700",
+      "w": 1.2
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        12.0,
+        46.0
+       ],
+       [
+        50.0,
+        56.0
+       ],
+       [
+        88.0,
+        46.0
+       ],
+       [
+        50.0,
+        42.0
+       ]
+      ],
+      "fill": "#B8860B",
+      "stroke": "#FFD700",
+      "w": 1.5
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        18.0,
+        46.0
+       ],
+       [
+        50.0,
+        54.0
+       ],
+       [
+        82.0,
+        46.0
+       ],
+       [
+        50.0,
+        43.0
+       ]
+      ],
+      "fill": "#3A0007",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        50.0,
+        46.0
+       ],
+       [
+        50.0,
+        38.0
+       ]
+      ],
+      "stroke": "#1A0D00",
+      "w": 3.5
      },
      {
       "t": "poly",
       "pts": [
        [
         50.0,
-        38.5
+        8.0
        ],
        [
-        63.5,
-        38.5
+        66.0,
+        26.0
        ],
        [
-        72.5,
-        72.5
+        58.0,
+        40.0
+       ],
+       [
+        42.0,
+        40.0
+       ],
+       [
+        34.0,
+        26.0
+       ]
+      ],
+      "fill": "#FF4500",
+      "stroke": "#FFD700",
+      "w": 1.5
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        50.0,
+        14.0
+       ],
+       [
+        61.0,
+        28.0
+       ],
+       [
+        55.0,
+        39.0
+       ],
+       [
+        45.0,
+        39.0
+       ],
+       [
+        39.0,
+        28.0
+       ]
+      ],
+      "fill": "#FFA500",
+      "w": 1.2
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        50.0,
+        20.0
+       ],
+       [
+        56.0,
+        30.0
+       ],
+       [
+        53.0,
+        38.0
+       ],
+       [
+        47.0,
+        38.0
+       ],
+       [
+        44.0,
+        30.0
+       ]
+      ],
+      "fill": "#FFD700",
+      "w": 1.2
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        50.0,
+        24.0
+       ],
+       [
+        53.0,
+        31.0
        ],
        [
         50.0,
-        72.5
+        36.0
+       ],
+       [
+        48.0,
+        31.0
        ]
       ],
-      "fill": "#E5A93C",
+      "fill": "#FFFFFF",
       "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       4.0
+      ],
+      "r": 1.5,
+      "fill": "#FFD700",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       26.0,
+       18.0
+      ],
+      "r": 1.5,
+      "fill": "#FFD700",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       74.0,
+       18.0
+      ],
+      "r": 1.5,
+      "fill": "#FFD700",
+      "w": 1.2
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-04"
+  },
+  "lakshman": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       28.0
+      ],
+      "r": 17.0,
+      "fill": "#E65100",
+      "stroke": "#FFD700",
+      "w": 1.5
      },
      {
       "t": "poly",
       "pts": [
        [
         37.0,
-        39.0
+        26.0
        ],
        [
-        43.0,
-        39.0
+        63.0,
+        26.0
        ],
        [
-        38.0,
-        72.0
-       ],
-       [
-        32.0,
-        72.0
+        50.0,
+        7.0
        ]
       ],
-      "fill": "#FFE885",
+      "fill": "#FFD700",
+      "stroke": "#3E2723",
+      "w": 1.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        43.0,
+        24.0
+       ],
+       [
+        57.0,
+        24.0
+       ],
+       [
+        50.0,
+        12.0
+       ]
+      ],
+      "fill": "#B71C1C",
+      "stroke": "#FFD700",
+      "w": 0.8
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       7.0
+      ],
+      "r": 2.5,
+      "fill": "#006064",
+      "stroke": "#FFD700",
+      "w": 0.8
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       33.0
+      ],
+      "rx": 8.0,
+      "ry": 9.0,
+      "fill": "#F5B041",
+      "stroke": "#3E2723",
+      "w": 1.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        49.0,
+        26.0
+       ],
+       [
+        51.0,
+        26.0
+       ],
+       [
+        50.0,
+        30.0
+       ]
+      ],
+      "fill": "#B71C1C",
+      "stroke": "#FFD700",
+      "w": 0.4
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       46.5,
+       33.0
+      ],
+      "rx": 1.5,
+      "ry": 2.0,
+      "fill": "#FFFFFF",
+      "stroke": "#212121",
+      "w": 0.5
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       53.5,
+       33.0
+      ],
+      "rx": 1.5,
+      "ry": 2.0,
+      "fill": "#FFFFFF",
+      "stroke": "#212121",
+      "w": 0.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       47.0,
+       33.0
+      ],
+      "r": 0.8,
+      "fill": "#212121",
       "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       53.0,
+       33.0
+      ],
+      "r": 0.8,
+      "fill": "#212121",
+      "w": 1.2
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        42.0,
+        41.0
+       ],
+       [
+        58.0,
+        41.0
+       ],
+       [
+        54.0,
+        47.0
+       ],
+       [
+        46.0,
+        47.0
+       ]
+      ],
+      "fill": "#FFD700",
+      "stroke": "#B71C1C",
+      "w": 0.8
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        40.0,
+        41.0
+       ],
+       [
+        60.0,
+        41.0
+       ],
+       [
+        64.0,
+        62.0
+       ],
+       [
+        36.0,
+        62.0
+       ]
+      ],
+      "fill": "#E65100",
+      "stroke": "#3E2723",
+      "w": 1.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        40.0,
+        41.0
+       ],
+       [
+        46.0,
+        41.0
+       ],
+       [
+        62.0,
+        60.0
+       ],
+       [
+        56.0,
+        62.0
+       ]
+      ],
+      "fill": "#006064",
+      "stroke": "#FFD700",
+      "w": 0.8
      },
      {
       "t": "rect",
       "p": [
        34.0,
-       30.0,
+       61.0,
        32.0,
-       8.0
-      ],
-      "radius": 3.0,
-      "fill": "#FFC72C",
-      "stroke": "#1E293B",
-      "w": 3.0
-     },
-     {
-      "t": "rect",
-      "p": [
-       50.0,
-       31.5,
-       14.5,
-       5.0
-      ],
-      "radius": 1.0,
-      "fill": "#E5A93C",
-      "w": 1.2
-     },
-     {
-      "t": "rect",
-      "p": [
-       36.0,
-       31.5,
-       6.0,
-       5.0
-      ],
-      "radius": 1.0,
-      "fill": "#FFE885",
-      "w": 1.2
-     },
-     {
-      "t": "rect",
-      "p": [
-       21.0,
-       73.0,
-       58.0,
-       9.0
-      ],
-      "radius": 4.0,
-      "fill": "#FFC72C",
-      "stroke": "#1E293B",
-      "w": 3.0
-     },
-     {
-      "t": "rect",
-      "p": [
-       50.0,
-       74.5,
-       27.5,
        6.0
       ],
-      "radius": 2.0,
-      "fill": "#E5A93C",
-      "w": 1.2
+      "radius": 1.0,
+      "fill": "#FFD700",
+      "stroke": "#B71C1C",
+      "w": 0.8
      },
      {
-      "t": "rect",
-      "p": [
+      "t": "poly",
+      "pts": [
+       [
+        35.0,
+        67.0
+       ],
+       [
+        65.0,
+        67.0
+       ],
+       [
+        70.0,
+        93.0
+       ],
+       [
+        50.0,
+        88.0
+       ],
+       [
+        30.0,
+        93.0
+       ]
+      ],
+      "fill": "#B71C1C",
+      "stroke": "#3E2723",
+      "w": 1.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        46.0,
+        67.0
+       ],
+       [
+        54.0,
+        67.0
+       ],
+       [
+        56.0,
+        91.0
+       ],
+       [
+        44.0,
+        91.0
+       ]
+      ],
+      "fill": "#FFD700",
+      "stroke": "#E65100",
+      "w": 0.8
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        40.0,
+        43.0
+       ],
+       [
+        26.0,
+        50.0
+       ],
+       [
+        28.0,
+        55.0
+       ],
+       [
+        40.0,
+        48.0
+       ]
+      ],
+      "fill": "#F5B041",
+      "stroke": "#3E2723",
+      "w": 1.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        60.0,
+        43.0
+       ],
+       [
+        72.0,
+        50.0
+       ],
+       [
+        70.0,
+        55.0
+       ],
+       [
+        58.0,
+        48.0
+       ]
+      ],
+      "fill": "#F5B041",
+      "stroke": "#3E2723",
+      "w": 1.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        24.0,
+        14.0
+       ],
+       [
+        16.0,
+        35.0
+       ],
+       [
+        14.0,
+        50.0
+       ],
+       [
+        16.0,
+        65.0
+       ],
+       [
+        24.0,
+        86.0
+       ]
+      ],
+      "stroke": "#5D4037",
+      "w": 3.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        24.0,
+        14.0
+       ],
+       [
+        24.0,
+        86.0
+       ]
+      ],
+      "stroke": "#FFF8E1",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
        24.0,
-       74.5,
-       10.0,
-       6.0
+       14.0
       ],
-      "radius": 2.0,
-      "fill": "#FFE885",
-      "w": 1.2
+      "r": 2.0,
+      "fill": "#FFD700",
+      "stroke": "#3E2723",
+      "w": 0.5
      },
      {
-      "t": "ellipse",
+      "t": "circle",
       "c": [
-       50.0,
-       55.0
+       24.0,
+       86.0
       ],
-      "rx": 9.5,
-      "ry": 7.5,
-      "fill": "#D99221",
-      "stroke": "#1E293B",
-      "w": 2.0
+      "r": 2.0,
+      "fill": "#FFD700",
+      "stroke": "#3E2723",
+      "w": 0.5
      },
      {
-      "t": "ellipse",
+      "t": "line",
+      "pts": [
+       [
+        18.0,
+        52.0
+       ],
+       [
+        75.0,
+        52.0
+       ]
+      ],
+      "stroke": "#FFD700",
+      "w": 1.5
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        18.0,
+        52.0
+       ],
+       [
+        24.0,
+        49.0
+       ],
+       [
+        24.0,
+        55.0
+       ]
+      ],
+      "fill": "#B71C1C",
+      "stroke": "#FFD700",
+      "w": 0.5
+     },
+     {
+      "t": "circle",
       "c": [
-       50.0,
-       55.0
+       44.0,
+       36.0
       ],
-      "rx": 7.5,
-      "ry": 5.5,
-      "fill": "#EEA025",
+      "r": 1.0,
+      "fill": "#FFD700",
       "w": 1.2
-     },
-     {
-      "t": "line",
-      "pts": [
-       [
-        50.0,
-        51.5
-       ],
-       [
-        50.0,
-        58.5
-       ]
-      ],
-      "stroke": "#1E293B",
-      "w": 2.5
-     },
-     {
-      "t": "line",
-      "pts": [
-       [
-        48.0,
-        53.5
-       ],
-       [
-        50.0,
-        51.5
-       ]
-      ],
-      "stroke": "#1E293B",
-      "w": 2.5
-     },
-     {
-      "t": "line",
-      "pts": [
-       [
-        47.5,
-        58.5
-       ],
-       [
-        52.5,
-        58.5
-       ]
-      ],
-      "stroke": "#1E293B",
-      "w": 2.5
      }
     ]
    },
@@ -9986,30 +11489,6 @@
   }
  },
  "examples": [
-  {
-   "idea": "Introduction to laboratory-based human reproduction technologies",
-   "objects": [
-    "artificial_womb",
-    "fetus",
-    "lab"
-   ],
-   "motion": "Futuristic pods containing floating fetuses slowly rotate within a high-tech laboratory.",
-   "video": "c_bqQZF8jWM",
-   "added": "2026-11-30"
-  },
-  {
-   "idea": "In vitro fertilization process step by step",
-   "objects": [
-    "egg",
-    "sperm",
-    "petri_dish",
-    "syringe",
-    "uterus"
-   ],
-   "motion": "Sperm cells swim toward an egg in a dish before the resulting embryo is inserted into the uterus.",
-   "video": "c_bqQZF8jWM",
-   "added": "2026-11-30"
-  },
   {
    "idea": "Surrogacy where another mother carries the fetus",
    "objects": [
@@ -10213,6 +11692,212 @@
    "motion": "A golden spoon lifts upward dripping shiny liquid ghee.",
    "video": "kONrdNllOG8",
    "added": "2026-12-01"
+  },
+  {
+   "idea": "Introducing the plastic doll base used for the Kumbhkaran craft.",
+   "objects": [
+    "plastic_doll"
+   ],
+   "motion": "The plastic doll slides in from the left to center screen.",
+   "video": "PmhknQegrjM",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "Wrapping wet modeling clay around the plastic doll body.",
+   "objects": [
+    "plastic_doll",
+    "clay_block"
+   ],
+   "motion": "Clay blocks smoothly wrap around the plastic doll frame.",
+   "video": "PmhknQegrjM",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "Sculpting facial features, traditional mustache, and bulky chest armor.",
+   "objects": [
+    "sculpting_tool"
+   ],
+   "motion": "A sculpting tool carves details into the clay surface.",
+   "video": "PmhknQegrjM",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "Soldiers beating loud drums and using elephants to awaken Kumbhkaran.",
+   "objects": [
+    "sleeping_giant",
+    "drum",
+    "elephant"
+   ],
+   "motion": "Drums vibrate while small elephants move towards the sleeping figure.",
+   "video": "PmhknQegrjM",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "Painting vibrant colors on the golden crown and armor.",
+   "objects": [
+    "golden_crown",
+    "paint_brush"
+   ],
+   "motion": "A paint brush glides across the crown, adding bright golden paint.",
+   "video": "PmhknQegrjM",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "Showcasing the completed DIY Kumbhkaran idol ready for display.",
+   "objects": [
+    "finished_idol"
+   ],
+   "motion": "The final idol slowly zooms into the center with shining stars.",
+   "video": "PmhknQegrjM",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "Sleeping Kumbhakarna is splashed by elephants and jumped on by soldiers",
+   "objects": [
+    "kumbhakarna",
+    "elephant"
+   ],
+   "motion": "Elephants spray water streams while tiny soldiers bounce up and down on his stomach.",
+   "video": "PmhknQegrjM",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "Musicians play loud instruments directly into Kumbhakarna's ear",
+   "objects": [
+    "kumbhakarna",
+    "drum",
+    "trumpet"
+   ],
+   "motion": "Animated musical notes radiate outward as miniature soldiers beat drums and blow trumpets.",
+   "video": "PmhknQegrjM",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "Kumbhakarna awakens terrified and shrieks with hands on his head",
+   "objects": [
+    "kumbhakarna",
+    "elephant"
+   ],
+   "motion": "The character shoots upright, clutching his temples while soldiers scatter through the air.",
+   "video": "PmhknQegrjM",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "Yellow clay trousers are sculpted onto the doll armature",
+   "objects": [
+    "clay_model",
+    "hand"
+   ],
+   "motion": "Hands wrap and carve yellow clay strips onto the legs of the base figure.",
+   "video": "PmhknQegrjM",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "A yellow sash and belt are attached to the torso",
+   "objects": [
+    "clay_model",
+    "hand"
+   ],
+   "motion": "A sculpted waistband and shoulder strap are pressed and shaped onto the clay body.",
+   "video": "PmhknQegrjM",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "A golden crown and hair are placed on the figure",
+   "objects": [
+    "clay_model",
+    "crown",
+    "hand"
+   ],
+   "motion": "Hands press an ornate yellow clay crown onto the head of the model.",
+   "video": "PmhknQegrjM",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "A black beard and mustache are attached to the face",
+   "objects": [
+    "clay_model",
+    "hand"
+   ],
+   "motion": "Hands adhere sculpted black facial hair around the mouth and cheeks of the figurine.",
+   "video": "PmhknQegrjM",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "The completed clay Kumbhakarna figure is displayed",
+   "objects": [
+    "clay_model"
+   ],
+   "motion": "The finished handcrafted clay figure stands stationary on a reflective platform.",
+   "video": "PmhknQegrjM",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "Introducing an exclusive movie scene cut from the Indian release",
+   "objects": [
+    "ram",
+    "sita",
+    "arrow_indicator"
+   ],
+   "motion": "A red arrow points to the character while text overlays highlight the topic.",
+   "video": "2FeKh3e_rzs",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "Ram fights thousands of demons in a forest battle sequence",
+   "objects": [
+    "ram",
+    "bow",
+    "tree"
+   ],
+   "motion": "Ram jumps across the screen while fighting enemies in a CGI forest.",
+   "video": "2FeKh3e_rzs",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "Foreign theatre audiences cheer intensely for the high-octane scene",
+   "objects": [
+    "audience"
+   ],
+   "motion": "The camera pans across cheering moviegoers in a dark theatre.",
+   "video": "2FeKh3e_rzs",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "Injured Lakshman and Sita face a pack of aggressive wolves",
+   "objects": [
+    "lakshman",
+    "sita",
+    "wolf"
+   ],
+   "motion": "Wild wolves surge out from a rocky cave towards the heroes.",
+   "video": "2FeKh3e_rzs",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "Sita picks up a sword as Lakshman steps up to defend her",
+   "objects": [
+    "sita",
+    "lakshman",
+    "sword",
+    "wolf"
+   ],
+   "motion": "Sita raises a sword as Lakshman positions himself in front of the pack.",
+   "video": "2FeKh3e_rzs",
+   "added": "2026-12-04"
+  },
+  {
+   "idea": "Ram lands dramatically to protect Sita and Lakshman from wolves",
+   "objects": [
+    "ram",
+    "lakshman",
+    "sita",
+    "wolf",
+    "bow"
+   ],
+   "motion": "Ram drops down in front of the charging wolves in slow motion.",
+   "video": "2FeKh3e_rzs",
+   "added": "2026-12-04"
   }
  ],
  "wanted": {
@@ -10233,18 +11918,18 @@
   "anchor": 1,
   "chain": 1,
   "propeller": 1,
-  "glass_layer": 70,
-  "stylus_pen": 70,
-  "glass_panel": 70,
-  "transparent_layer": 70,
-  "sponge": 70,
-  "grid_paper": 70,
-  "winter_glove": 70,
-  "hand": 1,
+  "glass_layer": 75,
+  "stylus_pen": 75,
+  "glass_panel": 75,
+  "transparent_layer": 75,
+  "sponge": 75,
+  "grid_paper": 75,
+  "winter_glove": 75,
+  "hand": 2,
   "glass_cutter": 1,
   "glass_sheet": 1,
   "crack": 1,
-  "arrow": 1,
+  "arrow": 4,
   "laser_head": 1,
   "laser_beam": 1,
   "cutout_shape": 1,
@@ -10254,33 +11939,56 @@
   "cow": 1,
   "curd_pot": 1,
   "wooden_churner": 1,
-  "fire": 56,
+  "fire": 61,
   "butter_block": 1,
   "ghee_spoon": 1,
-  "hatchback": 65,
-  "muscle_car": 65,
-  "turbocharger": 195,
-  "oxygen": 65,
-  "exhaust_gas": 200,
-  "fan": 65,
-  "turbine": 60,
-  "compressor_fan": 60,
-  "air": 60,
-  "suitcase": 60,
-  "turbine_wheel": 90,
-  "compressor_wheel": 45,
-  "air_molecules": 40,
-  "smooth_tyre": 120,
-  "fuel": 75,
-  "cylinder": 25,
-  "pressure": 25,
-  "washing_machine": 30,
-  "shirt": 25,
-  "crankshaft": 20,
-  "oil_can": 20,
-  "wheel_rim": 10,
-  "weight_scale": 5,
-  "clothes": 5
+  "hatchback": 70,
+  "muscle_car": 70,
+  "turbocharger": 150,
+  "oxygen": 70,
+  "exhaust_gas": 140,
+  "fan": 70,
+  "turbine": 65,
+  "compressor_fan": 65,
+  "air": 65,
+  "suitcase": 65,
+  "turbine_wheel": 100,
+  "compressor_wheel": 50,
+  "air_molecules": 45,
+  "smooth_tyre": 135,
+  "fuel_air_mixture": 70,
+  "exhaust_pipe": 35,
+  "sensor": 30,
+  "wing": 120,
+  "plastic_doll": 1,
+  "clay_block": 1,
+  "sculpting_tool": 1,
+  "sleeping_giant": 1,
+  "drum": 2,
+  "elephant": 2,
+  "golden_crown": 1,
+  "paint_brush": 1,
+  "finished_idol": 1,
+  "sage": 30,
+  "forest": 50,
+  "anjana": 40,
+  "diya": 5,
+  "ayodhya": 20,
+  "lotus": 30,
+  "kumbhakarna": 1,
+  "trumpet": 1,
+  "crown": 1,
+  "clay_model": 1,
+  "sita": 6,
+  "lakshman": 1,
+  "bow": 1,
+  "sword": 1,
+  "wolf": 1,
+  "audience": 1,
+  "arrow_indicator": 1,
+  "anjani": 5,
+  "kesari": 5,
+  "hanuman": 15
  },
  "attempts": {
   "microscope": 3,
