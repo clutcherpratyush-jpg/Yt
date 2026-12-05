@@ -11487,256 +11487,206 @@
    "source": "learned",
    "added": "2026-12-04"
   },
-  "art_palette": {
+  "illustration_frame": {
    "recipe": {
     "parts": [
      {
+      "t": "line",
+      "pts": [
+       [
+        28.0,
+        30.0
+       ],
+       [
+        50.0,
+        16.0
+       ],
+       [
+        72.0,
+        30.0
+       ]
+      ],
+      "stroke": "#64748B",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       16.0
+      ],
+      "r": 4.0,
+      "fill": "#EF4444",
+      "stroke": "#1E293B",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       49.0,
+       15.0
+      ],
+      "r": 1.2,
+      "fill": "#FFFFFF",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       17.0,
+       26.0,
+       66.0,
+       58.0
+      ],
+      "radius": 4.0,
+      "fill": "#F59E0B",
+      "stroke": "#1E293B",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        21.0,
+        29.0
+       ],
+       [
+        79.0,
+        29.0
+       ]
+      ],
+      "stroke": "#FDE68A",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       24.0,
+       33.0,
+       52.0,
+       44.0
+      ],
+      "radius": 2.0,
+      "fill": "#F8FAFC",
+      "stroke": "#1E293B",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       29.0,
+       38.0,
+       42.0,
+       34.0
+      ],
+      "radius": 1.0,
+      "fill": "#93C5FD",
+      "stroke": "#1E293B",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       41.0,
+       48.0
+      ],
+      "r": 5.0,
+      "fill": "#FCD34D",
+      "stroke": "#F59E0B",
+      "w": 1.0
+     },
+     {
       "t": "poly",
       "pts": [
        [
-        12.0,
-        88.0
+        30.0,
+        71.0
        ],
        [
-        17.0,
-        83.0
+        46.0,
+        52.0
        ],
        [
-        36.0,
-        66.0
-       ],
-       [
-        31.0,
+        61.0,
         71.0
        ]
       ],
-      "fill": "#c67a34",
-      "stroke": "#2c1a0e",
-      "w": 2.0
+      "fill": "#34D399",
+      "stroke": "#1E293B",
+      "w": 1.5
      },
      {
       "t": "poly",
       "pts": [
        [
-        66.0,
-        32.0
+        43.0,
+        71.0
        ],
        [
-        72.0,
-        26.0
-       ],
-       [
-        76.0,
-        30.0
+        57.0,
+        56.0
        ],
        [
         70.0,
-        36.0
+        71.0
        ]
       ],
-      "fill": "#94a3b8",
-      "stroke": "#2c1a0e",
-      "w": 2.0
+      "fill": "#059669",
+      "stroke": "#1E293B",
+      "w": 1.5
      },
      {
       "t": "poly",
       "pts": [
        [
-        72.0,
-        26.0
+        54.0,
+        60.0
        ],
        [
-        85.0,
-        13.0
+        57.0,
+        56.0
        ],
        [
-        76.0,
-        30.0
+        60.0,
+        60.0
+       ],
+       [
+        57.0,
+        61.0
        ]
       ],
-      "fill": "#e2e8f0",
-      "stroke": "#2c1a0e",
-      "w": 2.0
+      "fill": "#FFFFFF",
+      "w": 1.2
      },
      {
-      "t": "poly",
+      "t": "line",
       "pts": [
        [
-        79.0,
-        19.0
+        33.0,
+        40.0
        ],
        [
-        85.0,
-        13.0
-       ],
-       [
-        81.0,
-        24.0
+        30.0,
+        46.0
        ]
       ],
-      "fill": "#3399ff",
-      "w": 1.2
+      "stroke": "#FFFFFF",
+      "w": 1.5
      },
      {
-      "t": "ellipse",
-      "c": [
-       50.0,
-       52.0
+      "t": "line",
+      "pts": [
+       [
+        44.0,
+        40.0
+       ],
+       [
+        32.0,
+        64.0
+       ]
       ],
-      "rx": 38.0,
-      "ry": 26.0,
-      "fill": "#f4c483",
-      "stroke": "#2c1a0e",
-      "w": 3.5
-     },
-     {
-      "t": "ellipse",
-      "c": [
-       47.0,
-       54.0
-      ],
-      "rx": 32.0,
-      "ry": 20.0,
-      "fill": "#eaaf66",
-      "w": 1.2
-     },
-     {
-      "t": "ellipse",
-      "c": [
-       42.0,
-       32.0
-      ],
-      "rx": 12.0,
-      "ry": 3.0,
-      "fill": "#fde8cb",
-      "w": 1.2
-     },
-     {
-      "t": "ellipse",
-      "c": [
-       74.0,
-       58.0
-      ],
-      "rx": 6.5,
-      "ry": 8.5,
-      "fill": "#2c1a0e",
-      "w": 1.2
-     },
-     {
-      "t": "ellipse",
-      "c": [
-       73.5,
-       57.5
-      ],
-      "rx": 5.5,
-      "ry": 7.5,
-      "fill": "#ffffff",
-      "w": 1.2
-     },
-     {
-      "t": "circle",
-      "c": [
-       26.0,
-       48.0
-      ],
-      "r": 5.5,
-      "fill": "#ff4d4d",
-      "stroke": "#2c1a0e",
-      "w": 2.0
-     },
-     {
-      "t": "circle",
-      "c": [
-       24.0,
-       46.0
-      ],
-      "r": 1.8,
-      "fill": "#ffb3b3",
-      "w": 1.2
-     },
-     {
-      "t": "circle",
-      "c": [
-       37.0,
-       37.0
-      ],
-      "r": 6.0,
-      "fill": "#ffcc00",
-      "stroke": "#2c1a0e",
-      "w": 2.0
-     },
-     {
-      "t": "circle",
-      "c": [
-       35.0,
-       35.0
-      ],
-      "r": 2.0,
-      "fill": "#fff5cc",
-      "w": 1.2
-     },
-     {
-      "t": "circle",
-      "c": [
-       52.0,
-       34.0
-      ],
-      "r": 5.5,
-      "fill": "#33cc66",
-      "stroke": "#2c1a0e",
-      "w": 2.0
-     },
-     {
-      "t": "circle",
-      "c": [
-       50.0,
-       32.0
-      ],
-      "r": 1.8,
-      "fill": "#b3f0c4",
-      "w": 1.2
-     },
-     {
-      "t": "circle",
-      "c": [
-       66.0,
-       40.0
-      ],
-      "r": 5.5,
-      "fill": "#3399ff",
-      "stroke": "#2c1a0e",
-      "w": 2.0
-     },
-     {
-      "t": "circle",
-      "c": [
-       64.0,
-       38.0
-      ],
-      "r": 1.8,
-      "fill": "#b3d9ff",
-      "w": 1.2
-     },
-     {
-      "t": "circle",
-      "c": [
-       32.0,
-       61.0
-      ],
-      "r": 5.5,
-      "fill": "#a64dbd",
-      "stroke": "#2c1a0e",
-      "w": 2.0
-     },
-     {
-      "t": "circle",
-      "c": [
-       30.0,
-       59.0
-      ],
-      "r": 1.8,
-      "fill": "#e6b8f2",
-      "w": 1.2
+      "stroke": "#FFFFFF",
+      "w": 1.5
      }
     ]
    },
@@ -12174,13 +12124,13 @@
   "anchor": 1,
   "chain": 1,
   "propeller": 1,
-  "glass_layer": 80,
-  "stylus_pen": 80,
-  "glass_panel": 80,
-  "transparent_layer": 80,
-  "sponge": 80,
-  "grid_paper": 80,
-  "winter_glove": 80,
+  "glass_layer": 85,
+  "stylus_pen": 85,
+  "glass_panel": 85,
+  "transparent_layer": 85,
+  "sponge": 85,
+  "grid_paper": 85,
+  "winter_glove": 85,
   "hand": 2,
   "glass_cutter": 1,
   "glass_sheet": 1,
@@ -12195,27 +12145,27 @@
   "cow": 1,
   "curd_pot": 1,
   "wooden_churner": 1,
-  "fire": 66,
+  "fire": 71,
   "butter_block": 1,
   "ghee_spoon": 1,
-  "hatchback": 75,
-  "muscle_car": 75,
+  "hatchback": 80,
+  "muscle_car": 80,
   "turbocharger": 150,
-  "oxygen": 75,
+  "oxygen": 80,
   "exhaust_gas": 140,
-  "fan": 75,
-  "turbine": 70,
-  "compressor_fan": 70,
-  "air": 70,
-  "suitcase": 70,
-  "turbine_wheel": 110,
-  "compressor_wheel": 55,
-  "air_molecules": 50,
-  "smooth_tyre": 150,
-  "fuel_air_mixture": 80,
-  "exhaust_pipe": 40,
-  "sensor": 35,
-  "wing": 140,
+  "fan": 80,
+  "turbine": 75,
+  "compressor_fan": 75,
+  "air": 75,
+  "suitcase": 75,
+  "turbine_wheel": 120,
+  "compressor_wheel": 60,
+  "air_molecules": 55,
+  "smooth_tyre": 165,
+  "fuel_air_mixture": 90,
+  "exhaust_pipe": 45,
+  "sensor": 40,
+  "wing": 160,
   "plastic_doll": 1,
   "clay_block": 1,
   "sculpting_tool": 1,
@@ -12225,26 +12175,26 @@
   "golden_crown": 1,
   "paint_brush": 1,
   "finished_idol": 1,
-  "sage": 45,
-  "forest": 70,
-  "anjana": 50,
+  "sage": 60,
+  "forest": 90,
+  "anjana": 60,
   "diya": 5,
-  "ayodhya": 25,
-  "lotus": 45,
+  "ayodhya": 30,
+  "lotus": 60,
   "kumbhakarna": 1,
   "trumpet": 1,
   "crown": 1,
   "clay_model": 1,
-  "sita": 11,
+  "sita": 16,
   "lakshman": 1,
   "bow": 1,
   "sword": 1,
   "wolf": 1,
   "audience": 1,
   "arrow_indicator": 1,
-  "anjani": 10,
-  "kesari": 10,
-  "hanuman": 30
+  "anjani": 15,
+  "kesari": 15,
+  "hanuman": 45
  },
  "attempts": {
   "microscope": 3,
