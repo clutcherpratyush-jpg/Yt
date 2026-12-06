@@ -11490,122 +11490,6 @@
  },
  "examples": [
   {
-   "idea": "Surrogacy where another mother carries the fetus",
-   "objects": [
-    "fetus",
-    "uterus"
-   ],
-   "motion": "Anatomical cross-section zooms into the uterus displaying a developing fetus.",
-   "video": "c_bqQZF8jWM",
-   "added": "2026-11-30"
-  },
-  {
-   "idea": "Artificial womb technology growing fetus outside human body",
-   "objects": [
-    "artificial_womb",
-    "fetus",
-    "lab"
-   ],
-   "motion": "Camera pans vertically across a glowing bio-pod fluid chamber nourishing a fetus.",
-   "video": "c_bqQZF8jWM",
-   "added": "2026-11-30"
-  },
-  {
-   "idea": "Worker places robot onto loose grain",
-   "objects": [
-    "worker",
-    "robot",
-    "grain"
-   ],
-   "motion": "A worker lowers a screw-driven robot onto grain.",
-   "video": "gB6WPfQ_hcw",
-   "added": "2026-11-30"
-  },
-  {
-   "idea": "Robot moves across grain surface using screw drives",
-   "objects": [
-    "robot",
-    "grain"
-   ],
-   "motion": "The robot turns its screws to traverse loose grain.",
-   "video": "gB6WPfQ_hcw",
-   "added": "2026-11-30"
-  },
-  {
-   "idea": "Robot redistributes grain safely inside the storage bin",
-   "objects": [
-    "robot",
-    "grain",
-    "silo"
-   ],
-   "motion": "The robot maneuvers around grain mounds to level them.",
-   "video": "gB6WPfQ_hcw",
-   "added": "2026-11-30"
-  },
-  {
-   "idea": "Ancient ships used stone weights as anchors.",
-   "objects": [
-    "ship",
-    "rope",
-    "basket",
-    "stone"
-   ],
-   "motion": "A weighted basket drops to the seabed and slides across sand.",
-   "video": "K0GrnKmyQbM",
-   "added": "2026-11-30"
-  },
-  {
-   "idea": "Wooden-stock anchors were introduced later.",
-   "objects": [
-    "anchor",
-    "chain"
-   ],
-   "motion": "A wooden anchor drops down and digs into the ocean bed.",
-   "video": "K0GrnKmyQbM",
-   "added": "2026-11-30"
-  },
-  {
-   "idea": "All-steel anchors dig deeply into mud.",
-   "objects": [
-    "anchor",
-    "chain"
-   ],
-   "motion": "A heavy steel anchor settles into mud and rotates to grip.",
-   "video": "K0GrnKmyQbM",
-   "added": "2026-11-30"
-  },
-  {
-   "idea": "Modern ships use dynamic thrusters and sensors.",
-   "objects": [
-    "ship",
-    "propeller"
-   ],
-   "motion": "Undersea thrusters activate, creating bubbles to stabilize the vessel.",
-   "video": "K0GrnKmyQbM",
-   "added": "2026-11-30"
-  },
-  {
-   "idea": "A master glasscutter scores a glass sheet manually.",
-   "objects": [
-    "hand",
-    "glass_cutter",
-    "glass_sheet"
-   ],
-   "motion": "The hand drags the glass cutter firmly across the glass sheet surface.",
-   "video": "uP0Z-gyNwUQ",
-   "added": "2026-12-01"
-  },
-  {
-   "idea": "The glass sheet suddenly snaps unpredictably along unintended lines.",
-   "objects": [
-    "glass_sheet",
-    "crack"
-   ],
-   "motion": "Jagged cracks branch rapidly across the glass sheet, splitting it into uneven pieces.",
-   "video": "uP0Z-gyNwUQ",
-   "added": "2026-12-01"
-  },
-  {
    "idea": "Microscopic internal stress points push against each other inside the glass.",
    "objects": [
     "glass_sheet",
@@ -11898,6 +11782,115 @@
    "motion": "Ram drops down in front of the charging wolves in slow motion.",
    "video": "2FeKh3e_rzs",
    "added": "2026-12-04"
+  },
+  {
+   "idea": "Turning ignition switch sends current from battery",
+   "objects": [
+    "battery",
+    "ignition_switch",
+    "hand"
+   ],
+   "motion": "A hand turns the ignition key, causing glowing red electricity to flow through the wires.",
+   "video": "Tg4YeS2pQ_k",
+   "added": "2026-12-06"
+  },
+  {
+   "idea": "Starter motor engages and spins flywheel",
+   "objects": [
+    "starter_motor",
+    "flywheel",
+    "battery"
+   ],
+   "motion": "The starter motor energizes and rotates its gear, driving the large flywheel.",
+   "video": "Tg4YeS2pQ_k",
+   "added": "2026-12-06"
+  },
+  {
+   "idea": "Pistons move and sparks fire to start engine",
+   "objects": [
+    "engine",
+    "piston",
+    "spark",
+    "flywheel"
+   ],
+   "motion": "Pistons begin moving up and down while orange sparks ignite inside the engine cylinders.",
+   "video": "Tg4YeS2pQ_k",
+   "added": "2026-12-06"
+  },
+  {
+   "idea": "Engine continues running on its own power",
+   "objects": [
+    "engine",
+    "piston",
+    "spark"
+   ],
+   "motion": "Sparks flash sequentially across cylinders as pistons pump steadily to keep the engine running.",
+   "video": "Tg4YeS2pQ_k",
+   "added": "2026-12-06"
+  },
+  {
+   "idea": "Tracking the cub for 24 hours to observe his routine",
+   "objects": [
+    "clock"
+   ],
+   "motion": "A large red number 24 and an alarm clock bounce onto the screen.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-06"
+  },
+  {
+   "idea": "Highlighting the cub moving around the mansion",
+   "objects": [
+    "arrow"
+   ],
+   "motion": "A red arrow drops into view, pointing directly at the walking cub.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-06"
+  },
+  {
+   "idea": "Wondering if the cub ever goes to school",
+   "objects": [
+    "school",
+    "backpack"
+   ],
+   "motion": "A rectangular image pops up showing the cub wearing a backpack outside a school.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-06"
+  },
+  {
+   "idea": "An alert pops up on screen",
+   "objects": [
+    "notification"
+   ],
+   "motion": "A notification banner slides in from the top left corner of the screen.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-06"
+  },
+  {
+   "idea": "Noticing the cub sitting quietly on the couch",
+   "objects": [
+    "circle"
+   ],
+   "motion": "A red dashed circle appears and pulses around the cub resting on the sofa.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-06"
+  },
+  {
+   "idea": "Watching the cub go upstairs and sleep in bed",
+   "objects": [
+    "arrow"
+   ],
+   "motion": "A red arrow points down at the cub lying in the large bed.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-06"
+  },
+  {
+   "idea": "Catching the cub constantly using the smartphone again",
+   "objects": [
+    "arrow"
+   ],
+   "motion": "A red arrow points directly at the cub holding and using the phone.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-06"
   }
  ],
  "wanted": {
@@ -11918,18 +11911,18 @@
   "anchor": 1,
   "chain": 1,
   "propeller": 1,
-  "glass_layer": 70,
-  "stylus_pen": 70,
-  "glass_panel": 70,
-  "transparent_layer": 70,
-  "sponge": 70,
-  "grid_paper": 70,
-  "winter_glove": 70,
-  "hand": 2,
+  "glass_layer": 75,
+  "stylus_pen": 75,
+  "glass_panel": 75,
+  "transparent_layer": 75,
+  "sponge": 75,
+  "grid_paper": 75,
+  "winter_glove": 75,
+  "hand": 3,
   "glass_cutter": 1,
   "glass_sheet": 1,
   "crack": 1,
-  "arrow": 4,
+  "arrow": 5,
   "laser_head": 1,
   "laser_beam": 1,
   "cutout_shape": 1,
@@ -11939,27 +11932,27 @@
   "cow": 1,
   "curd_pot": 1,
   "wooden_churner": 1,
-  "fire": 56,
+  "fire": 61,
   "butter_block": 1,
   "ghee_spoon": 1,
-  "hatchback": 65,
-  "muscle_car": 65,
+  "hatchback": 70,
+  "muscle_car": 70,
   "turbocharger": 150,
-  "oxygen": 65,
+  "oxygen": 70,
   "exhaust_gas": 140,
-  "fan": 65,
-  "turbine": 60,
-  "compressor_fan": 60,
-  "air": 60,
-  "suitcase": 60,
-  "turbine_wheel": 90,
-  "compressor_wheel": 45,
-  "air_molecules": 40,
-  "smooth_tyre": 120,
-  "fuel_air_mixture": 60,
-  "exhaust_pipe": 30,
-  "sensor": 25,
-  "wing": 100,
+  "fan": 70,
+  "turbine": 65,
+  "compressor_fan": 65,
+  "air": 65,
+  "suitcase": 65,
+  "turbine_wheel": 100,
+  "compressor_wheel": 50,
+  "air_molecules": 45,
+  "smooth_tyre": 135,
+  "fuel_air_mixture": 70,
+  "exhaust_pipe": 35,
+  "sensor": 30,
+  "wing": 120,
   "plastic_doll": 1,
   "clay_block": 1,
   "sculpting_tool": 1,
@@ -11969,23 +11962,34 @@
   "golden_crown": 1,
   "paint_brush": 1,
   "finished_idol": 1,
-  "sage": 15,
-  "forest": 30,
-  "anjana": 30,
+  "sage": 30,
+  "forest": 50,
+  "anjana": 40,
   "diya": 5,
-  "ayodhya": 15,
-  "lotus": 15,
+  "ayodhya": 20,
+  "lotus": 30,
   "kumbhakarna": 1,
   "trumpet": 1,
   "crown": 1,
   "clay_model": 1,
-  "sita": 1,
+  "sita": 6,
   "lakshman": 1,
   "bow": 1,
   "sword": 1,
   "wolf": 1,
   "audience": 1,
-  "arrow_indicator": 1
+  "arrow_indicator": 1,
+  "anjani": 5,
+  "kesari": 5,
+  "hanuman": 15,
+  "ignition_switch": 1,
+  "starter_motor": 1,
+  "flywheel": 1,
+  "spark": 1,
+  "school": 1,
+  "backpack": 1,
+  "notification": 1,
+  "circle": 1
  },
  "attempts": {
   "microscope": 3,
