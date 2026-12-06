@@ -1,0 +1,9 @@
+niche: Gaming
+main_topic: Robolox Mysterious story
+sub_topic: The mystery of guest 666
+category: story
+video_type: short
+mode: notes
+plan_only: false
+---
+
