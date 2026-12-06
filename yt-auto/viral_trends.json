@@ -17,5 +17,24 @@
   "instagram_read": 0,
   "added_short": 8,
   "added_long": 3
+ },
+ "gaming_roblox_horror_story": {
+  "date": "2026-12-06",
+  "themes": [
+   "Identity theft and fake avatar doppelgängers",
+   "Voice mimicking and sound-copying entities",
+   "Strict survival rules regarding duplicate players",
+   "Unsettling friend list glitches at night"
+  ],
+  "hooks": [
+   "Your friend logged off an hour ago, so who is standing there?",
+   "Whatever you do, never open a chat with your own username...",
+   "Rule number one: if your duplicate spawns, stop moving instantly.",
+   "If their avatar is wearing your exact clothes, leave immediately."
+  ],
+  "youtube_read": 15,
+  "instagram_read": 0,
+  "added_short": 8,
+  "added_long": 3
  }
 }

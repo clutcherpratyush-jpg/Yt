@@ -323,6 +323,329 @@
    "views": 19147950,
    "title": "Jason & Lucia Love Story GTA 6 | Girl Rider #shorts #gaming #youtubeshorts #games",
    "learned": "2026-12-04"
+  },
+  {
+   "quality": "winning",
+   "hook": {
+    "seconds": 2.5,
+    "pattern": "in media res chase scene with imminent physical danger",
+    "text_style": "no text hook; relies on high-tempo panic and action cues"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 3.0,
+     "shown": "injured protagonist flees inside a house as an armed chaser rounds the corner",
+     "motion": "rapid tracking pan following frantic running"
+    },
+    {
+     "beat": "build",
+     "seconds": 4.5,
+     "shown": "protagonist trips and crashes to the ground, defenseless",
+     "motion": "wide shot showing the drop and tumble"
+    },
+    {
+     "beat": "build",
+     "seconds": 3.5,
+     "shown": "antagonist corners the fallen protagonist, preparing to strike",
+     "motion": "slow ominous approach cut against terrified reaction face"
+    },
+    {
+     "beat": "twist",
+     "seconds": 1.5,
+     "shown": "translucent memory transition triggered by eye contact",
+     "motion": "white flash and memory dissolve"
+    },
+    {
+     "beat": "setup",
+     "seconds": 8.0,
+     "shown": "flashback to childhood pretend sword fight where they laugh together after falling",
+     "motion": "dynamic theatrical combat poses settling into shared laughter"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 5.0,
+     "shown": "back in reality, antagonist drops aggression and extends a hand to lift the protagonist",
+     "motion": "smooth weapon sheathing / hand extension gesture"
+    },
+    {
+     "beat": "loop",
+     "seconds": 2.5,
+     "shown": "heart icon appears over the reconciliation gesture as character accepts the hand",
+     "motion": "graphic pop-in over soft-focused background"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 1.9,
+    "cuts_per_minute": 32
+   },
+   "visual_language": "Stylized blocky 3D game aesthetic with expressive cel-shaded face textures. Contrasts warm tense indoor lighting with bright, nostalgic outdoor greens during the flashback.",
+   "animation_moves": [
+    "dynamic camera shake during sprint",
+    "ragdoll-style exaggerated floor tumble",
+    "low-angle intimidation shot",
+    "dissolve blur memory transition",
+    "exaggerated comedic laughter bounce",
+    "slow reach-out gesture",
+    "pop-in UI heart graphic"
+   ],
+   "captions": "no verbal dialogue subtitles; relies on visual body language and audio lyrics",
+   "voice": "no voiceover; emotional pop/ballad track synchronizes lyrics to the narrative shift from danger to loyalty",
+   "audio_bed": "high-energy vocal pop track that swells emotionally during the flashback and resolution",
+   "avoid": [
+    "excessive visual UI overlays that hide the character animation",
+    "dragging out the flashback beyond the emotional beat needed to explain the relationship"
+   ],
+   "why_it_works": "It uses an instant high-stakes chase to secure immediate watch time before delivering an emotional subversion of expectations. The nostalgic childhood memory twist transforms a generic action conflict into a heartfelt friendship payoff that encourages rewatching.",
+   "id": "6uUdGhDKH1U",
+   "source": "youtube",
+   "focus": "gaming_roblox_horror_story",
+   "niche": "Gaming",
+   "views": 24478424,
+   "title": "He's not the same bacon 😢💔 (3D Remake) | Roblox Story",
+   "learned": "2026-12-06"
+  },
+  {
+   "quality": "winning",
+   "hook": {
+    "seconds": 3,
+    "pattern": "Eerie rule revelation paired with an unsettling monster reveal in an ordinary setting",
+    "text_style": "High-stakes conditional rule ('In this house, if X happens, Y won't stop until Z')"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 3,
+     "shown": "Grotesque creature reaching up from under a bed with extreme creepy grin",
+     "motion": "Slow forward creep toward the lens"
+    },
+    {
+     "beat": "setup",
+     "seconds": 7,
+     "shown": "Flashback to normal family playtime establishing a lighthearted rule/catchphrase",
+     "motion": "Lively character bouncing and fast cutaways"
+    },
+    {
+     "beat": "build",
+     "seconds": 6,
+     "shown": "Parent leaves, protagonist hears disturbing escalating sounds from bedroom",
+     "motion": "Hesitant approach and door peek"
+    },
+    {
+     "beat": "build",
+     "seconds": 11,
+     "shown": "Discovery of uncanny monster torturing sibling; monster locks eyes with protagonist",
+     "motion": "Slow spine-crawling movement followed by dramatic eye contact zoom"
+    },
+    {
+     "beat": "twist",
+     "seconds": 7,
+     "shown": "Protagonist flips the threat using the setup rule; monster gets overpowered by its own weapon",
+     "motion": "Sudden retaliatory tickle action and creature writhing"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 4,
+     "shown": "Sibling comforted and defensive talisman/item left in place",
+     "motion": "Static comforting pose with pan to object"
+    },
+    {
+     "beat": "loop",
+     "seconds": 5,
+     "shown": "Monster reappears crawling out straight into screen as a fourth-wall breaking threat CTA",
+     "motion": "Rapid crawl directly toward camera to close-up jump"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 2.7,
+    "cuts_per_minute": 22
+   },
+   "visual_language": "Contrast between blocky innocent avatar characters and an unsettlingly detailed, spindly humanoid monster. Bright, child-friendly bedroom colors juxtaposed with body-horror style character design and direct eye contact.",
+   "animation_moves": [
+    "Uncanny limb stretching and spindly finger wiggling",
+    "Direct-to-camera creeping crawl",
+    "Sudden close-up zoom on facial expressions",
+    "Fast cut reaction shots between scared and aggressive states",
+    "Wiggling tickle vibration cycles",
+    "Final aggressive forward-dolly jumpscare"
+   ],
+   "captions": "Bottom-center, bold sans-serif with black drop shadow, colored single-word dynamic emphasis",
+   "voice": "Narrative bedtime-story cadence switching between suspenseful whisper-style pacing and urgent delivery",
+   "audio_bed": "Creepy atmospheric drone mixed with playful yet sinister laughing sound effects",
+   "avoid": [
+    "Generic begging like button prompts without integrating into the horror lore",
+    "Overly dark lighting that obscures 3D character readability on mobile screens"
+   ],
+   "why_it_works": "It subverts wholesome childhood tropes into uncanny surreal horror using a stark visual contrast between blocky avatars and a hyper-detailed monster. The Chekhov's gun planted in the setup gives a satisfying quick turnaround before returning to a high-retention jumpscare call to action.",
+   "id": "IipuOTS6AhM",
+   "source": "youtube",
+   "focus": "gaming_roblox_horror_story",
+   "niche": "Gaming",
+   "views": 5465642,
+   "title": "His Sister SAVED Him From The TICKLE MONSTER",
+   "learned": "2026-12-06"
+  },
+  {
+   "quality": "winning",
+   "hook": {
+    "seconds": 2.5,
+    "pattern": "Inciting sci-fi premise with immediate visual payoff",
+    "text_style": "Declarative short sentence establishing protagonist's selfish motive"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 2.5,
+     "shown": "Protagonist activates a sci-fi chamber revealing a duplicate",
+     "motion": "Camera pans from button push to rising clone"
+    },
+    {
+     "beat": "setup",
+     "seconds": 6.5,
+     "shown": "Montage of duplicate performing all tedious daily chores and tasks",
+     "motion": "Quick jump cuts matching rhythmic voiceover"
+    },
+    {
+     "beat": "build",
+     "seconds": 6.5,
+     "shown": "Duplicate escalates into usurping personal life and stalking",
+     "motion": "Dynamic tracking shot shifting to a low, unsettling angle"
+    },
+    {
+     "beat": "twist",
+     "seconds": 5.5,
+     "shown": "Protagonist attempts to dismantle device, but duplicate looms behind him",
+     "motion": "Dramatic camera reveal spinning around protagonist"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 4.5,
+     "shown": "Ambiguous aftermath where single figure emerges into doorway",
+     "motion": "Slow forward tracking shot concealing exact identity"
+    },
+    {
+     "beat": "loop",
+     "seconds": 5.5,
+     "shown": "Character resumes life with an uncanny tell that confirms the duplicate won",
+     "motion": "Medium shot zooming in slowly to an unsettling expression"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 2.2,
+    "cuts_per_minute": 27.0
+   },
+   "visual_language": "Stylized 3D low-poly character sandbox aesthetics with clean flat textures. Saturated lighting contrasts mundane indoor rooms with eerie, glowing sci-fi props.",
+   "animation_moves": [
+    "Stepped character walk cycle",
+    "Fast comedic task pantomime",
+    "Exaggerated jump-scare camera pivot",
+    "Silhouette lurking reveal in doorframe",
+    "Slow push-in on an ambiguous face",
+    "Rapid jump cut vignette progression"
+   ],
+   "captions": "Lower-third centered, bold sans-serif with bright contrasting keyword highlights synced per word.",
+   "voice": "Energetic narrative storytelling tone, crisp articulation with suspenseful micro-pauses before reveals.",
+   "audio_bed": "Upbeat comedic backing track that subtly shifts into an eerie, dissonant suspense pad.",
+   "avoid": [
+    "Overexplaining the dark twist with explicit dialogue instead of visual implication",
+    "Unnecessary screen-cluttering emojis or subscribe overlays during key suspense beats"
+   ],
+   "why_it_works": "It uses a classic 'doppelganger usurper' horror-comedy trope compressed into a lightning-fast narrative arc. The seamless transition from lighthearted convenience to eerie psychological horror keeps viewer retention locked until the final visual punchline.",
+   "id": "HHAIJHxBDWU",
+   "source": "youtube",
+   "focus": "gaming_roblox_horror_story",
+   "niche": "Gaming",
+   "views": 31613,
+   "title": "EVIL CLONE TAKES OVER… 💀 #roblox #robloxhorror #funny #animation",
+   "learned": "2026-12-06"
+  },
+  {
+   "quality": "weak_cringe",
+   "hook": {
+    "seconds": 4.5,
+    "pattern": "Routine everyday action abruptly interrupted by an eerie mechanical malfunction and impossible readout",
+    "text_style": "First-person storytelling hook introducing a familiar setting before immediate disruption"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 4.5,
+     "shown": "Character enters lift, presses button, display flickers into an impossible zero level",
+     "motion": "Camera tracking movement followed by sudden camera shake and red light switch"
+    },
+    {
+     "beat": "setup",
+     "seconds": 10.0,
+     "shown": "Doors slide open revealing a dark, derelict industrial corridor with flickering bulbs",
+     "motion": "Slow forward tracking shot entering dark corridor"
+    },
+    {
+     "beat": "build",
+     "seconds": 19.5,
+     "shown": "Character looks back to find the entrance has changed into a dead end",
+     "motion": "Pan back and quick reaction close-up"
+    },
+    {
+     "beat": "build",
+     "seconds": 29.5,
+     "shown": "A motionless figure stands down the hallway and slowly turns its head 180 degrees",
+     "motion": "Slow push-in toward static antagonist followed by unnatural head pivot"
+    },
+    {
+     "beat": "twist",
+     "seconds": 39.5,
+     "shown": "Antagonist vanishes; an interactive computer screen turns on revealing personalized data",
+     "motion": "Rapid turn to flee followed by cut to glowing monitor interface"
+    },
+    {
+     "beat": "build",
+     "seconds": 49.5,
+     "shown": "An escape door opens, leading to a secondary elevator with a single illuminated option",
+     "motion": "Tracking run forward into new lift and close-up button press"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 58.0,
+     "shown": "Exiting to apparent safety, character turns to see an evil doppelganger smiling menacingly",
+     "motion": "Medium shot turning into side-by-side reaction with glowing demonic face shift"
+    },
+    {
+     "beat": "loop",
+     "seconds": 70.0,
+     "shown": "Creepy clones step forward while asking an engaging moral question and call to action",
+     "motion": "Slow dolly back as figures stare into the lens"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 4.2,
+    "cuts_per_minute": 14
+   },
+   "visual_language": "Stylized 3D gaming assets rendered in cinematic low-key lighting, shifting from sterile cool tones to claustrophobic red emergency hues. Framing emphasizes isolation through narrow liminal hallways and tight over-the-shoulder perspective shots.",
+   "animation_moves": [
+    "Sudden camera jitter timed to ambient light flicker",
+    "Slow tracking push-in on an unsettling motionless character",
+    "Unnatural mechanical head rotation on a static body",
+    "Over-the-shoulder corridor tracking shot",
+    "Snap cut to facial expression reaction",
+    "Glitch transition overlay for digital screens",
+    "Red-eye flare overlay effect for threat escalation"
+   ],
+   "captions": "Bottom-center placement, bold minimalist sans-serif text displaying one to two words at a time synchronized to speech cadence.",
+   "voice": "Grave, measured storytelling tone with pronounced pauses before twists and ominous shifts in pacing.",
+   "audio_bed": "Atmospheric horror drone with heavy mechanical foley, synchronized glitch buzzes, and sharp stingers on visual reveals.",
+   "avoid": [
+    "Overusing cartoonish horror cliches without narrative tension",
+    "Disorienting transitions that obscure character positioning in the space",
+    "Inconsistent lighting styles between consecutive interior shots"
+   ],
+   "why_it_works": "The video leverages liminal horror tropes and escalating spatial impossibility to keep viewers locked into the mystery. Concluding with a personalized doppelganger twist provides a clean psychological payoff paired directly with an engagement-driving prompt.",
+   "id": "iNQOVrm3xCM",
+   "source": "youtube",
+   "focus": "gaming_roblox_horror_story",
+   "niche": "Gaming",
+   "views": 791,
+   "title": "MY ROBLOX CLONE WAS WAITING INSIDE FLOOR 0… 😨#shorts #viral #roblox",
+   "learned": "2026-12-06"
   }
  ]
 }
