@@ -41,8 +41,19 @@ def _validate_short(d):
             assert b not in txt, f"short sends people elsewhere ('{b}') - it must be complete by itself"
 
 
-_SPEAK = """- VOICE: write the way a real Indian creator TALKS to a friend, not the way an essay reads. Short sentences (6-14 words), contractions, small natural reactions ("pata hai kyun?", "ab socho...", "dekho", "seedhi baat ye hai"), a question every few sentences, and ONE idea per sentence. Vary sentence length. Never sound like a textbook or a news reader.
-- "speech": the SAME sentences as "narration" but written for the voice: Hindi words in Devanagari, English/technical words (GPU, turbo, FPS, Blender, battery) kept in English letters. Same number of words and same order as "narration" so the captions stay in sync. Use "," and "।" and "?" and "..." where a real speaker would pause or change tone. "narration" stays in Roman letters (Hinglish) and is what appears as captions."""
+_SPEAK_HINGLISH = """- VOICE (Hinglish): Write the way an energetic Indian storyteller TALKS to a friend — natural Hinglish (everyday conversational Hindi + simple English words like game, hero, timer, twist, level). Short punchy lines (6-13 words), cliffhanger connectors ("Lekin tabhi...", "Par kisi ko nahi pata tha...", "Ab dekho kya hota hai..."), and vivid visual verbs. Never sound like a textbook.
+- "speech": the EXACT SAME sentences as "narration" written for Hindi voice synthesis: Hindi words in Devanagari, English/tech/game terms kept in English letters. Same word count and exact word order as "narration" so word captions stay 100% in sync! Use "," and "।" and "?" and "..." for dramatic pauses. "narration" stays in Roman letters (Hinglish) for on-screen captions."""
+
+_SPEAK_ENGLISH = """- VOICE (English): Write like a fast-paced viral storyteller — vivid, conversational, active verbs, zero filler. Short punchy lines (6-13 words) with strong momentum ("Suddenly...", "That was the mistake...", "Zero left...")."""
+
+
+def _speak_rules():
+    if str(getattr(config, "LANGUAGE", "Hinglish")).lower() == "english":
+        return _SPEAK_ENGLISH
+    return _SPEAK_HINGLISH
+
+
+_SPEAK = _SPEAK_HINGLISH
 
 
 # Plain strings (not f-strings) so the JSON examples reach the model exactly as written.
@@ -92,12 +103,12 @@ def _with_fallback(fn, *a):
             config.SPEECH_DEVANAGARI = True
 
 
-def write_script(topic: str, focus=None, extra: str = "", profile=None, material_block: str = "", recipe_block: str = "", discovery_block: str = "") -> dict:
-    return _with_fallback(_write_script, topic, focus, extra, profile, material_block, recipe_block, discovery_block)
+def write_script(topic: str, focus=None, extra: str = "", profile=None, material_block: str = "", recipe_block: str = "", discovery_block: str = "", story_block: str = "") -> dict:
+    return _with_fallback(_write_script, topic, focus, extra, profile, material_block, recipe_block, discovery_block, story_block)
 
 
-def write_short_script(topic: str, long_script=None, focus=None, extra: str = "", profile=None, material_block: str = "", recipe_block: str = "", discovery_block: str = "") -> dict:
-    return _with_fallback(_write_short_script, topic, focus, extra, profile, material_block, recipe_block, discovery_block)
+def write_short_script(topic: str, long_script=None, focus=None, extra: str = "", profile=None, material_block: str = "", recipe_block: str = "", discovery_block: str = "", story_block: str = "") -> dict:
+    return _with_fallback(_write_short_script, topic, focus, extra, profile, material_block, recipe_block, discovery_block, story_block)
 
 
 def _active_profile(focus, profile):
@@ -110,14 +121,16 @@ def _active_profile(focus, profile):
     return getattr(config, "ACTIVE_PROFILE", None) or niche.build_profile("", "")
 
 
-def _write_script(topic: str, focus=None, extra: str = "", profile=None, material_block: str = "", recipe_block: str = "", discovery_block: str = "") -> dict:
+def _write_script(topic: str, focus=None, extra: str = "", profile=None, material_block: str = "", recipe_block: str = "", discovery_block: str = "", story_block: str = "") -> dict:
     prof = _active_profile(focus, profile)
     if prof.get("is_ramayana"):
-        extra_full = "\n".join(x for x in (discovery_block, extra) if x)
+        extra_full = "\n".join(x for x in (story_block, discovery_block, extra) if x)
         return llm.generate_json(_fix(ramayana_prompts.long_prompt(topic, _SPEAK, prof.get("key") or focus, extra_full)), validate=_validate)
-    prompt = f"""You write scripts for a faceless YouTube explainer channel about {prof.get('niche') or config.NICHE}, for {config.AUDIENCE}.
+    prompt = f"""You write scripts for a faceless 3D animated YouTube channel about {prof.get('niche') or config.NICHE}, for {config.AUDIENCE}.
 Topic: "{topic}"
 Language: {config.LANGUAGE}
+
+{story_block}
 
 {material_block}
 
@@ -129,15 +142,18 @@ Language: {config.LANGUAGE}
 
 Rules:
 - About {config.TARGET_WORDS} words of narration in total, split into exactly {config.SCENES} scenes (roughly equal length).
-- Scene 1 is a strong hook (a surprising question or fact). Middle scenes explain step by step, with ONE concrete analogy or example per major idea. Last scene is a short recap and a friendly call to subscribe.
-- Structure: hook -> why it matters to the viewer -> the idea in 3-4 clear steps (each step shown as something you can SEE) -> a surprising detail -> a one-line recap. Last scene: a friendly one-line reminder to subscribe.
+- MANDATORY STORY ARC:
+  * Scene 0 (STRONG HOOK): Drop straight into the central rule, danger, or shocking twist in under 15 words. Zero "Namaste/Welcome/Today we will see".
+  * Scenes 1-3 (SETUP): Introduce the hero, the setting, and why the stakes matter personally.
+  * Scenes 4-8 (ESCALATION & CRISIS): Rising conflict, mistakes, setbacks, and peak crisis with concrete visual actions.
+  * Scenes 9-10 (TWIST / TURNING POINT): The clever breakthrough or unexpected reversal.
+  * Scene {config.SCENES - 1} (PROPER ENDING): Complete satisfying payoff + final line that loops or echoes Scene 0.
 - TOPIC ANCHOR: Keep the title, hook, and every scene focused specifically on "{topic}" (not generic background on the broader category).
 - ORIGINALITY: NEVER copy sentences, wording, or scene order from YouTube videos or source pages. Write fresh narration in your own voice.
-- ACCURACY: Use ONLY facts supported by the reference material. Where sources/traditions differ, explicitly name the source or say "in some accounts". Never invent numbers, dates, or quotes.
-{_SPEAK}
+{_speak_rules()}
 - No stage directions, no emojis, no markdown.
-- "visual_keyword": 1-3 English words for generic, filmable stock footage (e.g. "city traffic", "ancient temple"). Concrete, not abstract. Use a different keyword for each scene.
-- "on_screen_text": max 5 words, shown as a headline on the animation.
+- "visual_keyword": 1-3 English words for generic, filmable stock footage. Concrete, not abstract.
+- "on_screen_text": max 5 words.
 {_LONG_VISUALS}
 
 Return ONLY JSON in this shape:
@@ -146,23 +162,23 @@ Return ONLY JSON in this shape:
   "description": "2-3 sentence description for YouTube",
   "tags": ["tag1", "tag2", "tag3", "tag4", "tag5"],
   "scenes": [
-    {{"narration": "...", "speech": "...", "visual_keyword": "...", "on_screen_text": "...", "visual": {{"type": "flow", "steps": ["..", "..", ".."]}}}}
+    {{"narration": "...", "speech": "...", "visual_keyword": "...", "on_screen_text": "...", "visual": {{"type": "kinetic", "words": ["..", "..", ".."]}}}}
   ]
 }}"""
     prompt = _fix(prompt)
     return llm.generate_json(prompt, validate=_validate)
 
 
-def _write_short_script(topic: str, focus=None, extra: str = "", profile=None, material_block: str = "", recipe_block: str = "", discovery_block: str = "") -> dict:
+def _write_short_script(topic: str, focus=None, extra: str = "", profile=None, material_block: str = "", recipe_block: str = "", discovery_block: str = "", story_block: str = "") -> dict:
     prof = _active_profile(focus, profile)
     if prof.get("is_ramayana"):
-        extra_full = "\n".join(x for x in (discovery_block, extra) if x)
+        extra_full = "\n".join(x for x in (story_block, discovery_block, extra) if x)
         return llm.generate_json(_fix(ramayana_prompts.short_prompt(topic, _SPEAK, prof.get("key") or focus, extra_full)), validate=_validate_short)
-    """A STANDALONE vertical Short/Reel with its own topic. Complete by itself:
-    hook -> the actual answer -> a satisfying last line. Never points to another video."""
-    prompt = f"""You write scripts for vertical SHORTS / REELS (35-60 seconds) for a faceless channel about {prof.get('niche') or config.NICHE}, for {config.AUDIENCE}.
+    prompt = f"""You write scripts for fast-paced 3D animated vertical SHORTS / REELS (45-65 seconds) for a channel about {prof.get('niche') or config.NICHE}, for {config.AUDIENCE}.
 Topic: "{topic}"
 Language: {config.LANGUAGE}
+
+{story_block}
 
 {material_block}
 
@@ -172,29 +188,31 @@ Language: {config.LANGUAGE}
 
 {extra}
 
-A Short/Reel is NOT a trailer. The viewer must leave knowing the full answer, so they feel they learned something and want to replay it.
+A Short/Reel is NOT a trailer. The viewer must experience a complete mini-story with a gripping start, rising tension, and a satisfying ending.
 Rules:
-- About {config.SHORT_WORDS} words of narration in total, split into exactly {config.SHORT_SCENES} scenes.
-- Scene 1 = the hook, 12 words or fewer: a surprising claim, a myth vs truth contrast, or a bold question the video then ANSWERS. Do NOT start with "Hi", "Welcome" or the channel name.
-- Middle scenes = the complete answer in clear steps (one visible cause/moment per scene) -> the surprising detail.
-- Last scene = the punchline: the answer in one short, satisfying line that connects back to the hook, so the Short loops when it replays.
-- ABSOLUTELY NO "watch the full video", "link in description", "part 2", "check the channel" or any pointer to other content. No call to action except an optional 3-word one ("follow for more").
+- About {config.SHORT_WORDS} words of narration in total, split into exactly {config.SHORT_SCENES} scenes (12-18 words per scene, 1 vivid visual action per scene).
+- MANDATORY SCENE-BY-SCENE ARC:
+  * Scene 0 (HOOK - max 12 words): Start MID-ACTION or with an irresistible rule/danger/secret (e.g., "Is sheher mein sirf 100 kadam chalne ki azaadi hai..."). NO "Hi/Namaste/Dosto".
+  * Scenes 1-2 (SETUP): Show who the hero is and the mistake/flaw that creates trouble.
+  * Scenes 3-6 (ESCALATION -> CRISIS): Things go wrong fast — countdown drops, obstacle hits, peak panic/emotion!
+  * Scenes 7-8 (TWIST / TURN): Surprising realization or bold move that flips everything.
+  * Scene {config.SHORT_SCENES - 1} (PROPER ENDING + LOOP): Clear, memorable resolution + closing punchline that connects right back to Scene 0!
+- ABSOLUTELY NO "watch the full video", "link in description", "part 2", "check the channel" or any pointer to other content.
 - TOPIC ANCHOR: The title, hook, and scenes MUST stay centered on "{topic}" — never drift into generic trivia about the parent platform/category.
 - ORIGINALITY: NEVER copy another creator's lines or structure verbatim; use only general pacing/hook patterns with fresh narration.
-- ACCURACY: Use ONLY facts supported by the reference material. Name the tradition/source when tellings differ. Never invent numbers, dates, or quotes.
-{_SPEAK}
+{_speak_rules()}
 - No stage directions, no emojis, no markdown.
-- "visual_keyword": 1-3 English words for generic, filmable VERTICAL stock footage. Concrete, not abstract.
-- "on_screen_text": max 4 words, shown as a headline on the animation.
+- "visual_keyword": 1-3 English words.
+- "on_screen_text": max 4 words.
 {_SHORT_VISUALS}{style.visual_hint()}
 
 Return ONLY JSON in this shape:
 {{
   "title": "curiosity-driven plain-words title under 60 characters, include the main search keyword, NO hashtags and no emojis",
-  "description": "1-2 sentence description that also states the answer",
+  "description": "1-2 sentence description",
   "tags": ["tag1", "tag2", "tag3"],
   "scenes": [
-    {{"narration": "...", "speech": "...", "visual_keyword": "...", "on_screen_text": "...", "visual": {{"type": "flow", "steps": ["..", "..", ".."]}}}}
+    {{"narration": "...", "speech": "...", "visual_keyword": "...", "on_screen_text": "...", "visual": {{"type": "kinetic", "words": ["..", "..", ".."]}}}}
   ]
 }}"""
     prompt = _fix(prompt)
