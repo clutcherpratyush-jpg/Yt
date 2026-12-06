@@ -351,6 +351,27 @@
    "notes": "Dynamic 3D cinematic camera tracking and rhythmic cuts synchronize seamlessly with the emotional music build-up and drop. The seamless camera transition zooming into a framed picture to bridge the present chase and childhood flashback drives strong narrative pacing.",
    "mode": "gaming_roblox_horror_story",
    "learned": "2026-12-06"
+  },
+  "trend_GsOXJv6t6Es": {
+   "format": "vertical",
+   "source": "gemini",
+   "style": {
+    "shot_len": 3.9,
+    "hook_shot_len": 5.0,
+    "zoom": 0.05,
+    "transition": 0.15,
+    "studio": true,
+    "caption_highlight": false,
+    "caption_y": null
+   },
+   "visual_types": [
+    "3D character animation",
+    "gameplay simulation",
+    "mobile UI overlay"
+   ],
+   "notes": "The video leverages machinima-style 3D animated storytelling using popular cartoon characters staged within a city sandbox environment. Quick cutaways between driving sequences and character phone call overlays create dramatic pacing and narrative urgency.",
+   "mode": "cartoon_motu_patlu",
+   "learned": "2026-12-06"
   }
  }
 }
