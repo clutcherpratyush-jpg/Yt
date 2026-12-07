@@ -327,6 +327,280 @@
   {
    "quality": "winning",
    "hook": {
+    "seconds": 5,
+    "pattern": "Establishing a mysterious world rule with an absolute taboo",
+    "text_style": "Declarative world-building statement setting up an ominous forbidden action"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 5,
+     "shown": "Atmospheric shot of central vehicle with a forbidden option visible on the menu",
+     "motion": "Slow establishing pan to close-up"
+    },
+    {
+     "beat": "setup",
+     "seconds": 15,
+     "shown": "Explanation of the curse mechanics and introduction of the trapped character",
+     "motion": "Rapid character focus cuts with subtle camera drift"
+    },
+    {
+     "beat": "build",
+     "seconds": 17,
+     "shown": "Melancholic daily routine and visual evidence of unending time passing",
+     "motion": "Cinematic tracking shot following vehicle at dusk"
+    },
+    {
+     "beat": "build",
+     "seconds": 13,
+     "shown": "Contrast of joyful daytime service against the central figure's silent deprivation",
+     "motion": "Dynamic product presentation cut to deadpan character close-up"
+    },
+    {
+     "beat": "build",
+     "seconds": 12,
+     "shown": "Introduction of the reckless challenger character and narrator's passive complicity",
+     "motion": "Medium push-in on expressive characters"
+    },
+    {
+     "beat": "build",
+     "seconds": 13,
+     "shown": "The taboo item is ordered; time slows and onlookers freeze in collective dread",
+     "motion": "Dramatic tension holds with minimal character movement"
+    },
+    {
+     "beat": "twist",
+     "seconds": 16,
+     "shown": "Immediate supernatural transformation and identity transfer taking hold",
+     "motion": "Particle burst with animated character morphing"
+    },
+    {
+     "beat": "build",
+     "seconds": 11,
+     "shown": "Narrator epiphany identifying the overlooked loophole in the curse",
+     "motion": "Low-angle determined push-in on narrator"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 18,
+     "shown": "Narrator performs the sacrificial act of kindness; emotional release and curse reversal",
+     "motion": "Soft camera drift around weeping character"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 15,
+     "shown": "Long-awaited emotional reunion under the symbolic landmark",
+     "motion": "Wide exterior tracking shot into emotional character hug"
+    },
+    {
+     "beat": "loop",
+     "seconds": 11,
+     "shown": "Lighthearted new routine and comedic unresolved secret",
+     "motion": "Medium shot shifting into final curious stare"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 2.4,
+    "cuts_per_minute": 25
+   },
+   "visual_language": "Stylized block-toy 3D aesthetic contrasted with cinematic golden-hour and twilight lighting. Expressive 2D face decals against saturated, clean suburban environment sets.",
+   "animation_moves": [
+    "Snap cut between extreme facial expressions",
+    "Slow suspense push-in on stationary characters",
+    "Mesh and texture morphing during supernatural transformations",
+    "Cinematic tracking follow-shots of moving vehicles",
+    "Floating glowing particles to signify magical consequence",
+    "Exaggerated squash-and-stretch body gestures for comedic relief"
+   ],
+   "captions": "Center-screen, bold sans-serif font with high-contrast text and a bright single-word highlight tracking vocal cadence",
+   "voice": "Intimate, steady campfire-storyteller cadence with rhythmic pauses before key narrative reveals",
+   "audio_bed": "Subtle nostalgic synth drone underneath an eerie, progressively slowing music-box chime theme",
+   "avoid": [
+    "Over-explaining magical lore instead of showing its human consequence",
+    "Static scenes without camera drift or ambient atmospheric motion",
+    "Unearned emotional beats without establishing long-term sacrifice"
+   ],
+   "why_it_works": "It hooks viewers with an irresistible 'urban legend' rule and sustains interest through tight narrative pacing and genuine emotional stakes. The resolution delivers satisfaction not through violence, but through a heartwarming loophole driven by empathy.",
+   "id": "t8Uzg7KvwQo",
+   "source": "youtube",
+   "focus": "gaming_robolox_mysterious_story",
+   "niche": "Gaming",
+   "views": 1858227,
+   "title": "Never Order The Mystery Flavor ❓ #roblox #robloxstory",
+   "learned": "2026-12-06"
+  },
+  {
+   "quality": "winning",
+   "hook": {
+    "seconds": 2.0,
+    "pattern": "Curiosity gap driven by creepy gaming urban legend",
+    "text_style": "Bold dynamic word-by-word text with emphasis on 'SADDEST' and 'disappeared'"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 2,
+     "shown": "Zoomed-in Roblox avatar avatar with glowing dramatic overlay and large text",
+     "motion": "Fast push-in with flash transition"
+    },
+    {
+     "beat": "setup",
+     "seconds": 12,
+     "shown": "Eerie dark Roblox gameplay footage depicting Sadkid246's story context",
+     "motion": "Slow pan across screenshot logs with glitch overlays"
+    },
+    {
+     "beat": "climax",
+     "seconds": 25,
+     "shown": "Key chat log reveal and mysterious messages linked to Tiffany123maganda9",
+     "motion": "Rapid zoom-in to chat text with red highlight effect"
+    },
+    {
+     "beat": "resolution",
+     "seconds": 38,
+     "shown": "Unresolved mystery visual with lingering avatar image",
+     "motion": "Slow pull-out to black fade"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 1.8,
+    "cuts_per_minute": 33
+   },
+   "visual_language": "Dark atmospheric Roblox visuals mixed with high-contrast text overlays, vignette lighting, and red accent highlights.",
+   "animation_moves": [
+    "whip pan transition",
+    "glitch effect on text reveal",
+    "fast camera push-in",
+    "red spotlight focus"
+   ],
+   "captions": "Center-screen kinetic text with word-by-word active highlight (yellow and bright red).",
+   "voice": "Suspenseful storytelling tone with expressive pauses and dramatic inflections.",
+   "audio_bed": "Unsettling ambient creepypasta drone with low risers and glitch audio cues.",
+   "avoid": [
+    "Static unedited screenshots",
+    "Long slow exposition before the hook",
+    "Small hard-to-read chat text"
+   ],
+   "why_it_works": "Leverages the strong Roblox creepypasta genre by using emotional trigger words ('SADDEST', 'disturbing') and structured story beats that keep younger viewers engaged until the mystery reveal.",
+   "id": "V0CmrJEOQEA",
+   "source": "youtube_meta",
+   "focus": "gaming_robolox_mysterious_story",
+   "niche": "Gaming",
+   "views": 488075,
+   "title": "The SADDEST roblox player story😭 (Tiffany123maganda9) #roblox #shorts #sadkid246",
+   "learned": "2026-12-06"
+  },
+  {
+   "quality": "winning",
+   "hook": {
+    "seconds": 2.0,
+    "pattern": "Urban legend mystery question",
+    "text_style": "bold high-contrast question overlay"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 2,
+     "shown": "Eerie silhouette of Guest 666 avatar with large question text",
+     "motion": "rapid zoom-in with glitch effect"
+    },
+    {
+     "beat": "setup",
+     "seconds": 8,
+     "shown": "Historical Roblox lore footage and creepypasta backstory",
+     "motion": "fast whip pans and highlight callouts"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 5,
+     "shown": "Final verdict on the myth origins with channel call-to-action",
+     "motion": "scale down to channel icon"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 1.8,
+    "cuts_per_minute": 33
+   },
+   "visual_language": "Atmospheric, dark gaming aesthetic featuring high-contrast red/white kinetic text and eerie overlay effects.",
+   "animation_moves": [
+    "glitch transition",
+    "kinetic text pop",
+    "dramatic push-in"
+   ],
+   "captions": "animated center-screen word-by-word captions with custom highlight colors",
+   "voice": "dramatic, fast-paced narration with clear emphasis on mystery keywords",
+   "audio_bed": "tense synth ambient track paired with glitch impact sound effects",
+   "avoid": [
+    "excessive fluff before asking the core question",
+    "monotone delivery",
+    "low resolution gameplay clips"
+   ],
+   "why_it_works": "Taps into nostalgia and popular gaming mythology (Roblox Guest 666) with a direct, intriguing question hook that leverages high search volume and viewer curiosity.",
+   "id": "lv6BnVwNXLo",
+   "source": "youtube_meta",
+   "focus": "gaming_robolox_mysterious_story",
+   "niche": "Gaming",
+   "views": 172178,
+   "title": "Is Guest 666 Real ?...",
+   "learned": "2026-12-06"
+  },
+  {
+   "quality": "weak_cringe",
+   "hook": {
+    "seconds": 2.5,
+    "pattern": "Sensationalist cliffhanger storytime hook",
+    "text_style": "Dramatic doppelganger story premise with high-energy emojis"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 3,
+     "shown": "Clickbait visual of identical characters with shocked expressions",
+     "motion": "Fast push-in zoom"
+    },
+    {
+     "beat": "setup",
+     "seconds": 8,
+     "shown": "Narrative story exposition with dramatic voiceover and dynamic subtitles",
+     "motion": "Kinetic text slide"
+    },
+    {
+     "beat": "cliffhanger_",
+     "seconds": 14,
+     "shown": "Unresolved tension moment prompting user interaction or Part 2",
+     "motion": "Screen shake freeze frame"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 1.8,
+    "cuts_per_minute": 33
+   },
+   "visual_language": "Overly saturated stock or AI story visuals with exaggerated kinetic text overlays and reaction emojis.",
+   "animation_moves": [
+    "abrupt zoom-in",
+    "text pop-in effect",
+    "dramatic screen shake"
+   ],
+   "captions": "oversized center-aligned colored text with bold outlines",
+   "voice": "dramatic exaggerated text-to-speech or melodramatic narrator voice",
+   "audio_bed": "suspenseful riser music with sudden silence cuts",
+   "avoid": [
+    "unresolved artificial cliffhangers",
+    "over-exaggerated fake storytime premises",
+    "excessive clickbait emoji titles without narrative resolution"
+   ],
+   "why_it_works": "Leverages a strong curiosity gap and familiar creepy doppelganger tropes to drive initial clicks, though engagement suffers from lack of genuine narrative payoff.",
+   "id": "jfKktuujIok",
+   "source": "youtube_meta",
+   "focus": "gaming_robolox_mysterious_story",
+   "niche": "Gaming",
+   "views": 1023836,
+   "title": "There Were TWO Moms In The KITCHEN 😱🥞",
+   "learned": "2026-12-06"
+  },
+  {
+   "quality": "winning",
+   "hook": {
     "seconds": 2.5,
     "pattern": "in media res chase scene with imminent physical danger",
     "text_style": "no text hook; relies on high-tempo panic and action cues"
@@ -650,280 +924,6 @@
   {
    "quality": "winning",
    "hook": {
-    "seconds": 5,
-    "pattern": "Establishing a mysterious world rule with an absolute taboo",
-    "text_style": "Declarative world-building statement setting up an ominous forbidden action"
-   },
-   "structure": [
-    {
-     "beat": "hook",
-     "seconds": 5,
-     "shown": "Atmospheric shot of central vehicle with a forbidden option visible on the menu",
-     "motion": "Slow establishing pan to close-up"
-    },
-    {
-     "beat": "setup",
-     "seconds": 15,
-     "shown": "Explanation of the curse mechanics and introduction of the trapped character",
-     "motion": "Rapid character focus cuts with subtle camera drift"
-    },
-    {
-     "beat": "build",
-     "seconds": 17,
-     "shown": "Melancholic daily routine and visual evidence of unending time passing",
-     "motion": "Cinematic tracking shot following vehicle at dusk"
-    },
-    {
-     "beat": "build",
-     "seconds": 13,
-     "shown": "Contrast of joyful daytime service against the central figure's silent deprivation",
-     "motion": "Dynamic product presentation cut to deadpan character close-up"
-    },
-    {
-     "beat": "build",
-     "seconds": 12,
-     "shown": "Introduction of the reckless challenger character and narrator's passive complicity",
-     "motion": "Medium push-in on expressive characters"
-    },
-    {
-     "beat": "build",
-     "seconds": 13,
-     "shown": "The taboo item is ordered; time slows and onlookers freeze in collective dread",
-     "motion": "Dramatic tension holds with minimal character movement"
-    },
-    {
-     "beat": "twist",
-     "seconds": 16,
-     "shown": "Immediate supernatural transformation and identity transfer taking hold",
-     "motion": "Particle burst with animated character morphing"
-    },
-    {
-     "beat": "build",
-     "seconds": 11,
-     "shown": "Narrator epiphany identifying the overlooked loophole in the curse",
-     "motion": "Low-angle determined push-in on narrator"
-    },
-    {
-     "beat": "payoff",
-     "seconds": 18,
-     "shown": "Narrator performs the sacrificial act of kindness; emotional release and curse reversal",
-     "motion": "Soft camera drift around weeping character"
-    },
-    {
-     "beat": "payoff",
-     "seconds": 15,
-     "shown": "Long-awaited emotional reunion under the symbolic landmark",
-     "motion": "Wide exterior tracking shot into emotional character hug"
-    },
-    {
-     "beat": "loop",
-     "seconds": 11,
-     "shown": "Lighthearted new routine and comedic unresolved secret",
-     "motion": "Medium shot shifting into final curious stare"
-    }
-   ],
-   "pacing": {
-    "avg_shot_seconds": 2.4,
-    "cuts_per_minute": 25
-   },
-   "visual_language": "Stylized block-toy 3D aesthetic contrasted with cinematic golden-hour and twilight lighting. Expressive 2D face decals against saturated, clean suburban environment sets.",
-   "animation_moves": [
-    "Snap cut between extreme facial expressions",
-    "Slow suspense push-in on stationary characters",
-    "Mesh and texture morphing during supernatural transformations",
-    "Cinematic tracking follow-shots of moving vehicles",
-    "Floating glowing particles to signify magical consequence",
-    "Exaggerated squash-and-stretch body gestures for comedic relief"
-   ],
-   "captions": "Center-screen, bold sans-serif font with high-contrast text and a bright single-word highlight tracking vocal cadence",
-   "voice": "Intimate, steady campfire-storyteller cadence with rhythmic pauses before key narrative reveals",
-   "audio_bed": "Subtle nostalgic synth drone underneath an eerie, progressively slowing music-box chime theme",
-   "avoid": [
-    "Over-explaining magical lore instead of showing its human consequence",
-    "Static scenes without camera drift or ambient atmospheric motion",
-    "Unearned emotional beats without establishing long-term sacrifice"
-   ],
-   "why_it_works": "It hooks viewers with an irresistible 'urban legend' rule and sustains interest through tight narrative pacing and genuine emotional stakes. The resolution delivers satisfaction not through violence, but through a heartwarming loophole driven by empathy.",
-   "id": "t8Uzg7KvwQo",
-   "source": "youtube",
-   "focus": "gaming_robolox_mysterious_story",
-   "niche": "Gaming",
-   "views": 1858227,
-   "title": "Never Order The Mystery Flavor ❓ #roblox #robloxstory",
-   "learned": "2026-12-06"
-  },
-  {
-   "quality": "winning",
-   "hook": {
-    "seconds": 2.0,
-    "pattern": "Curiosity gap driven by creepy gaming urban legend",
-    "text_style": "Bold dynamic word-by-word text with emphasis on 'SADDEST' and 'disappeared'"
-   },
-   "structure": [
-    {
-     "beat": "hook",
-     "seconds": 2,
-     "shown": "Zoomed-in Roblox avatar avatar with glowing dramatic overlay and large text",
-     "motion": "Fast push-in with flash transition"
-    },
-    {
-     "beat": "setup",
-     "seconds": 12,
-     "shown": "Eerie dark Roblox gameplay footage depicting Sadkid246's story context",
-     "motion": "Slow pan across screenshot logs with glitch overlays"
-    },
-    {
-     "beat": "climax",
-     "seconds": 25,
-     "shown": "Key chat log reveal and mysterious messages linked to Tiffany123maganda9",
-     "motion": "Rapid zoom-in to chat text with red highlight effect"
-    },
-    {
-     "beat": "resolution",
-     "seconds": 38,
-     "shown": "Unresolved mystery visual with lingering avatar image",
-     "motion": "Slow pull-out to black fade"
-    }
-   ],
-   "pacing": {
-    "avg_shot_seconds": 1.8,
-    "cuts_per_minute": 33
-   },
-   "visual_language": "Dark atmospheric Roblox visuals mixed with high-contrast text overlays, vignette lighting, and red accent highlights.",
-   "animation_moves": [
-    "whip pan transition",
-    "glitch effect on text reveal",
-    "fast camera push-in",
-    "red spotlight focus"
-   ],
-   "captions": "Center-screen kinetic text with word-by-word active highlight (yellow and bright red).",
-   "voice": "Suspenseful storytelling tone with expressive pauses and dramatic inflections.",
-   "audio_bed": "Unsettling ambient creepypasta drone with low risers and glitch audio cues.",
-   "avoid": [
-    "Static unedited screenshots",
-    "Long slow exposition before the hook",
-    "Small hard-to-read chat text"
-   ],
-   "why_it_works": "Leverages the strong Roblox creepypasta genre by using emotional trigger words ('SADDEST', 'disturbing') and structured story beats that keep younger viewers engaged until the mystery reveal.",
-   "id": "V0CmrJEOQEA",
-   "source": "youtube_meta",
-   "focus": "gaming_robolox_mysterious_story",
-   "niche": "Gaming",
-   "views": 488075,
-   "title": "The SADDEST roblox player story😭 (Tiffany123maganda9) #roblox #shorts #sadkid246",
-   "learned": "2026-12-06"
-  },
-  {
-   "quality": "winning",
-   "hook": {
-    "seconds": 2.0,
-    "pattern": "Urban legend mystery question",
-    "text_style": "bold high-contrast question overlay"
-   },
-   "structure": [
-    {
-     "beat": "hook",
-     "seconds": 2,
-     "shown": "Eerie silhouette of Guest 666 avatar with large question text",
-     "motion": "rapid zoom-in with glitch effect"
-    },
-    {
-     "beat": "setup",
-     "seconds": 8,
-     "shown": "Historical Roblox lore footage and creepypasta backstory",
-     "motion": "fast whip pans and highlight callouts"
-    },
-    {
-     "beat": "payoff",
-     "seconds": 5,
-     "shown": "Final verdict on the myth origins with channel call-to-action",
-     "motion": "scale down to channel icon"
-    }
-   ],
-   "pacing": {
-    "avg_shot_seconds": 1.8,
-    "cuts_per_minute": 33
-   },
-   "visual_language": "Atmospheric, dark gaming aesthetic featuring high-contrast red/white kinetic text and eerie overlay effects.",
-   "animation_moves": [
-    "glitch transition",
-    "kinetic text pop",
-    "dramatic push-in"
-   ],
-   "captions": "animated center-screen word-by-word captions with custom highlight colors",
-   "voice": "dramatic, fast-paced narration with clear emphasis on mystery keywords",
-   "audio_bed": "tense synth ambient track paired with glitch impact sound effects",
-   "avoid": [
-    "excessive fluff before asking the core question",
-    "monotone delivery",
-    "low resolution gameplay clips"
-   ],
-   "why_it_works": "Taps into nostalgia and popular gaming mythology (Roblox Guest 666) with a direct, intriguing question hook that leverages high search volume and viewer curiosity.",
-   "id": "lv6BnVwNXLo",
-   "source": "youtube_meta",
-   "focus": "gaming_robolox_mysterious_story",
-   "niche": "Gaming",
-   "views": 172178,
-   "title": "Is Guest 666 Real ?...",
-   "learned": "2026-12-06"
-  },
-  {
-   "quality": "weak_cringe",
-   "hook": {
-    "seconds": 2.5,
-    "pattern": "Sensationalist cliffhanger storytime hook",
-    "text_style": "Dramatic doppelganger story premise with high-energy emojis"
-   },
-   "structure": [
-    {
-     "beat": "hook",
-     "seconds": 3,
-     "shown": "Clickbait visual of identical characters with shocked expressions",
-     "motion": "Fast push-in zoom"
-    },
-    {
-     "beat": "setup",
-     "seconds": 8,
-     "shown": "Narrative story exposition with dramatic voiceover and dynamic subtitles",
-     "motion": "Kinetic text slide"
-    },
-    {
-     "beat": "cliffhanger_",
-     "seconds": 14,
-     "shown": "Unresolved tension moment prompting user interaction or Part 2",
-     "motion": "Screen shake freeze frame"
-    }
-   ],
-   "pacing": {
-    "avg_shot_seconds": 1.8,
-    "cuts_per_minute": 33
-   },
-   "visual_language": "Overly saturated stock or AI story visuals with exaggerated kinetic text overlays and reaction emojis.",
-   "animation_moves": [
-    "abrupt zoom-in",
-    "text pop-in effect",
-    "dramatic screen shake"
-   ],
-   "captions": "oversized center-aligned colored text with bold outlines",
-   "voice": "dramatic exaggerated text-to-speech or melodramatic narrator voice",
-   "audio_bed": "suspenseful riser music with sudden silence cuts",
-   "avoid": [
-    "unresolved artificial cliffhangers",
-    "over-exaggerated fake storytime premises",
-    "excessive clickbait emoji titles without narrative resolution"
-   ],
-   "why_it_works": "Leverages a strong curiosity gap and familiar creepy doppelganger tropes to drive initial clicks, though engagement suffers from lack of genuine narrative payoff.",
-   "id": "jfKktuujIok",
-   "source": "youtube_meta",
-   "focus": "gaming_robolox_mysterious_story",
-   "niche": "Gaming",
-   "views": 1023836,
-   "title": "There Were TWO Moms In The KITCHEN 😱🥞",
-   "learned": "2026-12-06"
-  },
-  {
-   "quality": "winning",
-   "hook": {
     "seconds": 2.0,
     "pattern": "Emotional shock narrative hook featuring beloved character twist",
     "text_style": "Dramatic emotional Hindi title with sad emoji"
@@ -1141,6 +1141,224 @@
    "views": 32592555,
    "title": "Muh mai motu patlu 🤯😱 #comedy #funny #cutebaby #shortsfeed #viralvideo  #motupatlu",
    "learned": "2026-12-06"
+  },
+  {
+   "quality": "winning",
+   "hook": {
+    "seconds": 2.5,
+    "pattern": "Lore mystery hook highlighting iconic horror element",
+    "text_style": "punchy lore question"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 3,
+     "shown": "Dramatic gameplay clip of the Rat King reveal",
+     "motion": "fast whip-pan zoom"
+    },
+    {
+     "beat": "setup",
+     "seconds": 10,
+     "shown": "Timeline graphics and Seattle Lakehill Hospital map layout",
+     "motion": "slow push-in with map highlighting"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 15,
+     "shown": "Visual breakdown of fused infected over 25 years of mutation",
+     "motion": "split-screen layer reveal"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 2.2,
+    "cuts_per_minute": 27
+   },
+   "visual_language": "Atmospheric dark gaming footage with high-contrast text overlays and crisp visual diagrams.",
+   "animation_moves": [
+    "slow push-in",
+    "kinetic typography",
+    "red circle callouts",
+    "fade transition"
+   ],
+   "captions": "bold lower-third text with active-word color pop",
+   "voice": "narrative-driven, intense, clear storytelling tone",
+   "audio_bed": "dark ambient suspense drone with quiet atmospheric clicks",
+   "avoid": [
+    "overly long channels intros",
+    "unsupported fan theories",
+    "low quality screen captures"
+   ],
+   "why_it_works": "Taps into a massive existing fan base's curiosity about a legendary boss monster using high-paced visual lore breakdowns that retain viewers through fast narrative payoffs.",
+   "id": "11X15Lx0F-s",
+   "source": "youtube_meta",
+   "focus": "gaming_the_last_zombie",
+   "niche": "Gaming",
+   "views": 1227724,
+   "title": "The Origin of The Rat King in The Last of Us Part II",
+   "learned": "2026-12-07"
+  },
+  {
+   "quality": "winning",
+   "hook": {
+    "seconds": 2.0,
+    "pattern": "Counter-intuitive game mechanics curiosity gap",
+    "text_style": "concise bold statement"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 2,
+     "shown": "Gameplay footage highlighting glowing red last zombie",
+     "motion": "snap zoom to subject"
+    },
+    {
+     "beat": "setup",
+     "seconds": 6,
+     "shown": "Contrast between tedious searching in classic round-based shooters vs Mortuus QoL feature",
+     "motion": "side-by-side fast cuts"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 12,
+     "shown": "Seamless horde clear visual followed by Steam wishlist CTA overlay",
+     "motion": "smooth tracking camera to UI highlight"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 2.0,
+    "cuts_per_minute": 30
+   },
+   "visual_language": "High-contrast dark gameplay environment with glowing red visual cues and crisp kinetic overlay text.",
+   "animation_moves": [
+    "snap zoom",
+    "glow effect highlight",
+    "pop-in text reveal"
+   ],
+   "captions": "large center kinetic captions with dynamic color highlights",
+   "voice": "energetic, direct-to-point gaming commentary",
+   "audio_bed": "upbeat tactical synth beat with accentuated sound effects",
+   "avoid": [
+    "slow channel intros",
+    "obscured gameplay UI",
+    "unfocused rambling"
+   ],
+   "why_it_works": "Directly targets a famous player frustration in round-based zombie games (finding the last enemy), instantly demonstrating a quality-of-life feature in Mortuus to convert high curiosity into Steam wishlists.",
+   "id": "OTzoxi3SG6Q",
+   "source": "youtube_meta",
+   "focus": "gaming_the_last_zombie",
+   "niche": "Gaming",
+   "views": 17863,
+   "title": "The Last Zombie Glowing Red Is a Good Thing",
+   "learned": "2026-12-07"
+  },
+  {
+   "quality": "winning",
+   "hook": {
+    "seconds": 2.0,
+    "pattern": "urgency-driven high stakes countdown",
+    "text_style": "concise"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 2,
+     "shown": "three minutes to midnight urgency title",
+     "motion": "quick zoom"
+    },
+    {
+     "beat": "setup",
+     "seconds": 8,
+     "shown": "final gift wrapping and zombie threat",
+     "motion": "pan"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 12,
+     "shown": "ultimate survival resolution",
+     "motion": "highlight"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 2.5,
+    "cuts_per_minute": 24
+   },
+   "visual_language": "Clean high-contrast background with clear focal subject and kinetic text.",
+   "animation_moves": [
+    "slow push-in",
+    "word-synced highlight",
+    "scale reveal"
+   ],
+   "captions": "large bottom-center highlighted captions",
+   "voice": "confident, steady pace with hook emphasis",
+   "audio_bed": "subtle ambient bed",
+   "avoid": [
+    "clickbait exaggeration",
+    "cluttered text",
+    "slow 5-second intro"
+   ],
+   "why_it_works": "Strong episodic storytelling with high-stakes holiday survival theme and active audience engagement prompt.",
+   "id": "nEVWbQCQgrk",
+   "source": "youtube_meta",
+   "focus": "gaming_the_last_zombie",
+   "niche": "Gaming",
+   "views": 1569,
+   "title": "Midnight. One Gift Left. 🎄 Part 5 (Final) #animation #christmas #story #zombie#final#santa",
+   "learned": "2026-12-07"
+  },
+  {
+   "quality": "weak_cringe",
+   "hook": {
+    "seconds": 1.5,
+    "pattern": "Abrupt dramatic zombie jump-scare or sudden gameplay chaos in Sakura School Simulator",
+    "text_style": "Dramatic high-contrast text overlay with excessive emojis"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 1.5,
+     "shown": "Zombie character lunging at main avatar",
+     "motion": "sudden camera snap"
+    },
+    {
+     "beat": "setup",
+     "seconds": 6.0,
+     "shown": "Avatar running through school yard with over-the-top text dialogue",
+     "motion": "chaotic camera panning"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 7.5,
+     "shown": "Abrupt cliffhanger or nonsensical zombie transformation",
+     "motion": "freeze frame zoom"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 1.8,
+    "cuts_per_minute": 33
+   },
+   "visual_language": "Mobile gameplay capture of Sakura School Simulator with high saturation, cluttered game UI, and high-contrast text overlays.",
+   "animation_moves": [
+    "abrupt camera cuts",
+    "clunky character ragdoll",
+    "text screen shake"
+   ],
+   "captions": "bright yellow screen-center pop-up text",
+   "voice": "high-pitched robotic text-to-speech with exaggerated emotional tone",
+   "audio_bed": "overused dramatic suspense music mixed with stock zombie scream SFX",
+   "avoid": [
+    "hashtag-dense description spam",
+    "repetitive low-effort zombie tropes",
+    "unresolved cliffhangers without substance",
+    "robotic, grating text-to-speech voiceovers"
+   ],
+   "why_it_works": "Captures high passive view counts by riding popular game keywords (Sakura School Simulator) and zombie themes aimed at younger viewers, despite low engagement depth.",
+   "id": "-_OuxzEniqQ",
+   "source": "youtube_meta",
+   "focus": "gaming_the_last_zombie",
+   "niche": "Gaming",
+   "views": 278812,
+   "title": "Latest Zombie Stories in Sakura | Sakura School Simulator #sakuraschoolsimulator #shorts #shortsfeed",
+   "learned": "2026-12-07"
   }
  ]
 }
