@@ -11490,103 +11490,6 @@
  },
  "examples": [
   {
-   "idea": "Microscopic internal stress points push against each other inside the glass.",
-   "objects": [
-    "glass_sheet",
-    "arrow"
-   ],
-   "motion": "Opposing arrows glow and pulse outward within the glass sheet to show trapped tension.",
-   "video": "uP0Z-gyNwUQ",
-   "added": "2026-12-01"
-  },
-  {
-   "idea": "A modern laser focuses precise thermal energy along a complex path.",
-   "objects": [
-    "laser_head",
-    "laser_beam",
-    "glass_sheet"
-   ],
-   "motion": "The laser head glides horizontally while firing a sharp laser beam onto the glass sheet.",
-   "video": "uP0Z-gyNwUQ",
-   "added": "2026-12-01"
-  },
-  {
-   "idea": "A perfectly smooth complex shape lifts out without any rough cracks.",
-   "objects": [
-    "glass_sheet",
-    "cutout_shape"
-   ],
-   "motion": "The intricate cutout shape elevates smoothly upward from the center of the glass sheet.",
-   "video": "uP0Z-gyNwUQ",
-   "added": "2026-12-01"
-  },
-  {
-   "idea": "Why does one kilogram of pure ghee cost three thousand rupees?",
-   "objects": [
-    "ghee_jar",
-    "price_tag"
-   ],
-   "motion": "The price tag pops up beside a central glowing ghee jar.",
-   "video": "kONrdNllOG8",
-   "added": "2026-12-01"
-  },
-  {
-   "idea": "Making just one kilogram requires twenty five liters of milk.",
-   "objects": [
-    "milk_can"
-   ],
-   "motion": "Multiple milk cans slide in from the left to stack up.",
-   "video": "kONrdNllOG8",
-   "added": "2026-12-01"
-  },
-  {
-   "idea": "It uses milk from free-grazing indigenous A2 breed cows.",
-   "objects": [
-    "cow"
-   ],
-   "motion": "A flat cow graphic pans smoothly across the screen.",
-   "video": "kONrdNllOG8",
-   "added": "2026-12-01"
-  },
-  {
-   "idea": "The milk is turned into curd and traditional hand-churned butter.",
-   "objects": [
-    "curd_pot",
-    "wooden_churner"
-   ],
-   "motion": "The wooden churner rotates back and forth inside the pot.",
-   "video": "kONrdNllOG8",
-   "added": "2026-12-01"
-  },
-  {
-   "idea": "Butter is slowly simmered on a low fire to yield ghee.",
-   "objects": [
-    "fire",
-    "butter_block"
-   ],
-   "motion": "Fire graphics flicker underneath a melting block of butter.",
-   "video": "kONrdNllOG8",
-   "added": "2026-12-01"
-  },
-  {
-   "idea": "The final result is nutrient-rich aromatic pure golden ghee.",
-   "objects": [
-    "ghee_spoon"
-   ],
-   "motion": "A golden spoon lifts upward dripping shiny liquid ghee.",
-   "video": "kONrdNllOG8",
-   "added": "2026-12-01"
-  },
-  {
-   "idea": "Introducing the plastic doll base used for the Kumbhkaran craft.",
-   "objects": [
-    "plastic_doll"
-   ],
-   "motion": "The plastic doll slides in from the left to center screen.",
-   "video": "PmhknQegrjM",
-   "added": "2026-12-04"
-  },
-  {
    "idea": "Wrapping wet modeling clay around the plastic doll body.",
    "objects": [
     "plastic_doll",
@@ -11891,6 +11794,106 @@
    "motion": "A red arrow points directly at the cub holding and using the phone.",
    "video": "uXlZho3Y8Zw",
    "added": "2026-12-06"
+  },
+  {
+   "idea": "Tracking the young lion for twenty-four hours",
+   "objects": [
+    "clock"
+   ],
+   "motion": "A red alarm clock graphic pops up on screen.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-07"
+  },
+  {
+   "idea": "Checking if the young lion goes to school",
+   "objects": [
+    "school"
+   ],
+   "motion": "A picture showing a school building appears on screen.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-07"
+  },
+  {
+   "idea": "Starting the monitoring challenge",
+   "objects": [
+    "snake"
+   ],
+   "motion": "A snake character graphic waves on screen.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-07"
+  },
+  {
+   "idea": "Receiving a social media notification",
+   "objects": [
+    "notification_box"
+   ],
+   "motion": "A social media notification pop-up appears at the top.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-07"
+  },
+  {
+   "idea": "Spotting the young lion sitting on the couch",
+   "objects": [
+    "red_circle"
+   ],
+   "motion": "A dotted red circle graphic highlights the young lion.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-07"
+  },
+  {
+   "idea": "Following him as he lies on the bed",
+   "objects": [
+    "arrow"
+   ],
+   "motion": "A red arrow graphic points toward the bed.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-07"
+  },
+  {
+   "idea": "Turning the key sends electrical power from battery to starter motor",
+   "objects": [
+    "hand",
+    "key",
+    "battery",
+    "wire",
+    "starter_motor"
+   ],
+   "motion": "A hand twists the key, sending glowing electrical current flowing through wires from the battery to the starter motor.",
+   "video": "Tg4YeS2pQ_k",
+   "added": "2026-12-07"
+  },
+  {
+   "idea": "The starter motor spins the engine flywheel",
+   "objects": [
+    "starter_motor",
+    "flywheel",
+    "engine"
+   ],
+   "motion": "The starter motor activates and rotates its gear against the large flywheel.",
+   "video": "Tg4YeS2pQ_k",
+   "added": "2026-12-07"
+  },
+  {
+   "idea": "The rotating flywheel drives pistons up and down",
+   "objects": [
+    "flywheel",
+    "piston",
+    "engine"
+   ],
+   "motion": "The spinning flywheel moves the internal crankshaft, pumping the pistons up and down inside the cylinders.",
+   "video": "Tg4YeS2pQ_k",
+   "added": "2026-12-07"
+  },
+  {
+   "idea": "Cylinders ignite fuel to keep the engine running on its own",
+   "objects": [
+    "piston",
+    "spark",
+    "engine"
+   ],
+   "motion": "Fiery sparks burst inside each cylinder as the pistons pump continuously.",
+   "video": "Tg4YeS2pQ_k",
+   "added": "2026-12-07"
   }
  ],
  "wanted": {
@@ -11911,18 +11914,18 @@
   "anchor": 1,
   "chain": 1,
   "propeller": 1,
-  "glass_layer": 75,
-  "stylus_pen": 75,
-  "glass_panel": 75,
-  "transparent_layer": 75,
-  "sponge": 75,
-  "grid_paper": 75,
-  "winter_glove": 75,
-  "hand": 3,
+  "glass_layer": 80,
+  "stylus_pen": 80,
+  "glass_panel": 80,
+  "transparent_layer": 80,
+  "sponge": 80,
+  "grid_paper": 80,
+  "winter_glove": 80,
+  "hand": 4,
   "glass_cutter": 1,
   "glass_sheet": 1,
   "crack": 1,
-  "arrow": 5,
+  "arrow": 6,
   "laser_head": 1,
   "laser_beam": 1,
   "cutout_shape": 1,
@@ -11932,27 +11935,27 @@
   "cow": 1,
   "curd_pot": 1,
   "wooden_churner": 1,
-  "fire": 61,
+  "fire": 66,
   "butter_block": 1,
   "ghee_spoon": 1,
-  "hatchback": 70,
-  "muscle_car": 70,
+  "hatchback": 75,
+  "muscle_car": 75,
   "turbocharger": 150,
-  "oxygen": 70,
+  "oxygen": 75,
   "exhaust_gas": 140,
-  "fan": 70,
-  "turbine": 65,
-  "compressor_fan": 65,
-  "air": 65,
-  "suitcase": 65,
-  "turbine_wheel": 100,
-  "compressor_wheel": 50,
-  "air_molecules": 45,
-  "smooth_tyre": 135,
-  "fuel_air_mixture": 70,
-  "exhaust_pipe": 35,
-  "sensor": 30,
-  "wing": 120,
+  "fan": 75,
+  "turbine": 70,
+  "compressor_fan": 70,
+  "air": 70,
+  "suitcase": 70,
+  "turbine_wheel": 110,
+  "compressor_wheel": 55,
+  "air_molecules": 50,
+  "smooth_tyre": 150,
+  "fuel_air_mixture": 80,
+  "exhaust_pipe": 40,
+  "sensor": 35,
+  "wing": 140,
   "plastic_doll": 1,
   "clay_block": 1,
   "sculpting_tool": 1,
@@ -11962,34 +11965,39 @@
   "golden_crown": 1,
   "paint_brush": 1,
   "finished_idol": 1,
-  "sage": 30,
-  "forest": 50,
-  "anjana": 40,
+  "sage": 45,
+  "forest": 70,
+  "anjana": 50,
   "diya": 5,
-  "ayodhya": 20,
-  "lotus": 30,
+  "ayodhya": 25,
+  "lotus": 45,
   "kumbhakarna": 1,
   "trumpet": 1,
   "crown": 1,
   "clay_model": 1,
-  "sita": 6,
+  "sita": 11,
   "lakshman": 1,
   "bow": 1,
   "sword": 1,
   "wolf": 1,
   "audience": 1,
   "arrow_indicator": 1,
-  "anjani": 5,
-  "kesari": 5,
-  "hanuman": 15,
+  "anjani": 10,
+  "kesari": 10,
+  "hanuman": 30,
   "ignition_switch": 1,
-  "starter_motor": 1,
-  "flywheel": 1,
-  "spark": 1,
-  "school": 1,
+  "starter_motor": 2,
+  "flywheel": 2,
+  "spark": 2,
+  "school": 2,
   "backpack": 1,
   "notification": 1,
-  "circle": 1
+  "circle": 1,
+  "snake": 1,
+  "notification_box": 1,
+  "red_circle": 1,
+  "key": 1,
+  "wire": 1
  },
  "attempts": {
   "microscope": 3,
