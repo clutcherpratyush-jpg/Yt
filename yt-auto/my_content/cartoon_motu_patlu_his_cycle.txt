@@ -1,9 +1,0 @@
-niche: Cartoon
-main_topic: Motu patlu
-sub_topic: His cycle
-category: story
-video_type: short
-mode: notes
-plan_only: false
----
-

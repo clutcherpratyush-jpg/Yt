@@ -1,9 +1,0 @@
-niche: Gaming
-main_topic: Roblox horror story
-sub_topic: The clone user
-category: story
-video_type: short
-mode: notes
-plan_only: false
----
-
