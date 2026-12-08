@@ -20,31 +20,35 @@ on:
         options: ["auto", "story_3d", "studio", "ramayana"]
         default: "auto"
       language:
-        description: "Narration language (Hinglish = Hindi voice + Roman captions)"
+        description: "Narration language (English = natural storytelling voice, Hinglish = Hindi voice + Roman captions)"
         type: choice
-        options: ["Hinglish", "English"]
-        default: "Hinglish"
+        options: ["English", "Hinglish"]
+        default: "English"
       niche:
-        description: "YOUR CONTENT - 0. Niche / Category (e.g. Mythology, Cars, Finance, Tech, or ramayana). Empty = default"
-        type: string
-        default: ""
-      focus:
-        description: "Optional preset subject: ramayana, hanuman, angad, ravana, sita, lakshman (used only if Niche/Topic are empty)"
-        type: string
-        default: ""
-      main_topic:
-        description: "YOUR CONTENT - 1. Main topic (e.g. Hanuman, Angad, Ramayana, or any new topic). Leave empty for automatic topics"
-        type: string
-        default: ""
-      sub_topic:
-        description: "YOUR CONTENT - 2. Sub topic (e.g. Sanjeevani mountain). Empty = the bot chooses"
+        description: "YOUR CONTENT - 0. Niche (e.g. Gaming, Cartoon, Mythology, Tech, Finance — any, empty = default)"
         type: string
         default: ""
       category:
-        description: "YOUR CONTENT - 3. Category of content"
+        description: "YOUR CONTENT - 1. Category of content"
         type: choice
         options: ["Story", "Surprising facts", "Life lessons", "Relatable / POV", "Character profile", "Myth vs truth", "Quick question and answer"]
         default: "Story"
+      domain:
+        description: "YOUR CONTENT - 2. Which sub-niche / game / show inside Niche? (e.g. Roblox, Minecraft, Motu Patlu, Naruto — any, empty = auto)"
+        type: string
+        default: ""
+      main_topic:
+        description: "YOUR CONTENT - 3. Topic (e.g. Brookhaven, The Last Human in the City, Motu, Hanuman — empty = bot picks trending)"
+        type: string
+        default: ""
+      sub_topic:
+        description: "YOUR CONTENT - 4. Sub-topic (e.g. Secret Vault, The Mysterious Radio, His Cycle — empty = bot picks)"
+        type: string
+        default: ""
+      focus:
+        description: "Legacy optional preset override (used only if Niche, Domain and Topic are all empty)"
+        type: string
+        default: ""
       video_type:
         description: "YOUR CONTENT - 4. Type of video"
         type: choice
@@ -129,10 +133,11 @@ jobs:
           key: kokoro-82m-v1
 
       - name: Create your content brief from the answers above
-        if: ${{ github.event_name == 'workflow_dispatch' && (inputs.niche != '' || inputs.main_topic != '' || inputs.sub_topic != '' || inputs.notes != '') }}
+        if: ${{ github.event_name == 'workflow_dispatch' && (inputs.niche != '' || inputs.domain != '' || inputs.main_topic != '' || inputs.sub_topic != '' || inputs.notes != '') }}
         run: python brief.py --from-env
         env:
           BRIEF_NICHE: ${{ inputs.niche }}
+          BRIEF_DOMAIN: ${{ inputs.domain }}
           BRIEF_MAIN: ${{ inputs.main_topic }}
           BRIEF_SUB: ${{ inputs.sub_topic }}
           BRIEF_CATEGORY: ${{ inputs.category }}
@@ -147,6 +152,7 @@ jobs:
         env:
           FOCUS: ${{ github.event_name == 'workflow_dispatch' && inputs.focus || '' }}
           BRIEF_NICHE: ${{ github.event_name == 'workflow_dispatch' && inputs.niche || '' }}
+          BRIEF_DOMAIN: ${{ github.event_name == 'workflow_dispatch' && inputs.domain || '' }}
           BRIEF_MAIN: ${{ github.event_name == 'workflow_dispatch' && inputs.main_topic || '' }}
           BRIEF_SUB: ${{ github.event_name == 'workflow_dispatch' && inputs.sub_topic || '' }}
           BRIEF_CATEGORY: ${{ github.event_name == 'workflow_dispatch' && inputs.category || '' }}
@@ -154,6 +160,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
           GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
 
@@ -163,12 +171,15 @@ jobs:
         env:
           FOCUS: ${{ github.event_name == 'workflow_dispatch' && inputs.focus || '' }}
           BRIEF_NICHE: ${{ github.event_name == 'workflow_dispatch' && inputs.niche || '' }}
+          BRIEF_DOMAIN: ${{ github.event_name == 'workflow_dispatch' && inputs.domain || '' }}
           BRIEF_MAIN: ${{ github.event_name == 'workflow_dispatch' && inputs.main_topic || '' }}
           BRIEF_SUB: ${{ github.event_name == 'workflow_dispatch' && inputs.sub_topic || '' }}
           BRIEF_CATEGORY: ${{ github.event_name == 'workflow_dispatch' && inputs.category || '' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
           GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
 
       - name: Research viral topics on YouTube and Instagram for your niche (free, optional)
@@ -177,12 +188,15 @@ jobs:
         env:
           FOCUS: ${{ github.event_name == 'workflow_dispatch' && inputs.focus || '' }}
           BRIEF_NICHE: ${{ github.event_name == 'workflow_dispatch' && inputs.niche || '' }}
+          BRIEF_DOMAIN: ${{ github.event_name == 'workflow_dispatch' && inputs.domain || '' }}
           BRIEF_MAIN: ${{ github.event_name == 'workflow_dispatch' && inputs.main_topic || '' }}
           BRIEF_SUB: ${{ github.event_name == 'workflow_dispatch' && inputs.sub_topic || '' }}
           BRIEF_CATEGORY: ${{ github.event_name == 'workflow_dispatch' && inputs.category || '' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
           GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -194,6 +208,7 @@ jobs:
         env:
           FOCUS: ${{ github.event_name == 'workflow_dispatch' && inputs.focus || '' }}
           BRIEF_NICHE: ${{ github.event_name == 'workflow_dispatch' && inputs.niche || '' }}
+          BRIEF_DOMAIN: ${{ github.event_name == 'workflow_dispatch' && inputs.domain || '' }}
           BRIEF_MAIN: ${{ github.event_name == 'workflow_dispatch' && inputs.main_topic || '' }}
           BRIEF_SUB: ${{ github.event_name == 'workflow_dispatch' && inputs.sub_topic || '' }}
           BRIEF_CATEGORY: ${{ github.event_name == 'workflow_dispatch' && inputs.category || '' }}
@@ -201,6 +216,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
           GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -213,9 +230,10 @@ jobs:
           TEST_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.test_mode && '1' || '' }}
           PLAN_ONLY: ${{ github.event_name == 'workflow_dispatch' && (inputs.plan_only && '1' || '0') || '' }}
           VISUAL_STYLE_OVERRIDE: ${{ github.event_name == 'workflow_dispatch' && inputs.visual_style != 'auto' && inputs.visual_style || '' }}
-          LANGUAGE_OVERRIDE: ${{ github.event_name == 'workflow_dispatch' && inputs.language || 'Hinglish' }}
+          LANGUAGE_OVERRIDE: ${{ github.event_name == 'workflow_dispatch' && inputs.language || 'English' }}
           FOCUS: ${{ github.event_name == 'workflow_dispatch' && inputs.focus || '' }}
           BRIEF_NICHE: ${{ github.event_name == 'workflow_dispatch' && inputs.niche || '' }}
+          BRIEF_DOMAIN: ${{ github.event_name == 'workflow_dispatch' && inputs.domain || '' }}
           BRIEF_MAIN: ${{ github.event_name == 'workflow_dispatch' && inputs.main_topic || '' }}
           BRIEF_SUB: ${{ github.event_name == 'workflow_dispatch' && inputs.sub_topic || '' }}
           BRIEF_CATEGORY: ${{ github.event_name == 'workflow_dispatch' && inputs.category || '' }}
@@ -223,8 +241,11 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
           GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
