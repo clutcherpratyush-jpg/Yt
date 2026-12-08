@@ -4,114 +4,6 @@
    "quality": "winning",
    "hook": {
     "seconds": 2.0,
-    "pattern": "urgency-driven topic explanation hook",
-    "text_style": "concise"
-   },
-   "structure": [
-    {
-     "beat": "hook",
-     "seconds": 2,
-     "shown": "important title highlight",
-     "motion": "quick zoom"
-    },
-    {
-     "beat": "setup",
-     "seconds": 8,
-     "shown": "roka fruits gameplay context",
-     "motion": "pan"
-    },
-    {
-     "beat": "payoff",
-     "seconds": 12,
-     "shown": "stand out mechanics reveal",
-     "motion": "highlight"
-    }
-   ],
-   "pacing": {
-    "avg_shot_seconds": 2.5,
-    "cuts_per_minute": 24
-   },
-   "visual_language": "Clean high-contrast background with clear focal subject and kinetic text.",
-   "animation_moves": [
-    "slow push-in",
-    "word-synced highlight",
-    "scale reveal"
-   ],
-   "captions": "large bottom-center highlighted captions",
-   "voice": "confident, steady pace with hook emphasis",
-   "audio_bed": "subtle ambient bed",
-   "avoid": [
-    "clickbait exaggeration",
-    "cluttered text",
-    "slow 5-second intro"
-   ],
-   "why_it_works": "High view velocity and strong engagement driven by addressing a specific, searched-for mechanic in a popular Roblox game crossover.",
-   "id": "D6VipAnJyOk",
-   "source": "youtube_meta",
-   "focus": "gaming_roblox_game",
-   "niche": "gaming",
-   "views": 884053,
-   "title": "IMPORTANT ROKA FRUITS EXPLAINED IN STAND OUT #roblox #jjba #standout #robloxgames",
-   "learned": "2026-12-04"
-  },
-  {
-   "quality": "weak_cringe",
-   "hook": {
-    "seconds": 2.0,
-    "pattern": "question‑based curiosity hook with emojis (e.g., \"SOLVED?!? 🔍\")",
-    "text_style": "concise"
-   },
-   "structure": [
-    {
-     "beat": "hook",
-     "seconds": 2,
-     "shown": "bold headline with emojis",
-     "motion": "quick zoom"
-    },
-    {
-     "beat": "setup",
-     "seconds": 8,
-     "shown": "context visual of Roblox game screen",
-     "motion": "pan"
-    },
-    {
-     "beat": "payoff",
-     "seconds": 12,
-     "shown": "key reveal of classification solution",
-     "motion": "highlight"
-    }
-   ],
-   "pacing": {
-    "avg_shot_seconds": 2.5,
-    "cuts_per_minute": 24
-   },
-   "visual_language": "Bright high‑contrast background featuring the Dandy avatar, kinetic on‑screen text, and minimal clutter",
-   "animation_moves": [
-    "slow push‑in",
-    "word‑synced highlight",
-    "scale reveal"
-   ],
-   "captions": "large bottom‑center highlighted captions",
-   "voice": "confident, steady pace with extra emphasis on the opening hook",
-   "audio_bed": "subtle ambient bed with low‑key game sounds",
-   "avoid": [
-    "clickbait exaggeration",
-    "cluttered text",
-    "slow 5‑second intro"
-   ],
-   "why_it_works": "The title mixes mystery (\"SOLVED?!?\"), emojis, and multiple hashtags to trigger curiosity and algorithmic surfacing. High view count despite low engagement rate indicates viewers click out of intrigue, a hallmark of weak‑cringe clickbait patterns.",
-   "id": "4nSuxuJ_IQ0",
-   "source": "youtube_meta",
-   "focus": "gaming_roblox_game",
-   "niche": "gaming",
-   "views": 753358,
-   "title": "DANDY'S WORLD CLASSIFICATIONS SOLVED?!?! 🔍 | #dandysworld #dandysworldroblox #roblox #dandy #horror",
-   "learned": "2026-12-04"
-  },
-  {
-   "quality": "winning",
-   "hook": {
-    "seconds": 2.0,
     "pattern": "generic hook style inferred from title",
     "text_style": "concise"
    },
@@ -1359,6 +1251,232 @@
    "views": 278812,
    "title": "Latest Zombie Stories in Sakura | Sakura School Simulator #sakuraschoolsimulator #shorts #shortsfeed",
    "learned": "2026-12-07"
+  },
+  {
+   "quality": "winning",
+   "hook": {
+    "seconds": 2.0,
+    "pattern": "Curiosity challenge prompt paired with viral music hook",
+    "text_style": "bold dynamic overlay with emojis"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 2,
+     "shown": "Title text prompt with mushroom build preview",
+     "motion": "quick snap zoom"
+    },
+    {
+     "beat": "setup",
+     "seconds": 10,
+     "shown": "Fast-paced side-by-side or sequential 3-player build progress",
+     "motion": "rapid cuts and visual pans"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 8,
+     "shown": "Final side-by-side comparison visual synced to audio climax",
+     "motion": "dramatic sweep highlight"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 1.5,
+    "cuts_per_minute": 40
+   },
+   "visual_language": "Vibrant high-saturation Minecraft gameplay with split-screen multi-perspective visual layout.",
+   "animation_moves": [
+    "fast split-screen snap",
+    "zoom-in reveal",
+    "beat-synced text pop"
+   ],
+   "captions": "vibrant kinetic text centered with high-contrast outline",
+   "voice": "music-driven format with minimal or punchy SFX",
+   "audio_bed": "trending Christmas music audio bed synced to visual build milestones",
+   "avoid": [
+    "slow build intro",
+    "static camera angles",
+    "un-synced audio transitions"
+   ],
+   "why_it_works": "Combines a recognizable viral holiday audio trend with a highly engaging multi-player build challenge, creating immediate curiosity and high visual replayability.",
+   "id": "NpRigpyQhsU",
+   "source": "youtube_meta",
+   "focus": "gaming_story_minecraft_d0a27e37",
+   "niche": "Gaming",
+   "domain": "Minecraft",
+   "category": "Story",
+   "views": 2404226,
+   "title": "Minecraft 3-Player Mushroom House....🤔 (All I Want for Christmas Is You) #minecraft #shorts",
+   "learned": "2026-12-08"
+  },
+  {
+   "quality": "winning",
+   "hook": {
+    "seconds": 2.0,
+    "pattern": "Relatable situational premise ('When X needs Y')",
+    "text_style": "Bold situational text overlay"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 2,
+     "shown": "Iron Golem wandering aimlessly with text premise on screen",
+     "motion": "quick snap zoom"
+    },
+    {
+     "beat": "setup",
+     "seconds": 12,
+     "shown": "Fast timelapse of building a custom iron-golem themed house",
+     "motion": "smooth kinetic panning"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 6,
+     "shown": "Final cozy house reveal with Iron Golem inside",
+     "motion": "cinematic slow orbit"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 1.5,
+    "cuts_per_minute": 40
+   },
+   "visual_language": "Vibrant Minecraft gameplay with clean shaders, centered focal subject, and dynamic build cuts.",
+   "animation_moves": [
+    "quick snap zoom",
+    "pop-in text effect",
+    "cinematic camera orbit"
+   ],
+   "captions": "high-contrast center captions with dynamic word highlights",
+   "voice": "expressive upbeat voiceover setting up the narrative premise",
+   "audio_bed": "catchy trending audio bed with comedic sound effects",
+   "avoid": [
+    "irrelevant hashtag spam in content",
+    "sluggish building pacing",
+    "delayed premise payoff"
+   ],
+   "why_it_works": "Taps into Minecraft character lore with a fun storytelling prompt ('a house for a retired golem') that hooks viewers immediately and delivers a fast, satisfying visual build payoff.",
+   "id": "r_H1mUsZaMo",
+   "source": "youtube_meta",
+   "focus": "gaming_story_minecraft_d0a27e37",
+   "niche": "Gaming",
+   "domain": "Minecraft",
+   "category": "Story",
+   "views": 2398726,
+   "title": "When retired iron golem need a house.. #minecraft #usa",
+   "learned": "2026-12-08"
+  },
+  {
+   "quality": "winning",
+   "hook": {
+    "seconds": 2.0,
+    "pattern": "Direct problem statement pairing high-stakes tension with immediate visual visual setup",
+    "text_style": "bold punchy text overlay"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 2,
+     "shown": "vulnerable village setup or imminent threat visual",
+     "motion": "rapid zoom-in"
+    },
+    {
+     "beat": "setup",
+     "seconds": 8,
+     "shown": "step-by-step defense builds, wall placements, or strategy execution",
+     "motion": "fast whip-cuts"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 10,
+     "shown": "village successfully defending against assault with satisfying destruction/outcomes",
+     "motion": "dynamic tracking camera"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 1.8,
+    "cuts_per_minute": 33
+   },
+   "visual_language": "Vibrant high-contrast game/3D render footage with clear focal action, emphasized icon overlays, and kinetic visual cues.",
+   "animation_moves": [
+    "snap zoom",
+    "pop-in UI elements",
+    "highlight callouts",
+    "directional pan"
+   ],
+   "captions": "dynamic bold word-by-word animated captions centered on screen",
+   "voice": "energetic, fast-paced authoritative voiceover",
+   "audio_bed": "driving rhythmic background track paired with sharp mechanical/impact SFX",
+   "avoid": [
+    "unnecessary channel intros",
+    "slow ambient panning",
+    "cluttered text overlays"
+   ],
+   "why_it_works": "Taps into a universally recognized objective ('protecting a village') with immediate actionable satisfaction, utilizing high visual velocity to maximize watch time and retention.",
+   "id": "Mr1sGsB3pCM",
+   "source": "youtube_meta",
+   "focus": "gaming_story_minecraft_d0a27e37",
+   "niche": "Gaming",
+   "domain": "Minecraft",
+   "category": "Story",
+   "views": 8341529,
+   "title": "How To Protect A Village 🏰",
+   "learned": "2026-12-08"
+  },
+  {
+   "quality": "weak_cringe",
+   "hook": {
+    "seconds": 2.0,
+    "pattern": "Unbelievable time-challenge claim paired with sensational reaction emojis",
+    "text_style": "Exaggerated curiosity-driven headline"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 2,
+     "shown": "Dramatic claim of building something complex in 1 minute",
+     "motion": "snap zoom to subject"
+    },
+    {
+     "beat": "setup",
+     "seconds": 8,
+     "shown": "Ultra-fast timelapse sequence of construction",
+     "motion": "rapid cuts"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 15,
+     "shown": "Final build reveal with forced enthusiasm",
+     "motion": "slow push-in with spark effects"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 1.5,
+    "cuts_per_minute": 40
+   },
+   "visual_language": "Hyper-saturated short-form video with aggressive text overlays, floating emojis, and fast-paced editing.",
+   "animation_moves": [
+    "hyper-speed timelapse",
+    "pop-in emoji graphics",
+    "dramatic snap zoom"
+   ],
+   "captions": "bright yellow auto-generated kinetic captions in impact font",
+   "voice": "hyper-enthusiastic, high-pitch narrative voice with rushed delivery",
+   "audio_bed": "fast-paced trending upbeat background track",
+   "avoid": [
+    "misleading time claims",
+    "overusing mind-blown emojis",
+    "hyperactive fast-talking narration without real substance",
+    "clickbait payoff that fails to deliver on the title promise"
+   ],
+   "why_it_works": "Massive view count driven by algorithmic push and time-limit curiosity, but low engagement rate points to a clickbait promise that leaves viewers mildly dissatisfied.",
+   "id": "1C8fo2wA-yU",
+   "source": "youtube_meta",
+   "focus": "gaming_story_minecraft_d0a27e37",
+   "niche": "Gaming",
+   "domain": "Minecraft",
+   "category": "Story",
+   "views": 11360696,
+   "title": "He Built This In Just 1 Minute 🤯🤯 #shorts",
+   "learned": "2026-12-08"
   }
  ]
 }
