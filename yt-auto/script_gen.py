@@ -44,13 +44,13 @@ def _validate_short(d):
 _SPEAK_HINGLISH = """- VOICE (Hinglish): Write the way an energetic Indian storyteller TALKS to a friend — natural Hinglish (everyday conversational Hindi + simple English words like game, hero, timer, twist, level). Short punchy lines (6-13 words), cliffhanger connectors ("Lekin tabhi...", "Par kisi ko nahi pata tha...", "Ab dekho kya hota hai..."), and vivid visual verbs. Never sound like a textbook.
 - "speech": the EXACT SAME sentences as "narration" written for Hindi voice synthesis: Hindi words in Devanagari, English/tech/game terms kept in English letters. Same word count and exact word order as "narration" so word captions stay 100% in sync! Use "," and "।" and "?" and "..." for dramatic pauses. "narration" stays in Roman letters (Hinglish) for on-screen captions."""
 
-_SPEAK_ENGLISH = """- VOICE (English): Write like a fast-paced viral storyteller — vivid, conversational, active verbs, zero filler. Short punchy lines (6-13 words) with strong momentum ("Suddenly...", "That was the mistake...", "Zero left...")."""
+_SPEAK_ENGLISH = """- VOICE (English): Write in the authentic voice and energy matching the Subject & Category in the blueprint (playful witty adventure for cartoons, vivid dramatic storytelling for epics/mysteries, crisp engaging narration for facts/profiles). Short rhythmic sentences with natural cadence, expressive dialogue quotes where fitting, and zero generic AI filler."""
 
 
 def _speak_rules():
-    if str(getattr(config, "LANGUAGE", "Hinglish")).lower() == "english":
-        return _SPEAK_ENGLISH
-    return _SPEAK_HINGLISH
+    if str(getattr(config, "LANGUAGE", "English")).lower() == "hinglish":
+        return _SPEAK_HINGLISH
+    return _SPEAK_ENGLISH
 
 
 _SPEAK = _SPEAK_HINGLISH
@@ -127,7 +127,7 @@ def _write_script(topic: str, focus=None, extra: str = "", profile=None, materia
         extra_full = "\n".join(x for x in (story_block, discovery_block, extra) if x)
         return llm.generate_json(_fix(ramayana_prompts.long_prompt(topic, _SPEAK, prof.get("key") or focus, extra_full)), validate=_validate)
     prompt = f"""You write scripts for a faceless 3D animated YouTube channel about {prof.get('niche') or config.NICHE}, for {config.AUDIENCE}.
-Topic: "{topic}"
+Topic: "{topic}" | Domain/Universe: "{prof.get('domain') or '(auto)'}" | Main Topic: "{prof.get('main_topic') or topic}" | Sub-Topic: "{prof.get('sub_topic') or '(none)'}" | Category: "{prof.get('category') or 'Story'}"
 Language: {config.LANGUAGE}
 
 {story_block}
@@ -148,7 +148,7 @@ Rules:
   * Scenes 4-8 (ESCALATION & CRISIS): Rising conflict, mistakes, setbacks, and peak crisis with concrete visual actions.
   * Scenes 9-10 (TWIST / TURNING POINT): The clever breakthrough or unexpected reversal.
   * Scene {config.SCENES - 1} (PROPER ENDING): Complete satisfying payoff + final line that loops or echoes Scene 0.
-- TOPIC ANCHOR: Keep the title, hook, and every scene focused specifically on "{topic}" (not generic background on the broader category).
+- TOPIC ANCHOR & PLOT FIREWALL: Keep the title, hook, and every scene locked 100% to "{topic}" within Domain "{prof.get('domain') or prof.get('niche') or config.NICHE}". Take visual style/mood from researched trends, but take 100% of the plot, characters, and facts from Topic + Sub-Topic + Research (never copy plotlines from reference viral videos).
 - ORIGINALITY: NEVER copy sentences, wording, or scene order from YouTube videos or source pages. Write fresh narration in your own voice.
 {_speak_rules()}
 - No stage directions, no emojis, no markdown.
@@ -174,8 +174,9 @@ def _write_short_script(topic: str, focus=None, extra: str = "", profile=None, m
     if prof.get("is_ramayana"):
         extra_full = "\n".join(x for x in (story_block, discovery_block, extra) if x)
         return llm.generate_json(_fix(ramayana_prompts.short_prompt(topic, _SPEAK, prof.get("key") or focus, extra_full)), validate=_validate_short)
-    prompt = f"""You write scripts for fast-paced 3D animated vertical SHORTS / REELS (45-65 seconds) for a channel about {prof.get('niche') or config.NICHE}, for {config.AUDIENCE}.
-Topic: "{topic}"
+    prompt = f"""You write scripts for immersive 3D animated vertical SHORTS / REELS (75-100 seconds) for a channel about {prof.get('niche') or config.NICHE}, targeting {config.AUDIENCE}.
+Topic: "{topic}" | Domain/Universe: "{prof.get('domain') or '(auto)'}"
+Main Topic: "{prof.get('main_topic') or topic}" | Sub-Topic: "{prof.get('sub_topic') or '(none)'}" | Category: "{prof.get('category') or 'Story'}"
 Language: {config.LANGUAGE}
 
 {story_block}
@@ -188,18 +189,20 @@ Language: {config.LANGUAGE}
 
 {extra}
 
-A Short/Reel is NOT a trailer. The viewer must experience a complete mini-story with a gripping start, rising tension, and a satisfying ending.
+A Short/Reel must feel like a complete miniature animated film true to "{prof.get('niche') or config.NICHE}" and "{topic}" — NOT a generic dark-horror/Roblox template.
 Rules:
-- About {config.SHORT_WORDS} words of narration in total, split into exactly {config.SHORT_SCENES} scenes (12-18 words per scene, 1 vivid visual action per scene).
-- MANDATORY SCENE-BY-SCENE ARC:
-  * Scene 0 (HOOK - max 12 words): Start MID-ACTION or with an irresistible rule/danger/secret (e.g., "Is sheher mein sirf 100 kadam chalne ki azaadi hai..."). NO "Hi/Namaste/Dosto".
-  * Scenes 1-2 (SETUP): Show who the hero is and the mistake/flaw that creates trouble.
-  * Scenes 3-6 (ESCALATION -> CRISIS): Things go wrong fast — countdown drops, obstacle hits, peak panic/emotion!
-  * Scenes 7-8 (TWIST / TURN): Surprising realization or bold move that flips everything.
-  * Scene {config.SHORT_SCENES - 1} (PROPER ENDING + LOOP): Clear, memorable resolution + closing punchline that connects right back to Scene 0!
+- About {config.SHORT_WORDS} words of narration in total, split into {config.SHORT_SCENES} cohesive scenes (15-24 words per scene).
+- FOLLOW THE SUBJECT & STORY BLUEPRINT ABOVE:
+  * Scene 0 (STRONG HOOK): Drop straight into an iconic action, dilemma, joke, or hook true to the topic & category. NO "Hi/Welcome" and NO generic clickbait ("Never do X...").
+  * Scenes 1-3 (CHARACTERS & WORLD): Show the real characters acting true to their researched personalities/habits alongside the key sub-topic element or skill.
+  * Scenes 4-8 (ESCALATION & JOURNEY): Continuous visual adventure, comedic chaos, or factual progression true to the topic's actual setting — every beat visibly acts out what is spoken.
+  * Scenes 9-{config.SHORT_SCENES - 1} (CLIMAX & PAYOFF): Pay off the setup cleanly with a memorable punchline, twist, lesson, or takeaway that ties back to Scene 0!
+- Optional scene voice/overlay tags (use sparingly only where dramatic):
+  * "speaker": "narrator" (default), "radio" (speaker/broadcast), or "npc" (short character dialogue line).
+  * "note_text": short readable text (max 10 words) ONLY when a readable sign/note/clue appears; otherwise "".
 - ABSOLUTELY NO "watch the full video", "link in description", "part 2", "check the channel" or any pointer to other content.
-- TOPIC ANCHOR: The title, hook, and scenes MUST stay centered on "{topic}" — never drift into generic trivia about the parent platform/category.
-- ORIGINALITY: NEVER copy another creator's lines or structure verbatim; use only general pacing/hook patterns with fresh narration.
+- TOPIC ANCHOR & PLOT FIREWALL: Keep the title, characters, setting, and every scene focused specifically on "{topic}" within Domain "{prof.get('domain') or prof.get('niche') or config.NICHE}". Take ONLY visual/character/camera/music styling from viral reference Shorts; take 100% of plot, character identities, and facts from Topic + Sub-Topic + Research.
+- ORIGINALITY: NEVER copy another creator's lines or structure verbatim.
 {_speak_rules()}
 - No stage directions, no emojis, no markdown.
 - "visual_keyword": 1-3 English words.
@@ -212,7 +215,7 @@ Return ONLY JSON in this shape:
   "description": "1-2 sentence description",
   "tags": ["tag1", "tag2", "tag3"],
   "scenes": [
-    {{"narration": "...", "speech": "...", "visual_keyword": "...", "on_screen_text": "...", "visual": {{"type": "kinetic", "words": ["..", "..", ".."]}}}}
+    {{"narration": "...", "speech": "...", "speaker": "narrator", "note_text": "", "visual_keyword": "...", "on_screen_text": "...", "visual": {{"type": "kinetic", "words": ["..", "..", ".."]}}}}
   ]
 }}"""
     prompt = _fix(prompt)
