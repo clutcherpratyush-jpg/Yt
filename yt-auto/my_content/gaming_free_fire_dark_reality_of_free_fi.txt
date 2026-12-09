@@ -1,0 +1,10 @@
+niche: Gaming
+domain: Free fire
+main_topic: Dark reality of free fire
+sub_topic: Skylord
+category: story
+video_type: short
+mode: notes
+plan_only: false
+---
+

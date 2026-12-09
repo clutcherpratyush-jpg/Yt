@@ -329,6 +329,66 @@
     "caption_y": null,
     "music_volume": 0.4
    }
+  },
+  "trend_gaming_story_free_fire_413b2800_aOGAhypzexY": {
+   "format": "vertical",
+   "source": "gemini",
+   "style": {
+    "shot_len": 3.2,
+    "hook_shot_len": 2.5,
+    "zoom": 0.07,
+    "transition": 0.15,
+    "studio": true,
+    "caption_highlight": false,
+    "caption_y": null
+   },
+   "visual_types": [
+    "3D game character showcase",
+    "menu UI inspection",
+    "reaction meme inserts",
+    "stylized digital lighting"
+   ],
+   "visual_blueprint": {
+    "dimension": "3d_world",
+    "character_blueprint": {
+     "rig_style": "heroic",
+     "face_style": "rounded_3d",
+     "body_proportions": "heroic",
+     "outfit_detail": "bare-chested with golden dragon tattoos, glowing shoulder plates, cropped blue trousers, and sandals",
+     "accessories": [
+      "helmet"
+     ],
+     "acting_energy": "heroic_bold"
+    },
+    "world_blueprint": {
+     "env_archetype": "arena",
+     "architecture_detail": "dark reflective stage platform with geometric glowing pillars and warm stage backdrops",
+     "lighting_mood": "night",
+     "atmosphere": "sparks",
+     "palette": {
+      "sky_top": "#0b0c15",
+      "sky_horizon": "#1c1228",
+      "ground": "#141119",
+      "wall": "#291d1e",
+      "accent": "#f39c12"
+     },
+     "key_props": [
+      "trophy"
+     ],
+     "crowd_style": "none"
+    },
+    "music_direction": {
+     "music_style": "playful_comedy",
+     "tempo_feel": "fast_bouncy"
+    },
+    "notes": "Dynamic full-body character animations are captured at low heroic camera angles centered on a dark podium. High-contrast golden particle effects and rim lighting make the character pop against the dark game UI."
+   },
+   "niche": "Gaming",
+   "domain": "Free fire",
+   "category": "Story",
+   "notes": "Dynamic full-body character animations are captured at low heroic camera angles centered on a dark podium. High-contrast golden particle effects and rim lighting make the character pop against the dark game UI.",
+   "mode": "gaming_story_free_fire_413b2800",
+   "learned": "2026-12-09"
   }
  }
 }

@@ -1,0 +1,270 @@
+{
+ "recipes": [
+  {
+   "quality": "weak_cringe",
+   "hook": {
+    "seconds": 2.5,
+    "pattern": "Instant target reveal with energetic announcement and photo overlay",
+    "text_style": "Dramatic, enthusiastic opening calling out a well-known community figure"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 2.5,
+     "shown": "Game UI profile search with photo overlay of the player",
+     "motion": "Static UI with graphic pop-up"
+    },
+    {
+     "beat": "setup",
+     "seconds": 4.5,
+     "shown": "Sudden comedic slapstick clip insert",
+     "motion": "Fast cut to meme clip"
+    },
+    {
+     "beat": "build",
+     "seconds": 12.0,
+     "shown": "Profile search result transition to emotional movie clip",
+     "motion": "Static menu to film reaction shot"
+    },
+    {
+     "beat": "build",
+     "seconds": 17.5,
+     "shown": "Laughing reaction clip cut",
+     "motion": "Hard cut to live-action meme"
+    },
+    {
+     "beat": "build",
+     "seconds": 28.0,
+     "shown": "Inspecting avatar entrance animation and cosmetics in game",
+     "motion": "In-game character flourish followed by meme insert"
+    },
+    {
+     "beat": "build",
+     "seconds": 38.5,
+     "shown": "Zooming into profile badge and avatar icon",
+     "motion": "Rapid digital zoom on UI elements"
+    },
+    {
+     "beat": "build",
+     "seconds": 48.0,
+     "shown": "Poetry recital meme reaction clip",
+     "motion": "Vintage video clip insert"
+    },
+    {
+     "beat": "build",
+     "seconds": 58.0,
+     "shown": "Evaluating player outfit followed by shocked reaction clip",
+     "motion": "Slow pan up character model"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 73.0,
+     "shown": "Digression into unrelated social media rant with final laughter clips",
+     "motion": "Game lobby idle with multiple rapid meme cuts"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 3.2,
+    "cuts_per_minute": 19
+   },
+   "visual_language": "Vertical letterboxed screen recording of a mobile game UI interspersed with low-resolution meme clips. Dark game menu palette contrasted with mismatched color grades of internet video snippets.",
+   "animation_moves": [
+    "Hard cut to reaction meme",
+    "Rapid digital punch-in on UI",
+    "Photo overlay pop-up",
+    "Slow vertical pan across 3D model",
+    "Sudden fullscreen video switch"
+   ],
+   "captions": "Absent; entirely voice-driven with occasional embedded text within external meme clips.",
+   "voice": "High-pitched, rapid-fire colloquial delivery switching erratically between mock seriousness and screechy comedic laughs.",
+   "audio_bed": "Minimal gameplay audio dominated by loud meme soundbites, viral audio dialogue, and laugh tracks.",
+   "avoid": [
+    "Stacking clichéd reaction memes every few seconds that interrupt flow",
+    "Drifting into irrelevant tangents that abandon the primary video premise",
+    "Leaving large empty black bars due to improper vertical reformatting"
+   ],
+   "why_it_works": "The clip relies on high-energy delivery and sentimental community nostalgia to maintain initial viewership. However, it degrades in quality due to excessive, dated reaction memes and rambling commentary that loses focus.",
+   "id": "aOGAhypzexY",
+   "source": "youtube",
+   "focus": "gaming_story_free_fire_413b2800",
+   "niche": "Gaming",
+   "domain": "Free fire",
+   "category": "Story",
+   "views": 160749,
+   "title": "Skylord Bhai ko dil se respect ❤️‍🩹#shortsfeed #viral #trending #funny",
+   "learned": "2026-12-09"
+  },
+  {
+   "quality": "weak_cringe",
+   "hook": {
+    "seconds": 4.5,
+    "pattern": "Sensational street interview posing a provocative community question",
+    "text_style": "Exaggerated question appealing directly to gaming fandom loyalty"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 4.5,
+     "shown": "Heavily color-graded street interview with questioner and responder",
+     "motion": "Slight handheld sway"
+    },
+    {
+     "beat": "build",
+     "seconds": 5.5,
+     "shown": "Mobile game character performing flashy acrobatic emote with particle effects",
+     "motion": "Dynamic character sword swings and camera orbit"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 4.0,
+     "shown": "Game lobby animation continues while narrator directs viewer to comment section",
+     "motion": "Fluid character landing animation"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 7.0,
+    "cuts_per_minute": 8.6
+   },
+   "visual_language": "Extremely oversaturated and high-contrast live-action footage cut directly into vibrant mobile game lobby graphics. Neon particle effects and purple-orange studio lighting dominate the second half.",
+   "animation_moves": [
+    "Handheld camera wobble",
+    "Hard cut transition",
+    "3D character acrobatic leaps",
+    "Energy slash particle VFX",
+    "Lobby camera auto-tracking"
+   ],
+   "captions": "Fixed top banner text with minimal styling, accompanied by a central watermark with no synchronized subtitles.",
+   "voice": "Starts with an energetic, dramatic street-interview cadence, then shifts into a reverent, sentimental tone.",
+   "audio_bed": "Melancholic, emotional synth and piano background track layered over the gaming visuals.",
+   "avoid": [
+    "Withholding the promised answer purely to force comment section interactions",
+    "Blowing out contrast and color saturation to the point of visual distortion",
+    "Using unrelated lobby idle animations as visual filler for a narrative story"
+   ],
+   "why_it_works": "The clip hooks a niche gaming community by invoking a revered figure, but quickly falls into low-effort engagement farming by refusing to reveal the answer. This creates high comment counts from frustrated viewers, though it harms long-term creator credibility.",
+   "id": "RyU7HGH1txE",
+   "source": "youtube",
+   "focus": "gaming_story_free_fire_413b2800",
+   "niche": "Gaming",
+   "domain": "Free fire",
+   "category": "Story",
+   "views": 121457,
+   "title": "#freefire #garenafreefire #skylord",
+   "learned": "2026-12-09"
+  },
+  {
+   "quality": "winning",
+   "hook": {
+    "seconds": 2.0,
+    "pattern": "Emotional question / Tribute curiosity hook",
+    "text_style": "Bold onscreen text with emotional emojis"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 2,
+     "shown": "Dramatic text overlay asking 'Who is the real legend of Free Fire?'",
+     "motion": "Quick zoom onto gaming character avatar"
+    },
+    {
+     "beat": "setup",
+     "seconds": 5,
+     "shown": "Clips of well-known player (Raistar) high-speed gameplay",
+     "motion": "Fast rhythmic cuts"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 8,
+     "shown": "Tribute imagery of Skylord with memorial glow/vignette effect",
+     "motion": "Slow fade-in with pop-up comment prompt"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 1.8,
+    "cuts_per_minute": 33
+   },
+   "visual_language": "High-contrast gaming gameplay montage paired with emotional tribute graphics, dramatic dark vignettes, and bold center text.",
+   "animation_moves": [
+    "fast beat-matched cuts",
+    "fade to black transition",
+    "text scale-up on punchlines"
+   ],
+   "captions": "large center-screen animated captions with high contrast outline",
+   "voice": "somber, respectful tone with clear dramatic pauses",
+   "audio_bed": "emotional instrumental melody layered with subtle game audio",
+   "avoid": [
+    "overly upbeat music during tributes",
+    "disrespectful clickbait framing",
+    "cluttered screen elements"
+   ],
+   "why_it_works": "Leverages strong emotional resonance within the Free Fire community by honoring a late creator (Skylord). The direct question drives high comment section engagement, boosting algorithmic performance.",
+   "id": "2GHGDUSuO8Q",
+   "source": "youtube_meta",
+   "focus": "gaming_story_free_fire_413b2800",
+   "niche": "Gaming",
+   "domain": "Free fire",
+   "category": "Story",
+   "views": 101780,
+   "title": "🥺Who is the real legend of  fire fire? 💔#freefire #viral #shortsfeed #trending #shorts #skylord",
+   "learned": "2026-12-09"
+  },
+  {
+   "quality": "weak_cringe",
+   "hook": {
+    "seconds": 1.5,
+    "pattern": "Aggressive emoji spam with hyperactive gaming name-drop",
+    "text_style": "ALL-CAPS with skull emojis"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 2,
+     "shown": "Flashy Free Fire headshot clip with glowing text overlay",
+     "motion": "violent screen shake"
+    },
+    {
+     "beat": "setup",
+     "seconds": 6,
+     "shown": "Over-edited gameplay footage with heavy color filters",
+     "motion": "rapid dynamic zooms"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 12,
+     "shown": "Slow-motion victory flex clip with sound effects",
+     "motion": "flicker transition"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 0.8,
+    "cuts_per_minute": 75
+   },
+   "visual_language": "Low-resolution gameplay edit with oversaturated neon glow, visual distortion, and cluttered emoji overlays.",
+   "animation_moves": [
+    "screen shake",
+    "flicker flash",
+    "rapid zoom-in",
+    "color wave shift"
+   ],
+   "captions": "shaky neon-green center text with emoji accents",
+   "voice": "bass-boosted pitched commentary audio snippet",
+   "audio_bed": "distorted phonk beat with abrupt sound effects",
+   "avoid": [
+    "tag-stuffed description spam",
+    "blinding visual strobe effects",
+    "clickbaiting popular creators without original commentary",
+    "hyper-compressed audio"
+   ],
+   "why_it_works": "Relies heavily on search volume for 'Raistar' and 'Free Fire' to generate views, but suffers from a severely low engagement rate (0.0019) due to repetitive, low-effort edit tropes.",
+   "id": "KpHN1-q4bmk",
+   "source": "youtube_meta",
+   "focus": "gaming_story_free_fire_413b2800",
+   "niche": "Gaming",
+   "domain": "Free fire",
+   "category": "Story",
+   "views": 283993,
+   "title": "Raistar 💀💯 #raistar #freefire #tranding",
+   "learned": "2026-12-09"
+  }
+ ]
+}
