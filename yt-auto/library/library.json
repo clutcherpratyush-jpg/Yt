@@ -11751,121 +11751,6 @@
  },
  "examples": [
   {
-   "idea": "Making just one kilogram requires twenty five liters of milk.",
-   "objects": [
-    "milk_can"
-   ],
-   "motion": "Multiple milk cans slide in from the left to stack up.",
-   "video": "kONrdNllOG8",
-   "added": "2026-12-01"
-  },
-  {
-   "idea": "It uses milk from free-grazing indigenous A2 breed cows.",
-   "objects": [
-    "cow"
-   ],
-   "motion": "A flat cow graphic pans smoothly across the screen.",
-   "video": "kONrdNllOG8",
-   "added": "2026-12-01"
-  },
-  {
-   "idea": "The milk is turned into curd and traditional hand-churned butter.",
-   "objects": [
-    "curd_pot",
-    "wooden_churner"
-   ],
-   "motion": "The wooden churner rotates back and forth inside the pot.",
-   "video": "kONrdNllOG8",
-   "added": "2026-12-01"
-  },
-  {
-   "idea": "Butter is slowly simmered on a low fire to yield ghee.",
-   "objects": [
-    "fire",
-    "butter_block"
-   ],
-   "motion": "Fire graphics flicker underneath a melting block of butter.",
-   "video": "kONrdNllOG8",
-   "added": "2026-12-01"
-  },
-  {
-   "idea": "The final result is nutrient-rich aromatic pure golden ghee.",
-   "objects": [
-    "ghee_spoon"
-   ],
-   "motion": "A golden spoon lifts upward dripping shiny liquid ghee.",
-   "video": "kONrdNllOG8",
-   "added": "2026-12-01"
-  },
-  {
-   "idea": "Introducing the plastic doll base used for the Kumbhkaran craft.",
-   "objects": [
-    "plastic_doll"
-   ],
-   "motion": "The plastic doll slides in from the left to center screen.",
-   "video": "PmhknQegrjM",
-   "added": "2026-12-04"
-  },
-  {
-   "idea": "Wrapping wet modeling clay around the plastic doll body.",
-   "objects": [
-    "plastic_doll",
-    "clay_block"
-   ],
-   "motion": "Clay blocks smoothly wrap around the plastic doll frame.",
-   "video": "PmhknQegrjM",
-   "added": "2026-12-04"
-  },
-  {
-   "idea": "Sculpting facial features, traditional mustache, and bulky chest armor.",
-   "objects": [
-    "sculpting_tool"
-   ],
-   "motion": "A sculpting tool carves details into the clay surface.",
-   "video": "PmhknQegrjM",
-   "added": "2026-12-04"
-  },
-  {
-   "idea": "Soldiers beating loud drums and using elephants to awaken Kumbhkaran.",
-   "objects": [
-    "sleeping_giant",
-    "drum",
-    "elephant"
-   ],
-   "motion": "Drums vibrate while small elephants move towards the sleeping figure.",
-   "video": "PmhknQegrjM",
-   "added": "2026-12-04"
-  },
-  {
-   "idea": "Painting vibrant colors on the golden crown and armor.",
-   "objects": [
-    "golden_crown",
-    "paint_brush"
-   ],
-   "motion": "A paint brush glides across the crown, adding bright golden paint.",
-   "video": "PmhknQegrjM",
-   "added": "2026-12-04"
-  },
-  {
-   "idea": "Showcasing the completed DIY Kumbhkaran idol ready for display.",
-   "objects": [
-    "finished_idol"
-   ],
-   "motion": "The final idol slowly zooms into the center with shining stars.",
-   "video": "PmhknQegrjM",
-   "added": "2026-12-04"
-  },
-  {
-   "idea": "Sleeping Kumbhakarna is splashed by elephants and jumped on by soldiers",
-   "objects": [
-    "kumbhakarna",
-    "elephant"
-   ],
-   "motion": "Elephants spray water streams while tiny soldiers bounce up and down on his stomach.",
-   "video": "PmhknQegrjM",
-   "added": "2026-12-04"
-  },
-  {
    "idea": "Musicians play loud instruments directly into Kumbhakarna's ear",
    "objects": [
     "kumbhakarna",
@@ -12145,6 +12030,127 @@
    "motion": "A burning tire spins rapidly in place while generating smoke.",
    "video": "DanZeMqdiW8",
    "added": "2026-12-08"
+  },
+  {
+   "idea": "Start the 24-hour timer to track Chhota Sheru.",
+   "objects": [
+    "dog",
+    "stopwatch"
+   ],
+   "motion": "The stopwatch drops down ticking rapidly as the dog trots forward.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-09"
+  },
+  {
+   "idea": "Sheru causes morning chaos by leaping across city traffic.",
+   "objects": [
+    "dog",
+    "car",
+    "city_building"
+   ],
+   "motion": "The car slides horizontally across while the dog bounces over its roof.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-09"
+  },
+  {
+   "idea": "Sheru chases a speeding sports bike down the road.",
+   "objects": [
+    "dog",
+    "sports_bike"
+   ],
+   "motion": "The sports bike zooms past with the dog dashing rapidly behind it.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-09"
+  },
+  {
+   "idea": "Sheru unexpectedly confronts a giant dinosaur roaming the streets.",
+   "objects": [
+    "dog",
+    "dinosaur"
+   ],
+   "motion": "The dinosaur stomps downward into frame while the dog jumps back in shock.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-09"
+  },
+  {
+   "idea": "Night falls and Sheru finally curls up to rest.",
+   "objects": [
+    "dog",
+    "moon",
+    "city_building"
+   ],
+   "motion": "The moon floats upward into the sky as shadows dim over the resting dog.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-09"
+  },
+  {
+   "idea": "The timer hits zero, completing the 24-hour simulator challenge.",
+   "objects": [
+    "dog",
+    "stopwatch",
+    "trophy"
+   ],
+   "motion": "A shiny trophy scales up with bouncing stars around the happy dog.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-09"
+  },
+  {
+   "idea": "Driving an F1 car seems easy until you try it.",
+   "objects": [
+    "racecar"
+   ],
+   "motion": "The racecar zooms rapidly from the left edge and screeches to a halt center-screen.",
+   "video": "DanZeMqdiW8",
+   "added": "2026-12-09"
+  },
+  {
+   "idea": "Brutal G-forces crush your neck around every turn.",
+   "objects": [
+    "racing_helmet",
+    "weight"
+   ],
+   "motion": "A heavy weight drops forcefully onto the tilted racing helmet, causing it to shake.",
+   "video": "DanZeMqdiW8",
+   "added": "2026-12-09"
+  },
+  {
+   "idea": "Braking requires over one hundred kilograms of leg pressure.",
+   "objects": [
+    "brake_pedal",
+    "racing_boot"
+   ],
+   "motion": "The racing boot stomps down hard, compressing the stiff brake pedal flat.",
+   "video": "DanZeMqdiW8",
+   "added": "2026-12-09"
+  },
+  {
+   "idea": "The steering wheel functions like a hyper-complex computer.",
+   "objects": [
+    "steering_wheel"
+   ],
+   "motion": "The steering wheel rotates rapidly while various colored buttons pulse and flash.",
+   "video": "DanZeMqdiW8",
+   "added": "2026-12-09"
+  },
+  {
+   "idea": "Cockpit temperatures reach fifty degrees causing severe dehydration.",
+   "objects": [
+    "thermometer",
+    "water_bottle"
+   ],
+   "motion": "The thermometer mercury surges upward as the water bottle quickly drains to empty.",
+   "video": "DanZeMqdiW8",
+   "added": "2026-12-09"
+  },
+  {
+   "idea": "You need superhuman endurance just to finish the race.",
+   "objects": [
+    "racecar",
+    "trophy"
+   ],
+   "motion": "A golden trophy descends from above beside the racecar as bright sparkles burst outwards.",
+   "video": "DanZeMqdiW8",
+   "added": "2026-12-09"
   }
  ],
  "wanted": {
@@ -12165,13 +12171,13 @@
   "anchor": 1,
   "chain": 1,
   "propeller": 1,
-  "glass_layer": 75,
-  "stylus_pen": 75,
-  "glass_panel": 75,
-  "transparent_layer": 75,
-  "sponge": 75,
-  "grid_paper": 75,
-  "winter_glove": 75,
+  "glass_layer": 80,
+  "stylus_pen": 80,
+  "glass_panel": 80,
+  "transparent_layer": 80,
+  "sponge": 80,
+  "grid_paper": 80,
+  "winter_glove": 80,
   "hand": 2,
   "glass_cutter": 1,
   "glass_sheet": 1,
@@ -12186,24 +12192,24 @@
   "cow": 1,
   "curd_pot": 1,
   "wooden_churner": 1,
-  "fire": 61,
+  "fire": 66,
   "butter_block": 1,
   "ghee_spoon": 1,
-  "hatchback": 70,
-  "muscle_car": 70,
-  "oxygen": 70,
-  "fan": 70,
-  "turbine": 65,
-  "compressor_fan": 65,
-  "air": 65,
-  "suitcase": 65,
-  "turbine_wheel": 100,
-  "compressor_wheel": 50,
-  "air_molecules": 45,
-  "fuel_air_mixture": 70,
-  "exhaust_pipe": 35,
-  "sensor": 30,
-  "wing": 120,
+  "hatchback": 75,
+  "muscle_car": 75,
+  "oxygen": 75,
+  "fan": 75,
+  "turbine": 70,
+  "compressor_fan": 70,
+  "air": 70,
+  "suitcase": 70,
+  "turbine_wheel": 110,
+  "compressor_wheel": 55,
+  "air_molecules": 50,
+  "fuel_air_mixture": 80,
+  "exhaust_pipe": 40,
+  "sensor": 35,
+  "wing": 140,
   "plastic_doll": 1,
   "clay_block": 1,
   "sculpting_tool": 1,
@@ -12213,38 +12219,47 @@
   "golden_crown": 1,
   "paint_brush": 1,
   "finished_idol": 1,
-  "sage": 30,
-  "forest": 50,
-  "anjana": 40,
+  "sage": 45,
+  "forest": 70,
+  "anjana": 50,
   "diya": 5,
-  "ayodhya": 20,
-  "lotus": 30,
+  "ayodhya": 25,
+  "lotus": 45,
   "kumbhakarna": 1,
   "trumpet": 1,
   "crown": 1,
   "clay_model": 1,
-  "sita": 6,
+  "sita": 11,
   "lakshman": 1,
   "bow": 1,
   "sword": 1,
   "wolf": 1,
   "audience": 1,
   "arrow_indicator": 1,
-  "anjani": 5,
-  "kesari": 5,
-  "hanuman": 15,
+  "anjani": 10,
+  "kesari": 10,
+  "hanuman": 30,
   "alarm_clock": 1,
   "snake": 1,
   "notification_box": 1,
   "race_car": 1,
-  "stopwatch": 1,
+  "stopwatch": 2,
   "brain": 1,
   "race_track": 1,
   "barrier": 1,
-  "brake_pedal": 1,
-  "weight": 1,
+  "brake_pedal": 2,
+  "weight": 2,
   "helmet": 1,
-  "tire": 1
+  "tire": 1,
+  "dog": 1,
+  "sports_bike": 1,
+  "city_building": 1,
+  "dinosaur": 1,
+  "trophy": 2,
+  "racecar": 1,
+  "racing_helmet": 1,
+  "racing_boot": 1,
+  "water_bottle": 1
  },
  "attempts": {
   "microscope": 3,
