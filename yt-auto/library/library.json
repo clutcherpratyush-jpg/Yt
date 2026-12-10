@@ -11747,122 +11747,850 @@
    },
    "source": "learned",
    "added": "2026-12-08"
+  },
+  "wing": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "poly",
+      "pts": [
+       [
+        22.0,
+        64.0
+       ],
+       [
+        38.0,
+        68.0
+       ],
+       [
+        48.0,
+        82.0
+       ],
+       [
+        36.0,
+        84.0
+       ],
+       [
+        22.0,
+        75.0
+       ]
+      ],
+      "fill": "#56ACF0",
+      "stroke": "#1A3B5D",
+      "w": 3.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        25.0,
+        56.0
+       ],
+       [
+        44.0,
+        61.0
+       ],
+       [
+        66.0,
+        76.0
+       ],
+       [
+        53.0,
+        78.0
+       ],
+       [
+        34.0,
+        68.0
+       ],
+       [
+        22.0,
+        64.0
+       ]
+      ],
+      "fill": "#7DC2F6",
+      "stroke": "#1A3B5D",
+      "w": 3.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        28.0,
+        48.0
+       ],
+       [
+        52.0,
+        51.0
+       ],
+       [
+        78.0,
+        63.0
+       ],
+       [
+        64.0,
+        67.0
+       ],
+       [
+        42.0,
+        60.0
+       ],
+       [
+        25.0,
+        56.0
+       ]
+      ],
+      "fill": "#A5D7FA",
+      "stroke": "#1A3B5D",
+      "w": 3.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        32.0,
+        40.0
+       ],
+       [
+        58.0,
+        41.0
+       ],
+       [
+        85.0,
+        45.0
+       ],
+       [
+        72.0,
+        51.0
+       ],
+       [
+        46.0,
+        50.0
+       ],
+       [
+        28.0,
+        48.0
+       ]
+      ],
+      "fill": "#CBE8FC",
+      "stroke": "#1A3B5D",
+      "w": 3.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        18.0,
+        48.0
+       ],
+       [
+        24.0,
+        34.0
+       ],
+       [
+        42.0,
+        22.0
+       ],
+       [
+        65.0,
+        18.0
+       ],
+       [
+        86.0,
+        24.0
+       ],
+       [
+        72.0,
+        34.0
+       ],
+       [
+        50.0,
+        36.0
+       ],
+       [
+        32.0,
+        40.0
+       ]
+      ],
+      "fill": "#EDF7FF",
+      "stroke": "#1A3B5D",
+      "w": 3.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        42.0,
+        30.0
+       ],
+       [
+        64.0,
+        25.0
+       ],
+       [
+        78.0,
+        26.0
+       ]
+      ],
+      "stroke": "#B8DCF5",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        48.0,
+        44.0
+       ],
+       [
+        68.0,
+        45.0
+       ],
+       [
+        78.0,
+        46.0
+       ]
+      ],
+      "stroke": "#9BCDF0",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        44.0,
+        55.0
+       ],
+       [
+        60.0,
+        58.0
+       ],
+       [
+        70.0,
+        62.0
+       ]
+      ],
+      "stroke": "#7CBCEB",
+      "w": 2.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        18.0,
+        48.0
+       ],
+       [
+        28.0,
+        34.0
+       ],
+       [
+        44.0,
+        30.0
+       ],
+       [
+        56.0,
+        34.0
+       ],
+       [
+        60.0,
+        42.0
+       ],
+       [
+        50.0,
+        46.0
+       ],
+       [
+        52.0,
+        55.0
+       ],
+       [
+        40.0,
+        57.0
+       ],
+       [
+        38.0,
+        66.0
+       ],
+       [
+        26.0,
+        66.0
+       ],
+       [
+        18.0,
+        58.0
+       ]
+      ],
+      "fill": "#FFFFFF",
+      "stroke": "#1A3B5D",
+      "w": 3.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        34.0,
+        43.0
+       ],
+       [
+        46.0,
+        45.0
+       ]
+      ],
+      "stroke": "#D0E8F9",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        28.0,
+        53.0
+       ],
+       [
+        38.0,
+        54.0
+       ]
+      ],
+      "stroke": "#D0E8F9",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        28.0,
+        33.0
+       ],
+       [
+        44.0,
+        23.0
+       ],
+       [
+        64.0,
+        20.0
+       ],
+       [
+        80.0,
+        24.0
+       ]
+      ],
+      "stroke": "#FFFFFF",
+      "w": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       88.0,
+       18.0
+      ],
+      "r": 2.5,
+      "fill": "#FFFFFF",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       84.0,
+       14.0
+      ],
+      "r": 1.2,
+      "fill": "#FFFFFF",
+      "w": 1.2
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-10"
+  },
+  "fuel_air_mixture": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "rect",
+      "p": [
+       22.0,
+       10.0,
+       16.0,
+       28.0
+      ],
+      "radius": 4.0,
+      "fill": "#E2E8F0",
+      "stroke": "#1E293B",
+      "w": 3.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       62.0,
+       10.0,
+       16.0,
+       28.0
+      ],
+      "radius": 4.0,
+      "fill": "#E2E8F0",
+      "stroke": "#1E293B",
+      "w": 3.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       42.0,
+       64.0,
+       16.0,
+       26.0
+      ],
+      "radius": 3.0,
+      "fill": "#E2E8F0",
+      "stroke": "#1E293B",
+      "w": 3.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       48.0
+      ],
+      "r": 24.0,
+      "fill": "#FFFFFF",
+      "stroke": "#1E293B",
+      "w": 3.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       48.0
+      ],
+      "r": 20.0,
+      "fill": "#F8FAFC",
+      "stroke": "#CBD5E1",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        35.0,
+        43.0
+       ],
+       [
+        38.0,
+        37.0
+       ],
+       [
+        44.0,
+        34.0
+       ]
+      ],
+      "stroke": "#FFFFFF",
+      "w": 2.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       19.0,
+       7.0,
+       22.0,
+       6.0
+      ],
+      "radius": 2.0,
+      "fill": "#0284C7",
+      "stroke": "#1E293B",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        25.0,
+        16.0
+       ],
+       [
+        35.0,
+        16.0
+       ]
+      ],
+      "stroke": "#38BDF8",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        23.0,
+        21.0
+       ],
+       [
+        33.0,
+        21.0
+       ]
+      ],
+      "stroke": "#38BDF8",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        26.0,
+        26.0
+       ],
+       [
+        34.0,
+        26.0
+       ]
+      ],
+      "stroke": "#38BDF8",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        30.0,
+        32.0
+       ],
+       [
+        40.0,
+        41.0
+       ]
+      ],
+      "stroke": "#0284C7",
+      "w": 2.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        36.0,
+        42.0
+       ],
+       [
+        42.0,
+        42.0
+       ],
+       [
+        41.0,
+        36.0
+       ]
+      ],
+      "fill": "#0284C7",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       59.0,
+       7.0,
+       22.0,
+       6.0
+      ],
+      "radius": 2.0,
+      "fill": "#D97706",
+      "stroke": "#1E293B",
+      "w": 2.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        70.0,
+        16.0
+       ],
+       [
+        66.0,
+        22.0
+       ],
+       [
+        74.0,
+        22.0
+       ]
+      ],
+      "fill": "#F59E0B",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       70.0,
+       23.0
+      ],
+      "r": 4.0,
+      "fill": "#F59E0B",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       68.5,
+       22.0
+      ],
+      "r": 1.2,
+      "fill": "#FEF3C7",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        70.0,
+        32.0
+       ],
+       [
+        60.0,
+        41.0
+       ]
+      ],
+      "stroke": "#D97706",
+      "w": 2.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        64.0,
+        42.0
+       ],
+       [
+        58.0,
+        42.0
+       ],
+       [
+        59.0,
+        36.0
+       ]
+      ],
+      "fill": "#D97706",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        42.0,
+        43.0
+       ],
+       [
+        48.0,
+        42.0
+       ],
+       [
+        51.0,
+        46.0
+       ]
+      ],
+      "stroke": "#38BDF8",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        58.0,
+        43.0
+       ],
+       [
+        52.0,
+        44.0
+       ],
+       [
+        49.0,
+        48.0
+       ]
+      ],
+      "stroke": "#F59E0B",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       44.0,
+       47.0
+      ],
+      "r": 2.8,
+      "fill": "#38BDF8",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       56.0,
+       47.0
+      ],
+      "r": 2.8,
+      "fill": "#F59E0B",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       42.0,
+       54.0
+      ],
+      "r": 2.2,
+      "fill": "#F59E0B",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       53.0
+      ],
+      "r": 2.8,
+      "fill": "#38BDF8",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       58.0,
+       54.0
+      ],
+      "r": 2.2,
+      "fill": "#F59E0B",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       46.0,
+       61.0
+      ],
+      "r": 2.2,
+      "fill": "#38BDF8",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       54.0,
+       61.0
+      ],
+      "r": 2.2,
+      "fill": "#F59E0B",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       40.0,
+       88.0,
+       20.0,
+       5.0
+      ],
+      "radius": 2.0,
+      "fill": "#475569",
+      "stroke": "#1E293B",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       47.0,
+       70.0
+      ],
+      "r": 2.0,
+      "fill": "#38BDF8",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       53.0,
+       70.0
+      ],
+      "r": 2.0,
+      "fill": "#F59E0B",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       47.0,
+       77.0
+      ],
+      "r": 2.0,
+      "fill": "#F59E0B",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       53.0,
+       77.0
+      ],
+      "r": 2.0,
+      "fill": "#38BDF8",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       47.0,
+       84.0
+      ],
+      "r": 1.8,
+      "fill": "#38BDF8",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       53.0,
+       84.0
+      ],
+      "r": 1.8,
+      "fill": "#F59E0B",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       42.0,
+       94.0
+      ],
+      "r": 1.6,
+      "fill": "#38BDF8",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       47.0,
+       96.0
+      ],
+      "r": 1.6,
+      "fill": "#F59E0B",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       53.0,
+       96.0
+      ],
+      "r": 1.6,
+      "fill": "#38BDF8",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       58.0,
+       94.0
+      ],
+      "r": 1.6,
+      "fill": "#F59E0B",
+      "w": 1.2
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-10"
   }
  },
  "examples": [
-  {
-   "idea": "Musicians play loud instruments directly into Kumbhakarna's ear",
-   "objects": [
-    "kumbhakarna",
-    "drum",
-    "trumpet"
-   ],
-   "motion": "Animated musical notes radiate outward as miniature soldiers beat drums and blow trumpets.",
-   "video": "PmhknQegrjM",
-   "added": "2026-12-04"
-  },
-  {
-   "idea": "Kumbhakarna awakens terrified and shrieks with hands on his head",
-   "objects": [
-    "kumbhakarna",
-    "elephant"
-   ],
-   "motion": "The character shoots upright, clutching his temples while soldiers scatter through the air.",
-   "video": "PmhknQegrjM",
-   "added": "2026-12-04"
-  },
-  {
-   "idea": "Yellow clay trousers are sculpted onto the doll armature",
-   "objects": [
-    "clay_model",
-    "hand"
-   ],
-   "motion": "Hands wrap and carve yellow clay strips onto the legs of the base figure.",
-   "video": "PmhknQegrjM",
-   "added": "2026-12-04"
-  },
-  {
-   "idea": "A yellow sash and belt are attached to the torso",
-   "objects": [
-    "clay_model",
-    "hand"
-   ],
-   "motion": "A sculpted waistband and shoulder strap are pressed and shaped onto the clay body.",
-   "video": "PmhknQegrjM",
-   "added": "2026-12-04"
-  },
-  {
-   "idea": "A golden crown and hair are placed on the figure",
-   "objects": [
-    "clay_model",
-    "crown",
-    "hand"
-   ],
-   "motion": "Hands press an ornate yellow clay crown onto the head of the model.",
-   "video": "PmhknQegrjM",
-   "added": "2026-12-04"
-  },
-  {
-   "idea": "A black beard and mustache are attached to the face",
-   "objects": [
-    "clay_model",
-    "hand"
-   ],
-   "motion": "Hands adhere sculpted black facial hair around the mouth and cheeks of the figurine.",
-   "video": "PmhknQegrjM",
-   "added": "2026-12-04"
-  },
-  {
-   "idea": "The completed clay Kumbhakarna figure is displayed",
-   "objects": [
-    "clay_model"
-   ],
-   "motion": "The finished handcrafted clay figure stands stationary on a reflective platform.",
-   "video": "PmhknQegrjM",
-   "added": "2026-12-04"
-  },
-  {
-   "idea": "Introducing an exclusive movie scene cut from the Indian release",
-   "objects": [
-    "ram",
-    "sita",
-    "arrow_indicator"
-   ],
-   "motion": "A red arrow points to the character while text overlays highlight the topic.",
-   "video": "2FeKh3e_rzs",
-   "added": "2026-12-04"
-  },
-  {
-   "idea": "Ram fights thousands of demons in a forest battle sequence",
-   "objects": [
-    "ram",
-    "bow",
-    "tree"
-   ],
-   "motion": "Ram jumps across the screen while fighting enemies in a CGI forest.",
-   "video": "2FeKh3e_rzs",
-   "added": "2026-12-04"
-  },
-  {
-   "idea": "Foreign theatre audiences cheer intensely for the high-octane scene",
-   "objects": [
-    "audience"
-   ],
-   "motion": "The camera pans across cheering moviegoers in a dark theatre.",
-   "video": "2FeKh3e_rzs",
-   "added": "2026-12-04"
-  },
-  {
-   "idea": "Injured Lakshman and Sita face a pack of aggressive wolves",
-   "objects": [
-    "lakshman",
-    "sita",
-    "wolf"
-   ],
-   "motion": "Wild wolves surge out from a rocky cave towards the heroes.",
-   "video": "2FeKh3e_rzs",
-   "added": "2026-12-04"
-  },
   {
    "idea": "Sita picks up a sword as Lakshman steps up to defend her",
    "objects": [
@@ -12151,6 +12879,120 @@
    "motion": "A golden trophy descends from above beside the racecar as bright sparkles burst outwards.",
    "video": "DanZeMqdiW8",
    "added": "2026-12-09"
+  },
+  {
+   "idea": "Hand pulls the handbrake lever upward",
+   "objects": [
+    "hand",
+    "handbrake_lever",
+    "cable",
+    "brake_drum"
+   ],
+   "motion": "A hand grips the lever and pulls it upward against the ratchet mechanism.",
+   "video": "pDS7Gc5Kz30",
+   "added": "2026-12-10"
+  },
+  {
+   "idea": "Cable pulls brake shoes against the drum",
+   "objects": [
+    "cable",
+    "brake_shoe",
+    "brake_drum",
+    "spring"
+   ],
+   "motion": "The tightening cable forces the brake shoes outward to press against the drum.",
+   "video": "pDS7Gc5Kz30",
+   "added": "2026-12-10"
+  },
+  {
+   "idea": "Thumb presses button to unlock the lever",
+   "objects": [
+    "hand",
+    "button",
+    "handbrake_lever",
+    "ratchet"
+   ],
+   "motion": "The thumb presses the top release button, disengaging the pawl from the ratchet.",
+   "video": "pDS7Gc5Kz30",
+   "added": "2026-12-10"
+  },
+  {
+   "idea": "Lowering lever slackens cable and retracts shoes",
+   "objects": [
+    "hand",
+    "handbrake_lever",
+    "cable",
+    "spring",
+    "brake_shoe"
+   ],
+   "motion": "The hand lowers the lever while springs pull the brake shoes back inward.",
+   "video": "pDS7Gc5Kz30",
+   "added": "2026-12-10"
+  },
+  {
+   "idea": "Tracking the cub for 24 hours",
+   "objects": [
+    "clock",
+    "arrow"
+   ],
+   "motion": "A red alarm clock graphic pops onto the screen as a red arrow indicates the cub.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-10"
+  },
+  {
+   "idea": "Observing if the cub spends time going to school",
+   "objects": [
+    "arrow"
+   ],
+   "motion": "A red pointer arrow tracks the cub walking around the coffee table.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-10"
+  },
+  {
+   "idea": "Announcing the start of the observation mission",
+   "objects": [
+    "speech_balloon"
+   ],
+   "motion": "A comic speech graphic pops up next to the presenter character.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-10"
+  },
+  {
+   "idea": "Catching the cub hiding the phone after a social notification",
+   "objects": [
+    "arrow",
+    "notification"
+   ],
+   "motion": "An arrow points to the device before a social media banner appears at the top.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-10"
+  },
+  {
+   "idea": "Following the cub upstairs into the bedroom to sleep",
+   "objects": [
+    "arrow"
+   ],
+   "motion": "A red arrow directs attention to the cub climbing stairs and lying down.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-10"
+  },
+  {
+   "idea": "Watching the cub wake up and use the phone downstairs",
+   "objects": [
+    "arrow"
+   ],
+   "motion": "A red arrow points directly at the cub sitting on the living room sofa.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-10"
+  },
+  {
+   "idea": "Noticing the cub repeatedly playing with the phone upstairs",
+   "objects": [
+    "arrow"
+   ],
+   "motion": "Red arrows highlight the doorway and point to the cub holding the device.",
+   "video": "uXlZho3Y8Zw",
+   "added": "2026-12-10"
   }
  ],
  "wanted": {
@@ -12171,18 +13013,18 @@
   "anchor": 1,
   "chain": 1,
   "propeller": 1,
-  "glass_layer": 80,
-  "stylus_pen": 80,
-  "glass_panel": 80,
-  "transparent_layer": 80,
-  "sponge": 80,
-  "grid_paper": 80,
-  "winter_glove": 80,
-  "hand": 2,
+  "glass_layer": 85,
+  "stylus_pen": 85,
+  "glass_panel": 85,
+  "transparent_layer": 85,
+  "sponge": 85,
+  "grid_paper": 85,
+  "winter_glove": 85,
+  "hand": 3,
   "glass_cutter": 1,
   "glass_sheet": 1,
   "crack": 1,
-  "arrow": 6,
+  "arrow": 7,
   "laser_head": 1,
   "laser_beam": 1,
   "cutout_shape": 1,
@@ -12192,24 +13034,22 @@
   "cow": 1,
   "curd_pot": 1,
   "wooden_churner": 1,
-  "fire": 66,
+  "fire": 71,
   "butter_block": 1,
   "ghee_spoon": 1,
-  "hatchback": 75,
-  "muscle_car": 75,
-  "oxygen": 75,
-  "fan": 75,
-  "turbine": 70,
-  "compressor_fan": 70,
-  "air": 70,
-  "suitcase": 70,
-  "turbine_wheel": 110,
-  "compressor_wheel": 55,
-  "air_molecules": 50,
-  "fuel_air_mixture": 80,
-  "exhaust_pipe": 40,
-  "sensor": 35,
-  "wing": 140,
+  "hatchback": 80,
+  "muscle_car": 80,
+  "oxygen": 80,
+  "fan": 80,
+  "turbine": 75,
+  "compressor_fan": 75,
+  "air": 75,
+  "suitcase": 75,
+  "turbine_wheel": 120,
+  "compressor_wheel": 60,
+  "air_molecules": 55,
+  "exhaust_pipe": 45,
+  "sensor": 40,
   "plastic_doll": 1,
   "clay_block": 1,
   "sculpting_tool": 1,
@@ -12219,26 +13059,26 @@
   "golden_crown": 1,
   "paint_brush": 1,
   "finished_idol": 1,
-  "sage": 45,
-  "forest": 70,
-  "anjana": 50,
+  "sage": 60,
+  "forest": 90,
+  "anjana": 60,
   "diya": 5,
-  "ayodhya": 25,
-  "lotus": 45,
+  "ayodhya": 30,
+  "lotus": 60,
   "kumbhakarna": 1,
   "trumpet": 1,
   "crown": 1,
   "clay_model": 1,
-  "sita": 11,
+  "sita": 16,
   "lakshman": 1,
   "bow": 1,
   "sword": 1,
   "wolf": 1,
   "audience": 1,
   "arrow_indicator": 1,
-  "anjani": 10,
-  "kesari": 10,
-  "hanuman": 30,
+  "anjani": 15,
+  "kesari": 15,
+  "hanuman": 45,
   "alarm_clock": 1,
   "snake": 1,
   "notification_box": 1,
@@ -12259,7 +13099,16 @@
   "racecar": 1,
   "racing_helmet": 1,
   "racing_boot": 1,
-  "water_bottle": 1
+  "water_bottle": 1,
+  "handbrake_lever": 1,
+  "button": 1,
+  "ratchet": 1,
+  "cable": 1,
+  "brake_shoe": 1,
+  "spring": 1,
+  "brake_drum": 1,
+  "speech_balloon": 1,
+  "notification": 1
  },
  "attempts": {
   "microscope": 3,
@@ -12271,7 +13120,8 @@
   "robot": 3,
   "grain": 3,
   "worker": 3,
-  "silo": 3
+  "silo": 3,
+  "turbine_wheel": 1
  },
  "actions": [
   "appear",
