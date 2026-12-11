@@ -500,15 +500,15 @@
    ]
   }
  },
- "c7bca449cb0495d4": {
-  "ts": 1796898283.870912,
+ "0bcc93ed44377dbf": {
+  "ts": 1796907595.5801911,
   "date": "2026-12-10",
   "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
   "domain": "",
   "main_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
   "sub_topic": "",
   "category_type": "",
-  "format_kind": "long",
+  "format_kind": "short",
   "niche_top": [],
   "category_top": [],
   "topic_top": [],
@@ -525,15 +525,15 @@
    "avoid_patterns": []
   }
  },
- "0bcc93ed44377dbf": {
-  "ts": 1796907595.5801911,
-  "date": "2026-12-10",
+ "c7bca449cb0495d4": {
+  "ts": 1796993535.130949,
+  "date": "2026-12-11",
   "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
   "domain": "",
   "main_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
   "sub_topic": "",
   "category_type": "",
-  "format_kind": "short",
+  "format_kind": "long",
   "niche_top": [],
   "category_top": [],
   "topic_top": [],
