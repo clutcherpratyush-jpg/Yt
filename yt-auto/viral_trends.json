@@ -18,5 +18,24 @@
   "instagram_read": 0,
   "added_short": 8,
   "added_long": 3
+ },
+ "how_cars_video_games_3d_graphics_sto_09b2e401": {
+  "date": "2026-12-14",
+  "themes": [
+   "Microscopic mechanics inside everyday gadgets",
+   "How video game physics engines mimic reality",
+   "The hidden engineering behind high-performance supercars",
+   "Blender rendering secrets explained through physics"
+  ],
+  "hooks": [
+   "You've used this every day, but have you ever wondered how it actually thinks?",
+   "What happens inside your device in the split second before this loads?",
+   "Engineers hid this tiny mechanism inside your car for a very specific reason.",
+   "This is the exact moment your graphics card breaks the laws of physics."
+  ],
+  "youtube_read": 1,
+  "instagram_read": 0,
+  "added_short": 8,
+  "added_long": 3
  }
 }
