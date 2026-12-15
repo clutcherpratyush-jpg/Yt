@@ -265,6 +265,62 @@
    "views": 283993,
    "title": "Raistar 💀💯 #raistar #freefire #tranding",
    "learned": "2026-12-09"
+  },
+  {
+   "quality": "winning",
+   "hook": {
+    "seconds": 2.0,
+    "pattern": "Curiosity gap revealing hidden technology inside everyday items",
+    "text_style": "bold and punchy"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 2,
+     "shown": "Close-up of a modern gadget circuit board",
+     "motion": "quick zoom in"
+    },
+    {
+     "beat": "setup",
+     "seconds": 8,
+     "shown": "Animation of MOSFET transistors and Intel microprocessors switching states",
+     "motion": "smooth pan"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 12,
+     "shown": "Split screen showing code, car physics, and 3D Blender render",
+     "motion": "dynamic highlight"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 2.5,
+    "cuts_per_minute": 24
+   },
+   "visual_language": "Clean high-contrast tech aesthetic with glowing focal points and kinetic labels.",
+   "animation_moves": [
+    "slow push-in",
+    "word-synced highlight",
+    "scale reveal"
+   ],
+   "captions": "large bottom-center highlighted captions",
+   "voice": "confident, steady pace with hook emphasis",
+   "audio_bed": "subtle ambient electronic bed",
+   "avoid": [
+    "clickbait exaggeration",
+    "cluttered text",
+    "slow 5-second intro"
+   ],
+   "why_it_works": "Connects abstract microchip physics directly to tangible, high-interest concepts like video games and fast cars.",
+   "id": "GG9kzfI8uoo",
+   "source": "youtube_meta",
+   "focus": "how_cars_video_games_3d_graphics_sto_09b2e401",
+   "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
+   "domain": "",
+   "category": "",
+   "views": 2,
+   "title": "How Cars, Video Games and Gadgets Actually Work",
+   "learned": "2026-12-15"
   }
  ]
 }
