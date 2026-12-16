@@ -500,31 +500,6 @@
    ]
   }
  },
- "c7bca449cb0495d4": {
-  "ts": 1797244601.7649558,
-  "date": "2026-12-14",
-  "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
-  "domain": "",
-  "main_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
-  "sub_topic": "",
-  "category_type": "",
-  "format_kind": "long",
-  "niche_top": [],
-  "category_top": [],
-  "topic_top": [],
-  "winners": [],
-  "weak": [],
-  "synthesis": {
-   "niche_themes": [],
-   "category_themes": [],
-   "youtube_ideas": [],
-   "viewer_questions": [],
-   "chosen_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
-   "unique_angle": "Fresh story angle on how cars, video games, 3D graphics (Blender) and gadgets work (how cars, video games, 3D graphics (Blender) and gadgets work): focus on the overlooked cause-and-effect or vivid conflict in how cars, video games, 3D graphics (Blender) and gadgets work.",
-   "why_different": "Focuses on an original storyline/verified facts tailored to Niche, Category & Domain without copying creator scripts.",
-   "avoid_patterns": []
-  }
- },
  "0bcc93ed44377dbf": {
   "ts": 1797339560.5551114,
   "date": "2026-12-15",
@@ -619,6 +594,102 @@
     "Generic Blender tutorial walkthroughs showing menu buttons",
     "Dry textbook lectures on basic CPU vs GPU architecture differences",
     "Cluttered graphics over-explaining standard rendering pipelines"
+   ]
+  }
+ },
+ "c7bca449cb0495d4": {
+  "ts": 1797422856.8100653,
+  "date": "2026-12-16",
+  "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
+  "domain": "",
+  "main_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
+  "sub_topic": "",
+  "category_type": "",
+  "format_kind": "long",
+  "niche_top": [],
+  "category_top": [
+   {
+    "id": "GG9kzfI8uoo",
+    "title": "How Cars, Video Games and Gadgets Actually Work",
+    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 96,
+    "is_short": true,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.5,
+    "outperform": 0.01,
+    "score": 0.04
+   }
+  ],
+  "topic_top": [
+   {
+    "id": "GG9kzfI8uoo",
+    "title": "How Cars, Video Games and Gadgets Actually Work",
+    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 96,
+    "is_short": true,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.5,
+    "outperform": 0.01,
+    "score": 0.04
+   }
+  ],
+  "winners": [
+   {
+    "id": "GG9kzfI8uoo",
+    "title": "How Cars, Video Games and Gadgets Actually Work",
+    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 96,
+    "is_short": true,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.5,
+    "outperform": 0.01,
+    "score": 0.04
+   }
+  ],
+  "weak": [],
+  "synthesis": {
+   "niche_themes": [
+    "Interactive 3D physics and collision breakdowns",
+    "Hardware-to-software pipeline visual stories",
+    "Real-time game engine vs. offline Blender ray-tracing evolution",
+    "How physical mechanical engineering transitions into digital code"
+   ],
+   "category_themes": [
+    "Narrative journeys of graphics breakthroughs that changed modern tech",
+    "Story-driven comparisons between physical automotive mechanics and 3D digital rigs",
+    "Cinematic visual breakdowns tracing an input signal from a physical gadget to screen pixels"
+   ],
+   "youtube_ideas": [
+    "How early game developers simulated car steering before 3D math existed",
+    "The step-by-step visual saga of a single vehicle frame rendering in a modern engine",
+    "Why Blender handles vehicle glass and reflections differently than a live video game engine",
+    "The story of how real-world telemetry sensors inspired digital vehicle physics matrices"
+   ],
+   "viewer_questions": [
+    "How do game engines calculate complex car suspension physics in real-time without crashing?",
+    "Why does Blender take minutes to render one frame of a car while games render 60 frames per second?",
+    "How do modern smart gadgets convert physical steering wheel angles into 3D vector coordinates?"
+   ],
+   "chosen_topic": "The Story of How Blender and Game Engines Learned to Simulate Real Car Physics",
+   "unique_angle": "This video tells the dramatic narrative of how 3D animators and game developers solved the impossible challenge of making digital vehicles feel real, evolving from basic 2D sprite hacks to complex matrix math and rigid body dynamics. It follows the step-by-step journey of a car crash sequence—tracing real-world vehicle telemetry data into Blender rig constraints and live game engine physics pipelines without focusing on microchip hardware.",
+   "why_different": "It shifts focus away from past repetitive MOSFET transistor hardware breakdowns to a high-level narrative about software physics algorithms and digital rigging evolution.",
+   "avoid_patterns": [
+    "Explaining microscopic MOSFET transistor switches for the hundredth time",
+    "Generic explanations of GPU silicon architecture",
+    "Unrelated mythological or pop-culture gaming drama tangents",
+    "Oversimplified '1s and 0s turn into light' explanations without narrative progression"
    ]
   }
  }
