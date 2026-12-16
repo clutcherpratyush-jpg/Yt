@@ -20358,73 +20358,282 @@
    },
    "source": "learned",
    "added": "2026-12-15"
+  },
+  "ayodhya": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       50.0
+      ],
+      "r": 44.0,
+      "fill": "#FFF3E0",
+      "stroke": "#FFE0B2",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       14.0,
+       82.0,
+       72.0,
+       7.0
+      ],
+      "radius": 2.0,
+      "fill": "#FF9800",
+      "stroke": "#BF360C",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       20.0,
+       76.0,
+       60.0,
+       6.0
+      ],
+      "radius": 1.0,
+      "fill": "#FFA726",
+      "stroke": "#BF360C",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       22.0,
+       62.0,
+       18.0,
+       14.0
+      ],
+      "radius": 0,
+      "fill": "#FFB74D",
+      "stroke": "#BF360C",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       60.0,
+       62.0,
+       18.0,
+       14.0
+      ],
+      "radius": 0,
+      "fill": "#FFB74D",
+      "stroke": "#BF360C",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       35.0,
+       53.0,
+       30.0,
+       23.0
+      ],
+      "radius": 0,
+      "fill": "#FFA726",
+      "stroke": "#BF360C",
+      "w": 2.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        20.0,
+        62.0
+       ],
+       [
+        31.0,
+        43.0
+       ],
+       [
+        42.0,
+        62.0
+       ]
+      ],
+      "fill": "#FF9800",
+      "stroke": "#BF360C",
+      "w": 2.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        58.0,
+        62.0
+       ],
+       [
+        69.0,
+        43.0
+       ],
+       [
+        80.0,
+        62.0
+       ]
+      ],
+      "fill": "#FF9800",
+      "stroke": "#BF360C",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       31.0,
+       42.0
+      ],
+      "r": 2.5,
+      "fill": "#FFE082",
+      "stroke": "#BF360C",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       69.0,
+       42.0
+      ],
+      "r": 2.5,
+      "fill": "#FFE082",
+      "stroke": "#BF360C",
+      "w": 1.5
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        33.0,
+        53.0
+       ],
+       [
+        43.0,
+        23.0
+       ],
+       [
+        50.0,
+        17.0
+       ],
+       [
+        57.0,
+        23.0
+       ],
+       [
+        67.0,
+        53.0
+       ]
+      ],
+      "fill": "#FF9800",
+      "stroke": "#BF360C",
+      "w": 2.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        44.0,
+        53.0
+       ],
+       [
+        47.0,
+        21.0
+       ],
+       [
+        50.0,
+        17.0
+       ],
+       [
+        53.0,
+        21.0
+       ],
+       [
+        56.0,
+        53.0
+       ]
+      ],
+      "fill": "#FFCC80",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       16.0
+      ],
+      "r": 3.5,
+      "fill": "#FFD54F",
+      "stroke": "#BF360C",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        50.0,
+        13.0
+       ],
+       [
+        50.0,
+        5.0
+       ]
+      ],
+      "stroke": "#BF360C",
+      "w": 2.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        51.0,
+        5.0
+       ],
+       [
+        65.0,
+        10.0
+       ],
+       [
+        51.0,
+        14.0
+       ]
+      ],
+      "fill": "#FF3D00",
+      "stroke": "#BF360C",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       44.0,
+       64.0,
+       12.0,
+       12.0
+      ],
+      "radius": 5.0,
+      "fill": "#5D1A00",
+      "stroke": "#BF360C",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       40.0,
+       76.0,
+       20.0,
+       6.0
+      ],
+      "radius": 0,
+      "fill": "#FFB74D",
+      "stroke": "#BF360C",
+      "w": 1.5
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-16"
   }
  },
  "examples": [
-  {
-   "idea": "Alonso reaches high speed on the cooldown lap",
-   "objects": [
-    "arrow"
-   ],
-   "motion": "A bright red arrow points directly at the speedometer gauge.",
-   "video": "Hm34VYBIahg",
-   "added": "2026-12-11"
-  },
-  {
-   "idea": "Front tyres lock up under braking",
-   "objects": [
-    "arrow"
-   ],
-   "motion": "Two red arrows point down toward both front wheels.",
-   "video": "Hm34VYBIahg",
-   "added": "2026-12-11"
-  },
-  {
-   "idea": "Turning the ignition switch connects the battery to the starter motor",
-   "objects": [
-    "hand",
-    "key",
-    "battery",
-    "wire",
-    "starter_motor"
-   ],
-   "motion": "A hand turns the key in the ignition switch as electric pulses travel through the wires.",
-   "video": "Tg4YeS2pQ_k",
-   "added": "2026-12-11"
-  },
-  {
-   "idea": "The starter motor turns the flywheel to move the pistons",
-   "objects": [
-    "starter_motor",
-    "flywheel",
-    "piston",
-    "engine"
-   ],
-   "motion": "The starter motor gear spins the large flywheel, cranking the engine pistons into motion.",
-   "video": "Tg4YeS2pQ_k",
-   "added": "2026-12-11"
-  },
-  {
-   "idea": "Cylinders ignite fuel to keep the engine running continuously",
-   "objects": [
-    "piston",
-    "camshaft",
-    "alternator",
-    "engine"
-   ],
-   "motion": "Sparks and fire burst sequentially in the cylinders as the camshaft and alternator rotate smoothly.",
-   "video": "Tg4YeS2pQ_k",
-   "added": "2026-12-11"
-  },
-  {
-   "idea": "Why a normal person cannot drive an F1 car",
-   "objects": [
-    "race_car"
-   ],
-   "motion": "A race car is pushed through the pit lane by mechanics.",
-   "video": "DanZeMqdiW8",
-   "added": "2026-12-12"
-  },
   {
    "idea": "The challenge is not just the insane speed",
    "objects": [
@@ -20779,6 +20988,80 @@
    "motion": "Red curved arrows highlight the brake shoes expanding outwards to press into the wheel drum.",
    "video": "jeBPwLXhyRI",
    "added": "2026-12-15"
+  },
+  {
+   "idea": "Turning the ignition key illuminates the dashboard indicator lamp",
+   "objects": [
+    "battery",
+    "key",
+    "ignition_switch",
+    "indicator_lamp",
+    "wire",
+    "arrow"
+   ],
+   "motion": "The key turns in the switch as animated red arrows trace electrical current to the glowing lamp.",
+   "video": "qodRW1Ki6Vc",
+   "added": "2026-12-16"
+  },
+  {
+   "idea": "The engine belt spins the alternator rotor to generate electricity",
+   "objects": [
+    "belt",
+    "rotor",
+    "alternator"
+   ],
+   "motion": "The belt spins rapidly around the pulleys as blue electromagnetic fields pulse around the rotor.",
+   "video": "qodRW1Ki6Vc",
+   "added": "2026-12-16"
+  },
+  {
+   "idea": "Regulated electrical power flows back to recharge the battery",
+   "objects": [
+    "alternator",
+    "battery",
+    "wire",
+    "arrow",
+    "indicator_lamp"
+   ],
+   "motion": "A digital voltage display lights up as blue arrows reverse current flow back into the battery and the lamp turns off.",
+   "video": "qodRW1Ki6Vc",
+   "added": "2026-12-16"
+  },
+  {
+   "idea": "Hand pulls the handbrake lever upward inside the car",
+   "objects": [
+    "hand",
+    "handbrake",
+    "cable",
+    "car_wheel",
+    "brake_drum"
+   ],
+   "motion": "A hand grips the parking brake lever and pulls it upward with a click.",
+   "video": "jeBPwLXhyRI",
+   "added": "2026-12-16"
+  },
+  {
+   "idea": "Handbrake cable pulls the brake shoe mechanism outward",
+   "objects": [
+    "handbrake",
+    "cable",
+    "brake_drum",
+    "arrow"
+   ],
+   "motion": "The tensioned cable pulls the lever inside the wheel hub as red curved arrows highlight the mechanical expansion.",
+   "video": "jeBPwLXhyRI",
+   "added": "2026-12-16"
+  },
+  {
+   "idea": "Brake shoes expand to clamp the wheel stationary",
+   "objects": [
+    "car_wheel",
+    "brake_drum",
+    "cable"
+   ],
+   "motion": "The internal brake shoes spread outwards to firmly lock the rotating wheel.",
+   "video": "jeBPwLXhyRI",
+   "added": "2026-12-16"
   }
  ],
  "wanted": {
@@ -20799,11 +21082,11 @@
   "anchor": 1,
   "chain": 1,
   "propeller": 1,
-  "hand": 7,
+  "hand": 8,
   "glass_cutter": 1,
   "glass_sheet": 1,
   "crack": 1,
-  "arrow": 9,
+  "arrow": 11,
   "laser_head": 1,
   "laser_beam": 1,
   "cutout_shape": 1,
@@ -20825,20 +21108,19 @@
   "paint_brush": 1,
   "finished_idol": 1,
   "diya": 5,
-  "ayodhya": 55,
   "kumbhakarna": 1,
   "trumpet": 1,
   "crown": 1,
   "clay_model": 1,
-  "sita": 41,
+  "sita": 46,
   "lakshman": 1,
   "bow": 1,
   "sword": 1,
   "wolf": 1,
   "audience": 1,
   "arrow_indicator": 1,
-  "anjani": 40,
-  "kesari": 40,
+  "anjani": 45,
+  "kesari": 45,
   "alarm_clock": 1,
   "snake": 1,
   "notification_box": 1,
@@ -20863,30 +21145,35 @@
   "handbrake_lever": 2,
   "button": 1,
   "ratchet": 1,
-  "cable": 1,
+  "cable": 2,
   "brake_shoe": 2,
   "spring": 2,
-  "brake_drum": 2,
+  "brake_drum": 3,
   "speech_balloon": 1,
   "notification": 1,
   "checkered_flag": 1,
   "flag": 1,
   "chicken": 1,
-  "key": 2,
-  "wire": 2,
+  "key": 3,
+  "wire": 3,
   "starter_motor": 4,
   "flywheel": 4,
   "camshaft": 4,
-  "alternator": 4,
+  "alternator": 5,
   "ball": 2,
   "car_engine": 2,
-  "ignition_switch": 3,
+  "ignition_switch": 4,
   "driver": 1,
   "tennis_ball": 1,
   "seat": 2,
   "shoe": 1,
   "brake_cable": 1,
-  "wheel": 1
+  "wheel": 1,
+  "indicator_lamp": 1,
+  "rotor": 1,
+  "belt": 1,
+  "handbrake": 1,
+  "car_wheel": 1
  },
  "attempts": {
   "microscope": 3,
