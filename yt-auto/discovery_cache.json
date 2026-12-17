@@ -500,103 +500,6 @@
    ]
   }
  },
- "0bcc93ed44377dbf": {
-  "ts": 1797339560.5551114,
-  "date": "2026-12-15",
-  "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
-  "domain": "",
-  "main_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
-  "sub_topic": "",
-  "category_type": "",
-  "format_kind": "short",
-  "niche_top": [],
-  "category_top": [
-   {
-    "id": "GG9kzfI8uoo",
-    "title": "How Cars, Video Games and Gadgets Actually Work",
-    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
-    "channel": "@Bytebeat",
-    "duration_s": 96,
-    "is_short": true,
-    "views": 2,
-    "likes": 1,
-    "comments": 0,
-    "vph": 0.1,
-    "eng_rate": 0.5,
-    "outperform": 0.01,
-    "score": 0.08
-   }
-  ],
-  "topic_top": [
-   {
-    "id": "GG9kzfI8uoo",
-    "title": "How Cars, Video Games and Gadgets Actually Work",
-    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
-    "channel": "@Bytebeat",
-    "duration_s": 96,
-    "is_short": true,
-    "views": 2,
-    "likes": 1,
-    "comments": 0,
-    "vph": 0.1,
-    "eng_rate": 0.5,
-    "outperform": 0.01,
-    "score": 0.08
-   }
-  ],
-  "winners": [
-   {
-    "id": "GG9kzfI8uoo",
-    "title": "How Cars, Video Games and Gadgets Actually Work",
-    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
-    "channel": "@Bytebeat",
-    "duration_s": 96,
-    "is_short": true,
-    "views": 2,
-    "likes": 1,
-    "comments": 0,
-    "vph": 0.1,
-    "eng_rate": 0.5,
-    "outperform": 0.01,
-    "score": 0.08
-   }
-  ],
-  "weak": [],
-  "synthesis": {
-   "niche_themes": [
-    "Visualizing microscopic physical phenomena inside modern hardware",
-    "Comparing real-world mechanical engineering with virtual game engine physics",
-    "Historical developer hacks that overcame massive computing limitations",
-    "Interactive 3D breakdowns of everyday gadget mechanics"
-   ],
-   "category_themes": [
-    "Story-driven narratives framing code optimization as an impossible heist",
-    "Chronological sagas of how real-world crash tests transformed digital simulation",
-    "Behind-the-scenes engineering trade-offs presented as high-stakes drama",
-    "The secret origin stories of foundational computer graphics algorithms"
-   ],
-   "youtube_ideas": [
-    "How early game developers simulated complex vehicle physics on 8-bit hardware",
-    "The secret trick Blender uses to mimic real-world light refraction",
-    "Why soft-body car deformation in modern games took 30 years to master",
-    "The untold story of how matrix math tricked human eyes into seeing 3D depth"
-   ],
-   "viewer_questions": [
-    "Why do video game car crashes look hyper-realistic now compared to 10 years ago?",
-    "How does Blender calculate real-world physics without crashing consumer laptops?",
-    "Did early game developers consult car mechanics to write physics code?"
-   ],
-   "chosen_topic": "How Cars, Video Games, 3D Graphics (Blender) and Gadgets Work: The Untold Story of Crash Physics",
-   "unique_angle": "Follow the legendary narrative of how rogue game programmers in the late 1990s secretly repurposed automotive stress-test algorithms used by real car manufacturers to invent real-time collision deformation. Instead of explaining hardware components, this story unveils how clever math shortcuts tricked game engines and 3D software into simulating crumpled steel without melting early graphics cards.",
-   "why_different": "It shifts focus entirely from microscopic GPU hardware and MOSFET switches to an untold historical software heist bridging automotive engineering and game physics.",
-   "avoid_patterns": [
-    "Explaining basic logic gates or MOSFET ON/OFF state switches again",
-    "Generic Blender tutorial walkthroughs showing menu buttons",
-    "Dry textbook lectures on basic CPU vs GPU architecture differences",
-    "Cluttered graphics over-explaining standard rendering pipelines"
-   ]
-  }
- },
  "c7bca449cb0495d4": {
   "ts": 1797422856.8100653,
   "date": "2026-12-16",
@@ -690,6 +593,104 @@
     "Generic explanations of GPU silicon architecture",
     "Unrelated mythological or pop-culture gaming drama tangents",
     "Oversimplified '1s and 0s turn into light' explanations without narrative progression"
+   ]
+  }
+ },
+ "0bcc93ed44377dbf": {
+  "ts": 1797498880.6977189,
+  "date": "2026-12-17",
+  "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
+  "domain": "",
+  "main_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
+  "sub_topic": "",
+  "category_type": "",
+  "format_kind": "short",
+  "niche_top": [],
+  "category_top": [
+   {
+    "id": "GG9kzfI8uoo",
+    "title": "How Cars, Video Games and Gadgets Actually Work",
+    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 96,
+    "is_short": true,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.5,
+    "outperform": 0.01,
+    "score": 0.03
+   }
+  ],
+  "topic_top": [
+   {
+    "id": "GG9kzfI8uoo",
+    "title": "How Cars, Video Games and Gadgets Actually Work",
+    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 96,
+    "is_short": true,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.5,
+    "outperform": 0.01,
+    "score": 0.03
+   }
+  ],
+  "winners": [
+   {
+    "id": "GG9kzfI8uoo",
+    "title": "How Cars, Video Games and Gadgets Actually Work",
+    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 96,
+    "is_short": true,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.5,
+    "outperform": 0.01,
+    "score": 0.03
+   }
+  ],
+  "weak": [],
+  "synthesis": {
+   "niche_themes": [
+    "Behind-the-scenes evolution of real-time physics and graphics engines",
+    "How hardware limitations forced creative visual tricks in early 3D games",
+    "The secret math and algorithms bridging real-world mechanics and digital simulations",
+    "How accidental bugs in game physics led to breakthrough graphics technologies"
+   ],
+   "category_themes": [
+    "Narrative-driven breakdowns of iconic technical breakthroughs",
+    "The origin story of how one developer solved a 'impossible' simulation problem",
+    "Storytelling through visual evolution: from wireframes to real-time ray tracing",
+    "Unsung engineering feats that bridged real-world mechanical gadgets with virtual worlds"
+   ],
+   "youtube_ideas": [
+    "How a single game studio hacked console memory to simulate realistic crash physics",
+    "The story behind BeamNG's soft-body physics engine revolution",
+    "How Pixar's raytracing secrets eventually landed inside modern handheld gadgets",
+    "Why 90s racing games used clever camera tricks instead of actual 3D rotation",
+    "How digital suspension systems in Blender inspired real-world automotive telemetry gadgets"
+   ],
+   "viewer_questions": [
+    "How did early game developers make cars feel heavy without modern GPU physics engines?",
+    "What broke when game engines tried to mirror real-life car crunch physics for the first time?",
+    "How do modern gadgets simulate physical forces in real time without overheating?"
+   ],
+   "chosen_topic": "The Untold Story of How Soft-Body Vehicle Damage Transformed Video Games",
+   "unique_angle": "Focus on the dramatic narrative of how indie developers rebelled against rigid, non-deformable 3D car models by pioneering soft-body structural simulation. Track how this mechanical math journey migrated from academic supercomputing into mainstream game engines and modern real-time rendering setups.",
+   "why_different": "It shifts focus completely away from micro-level GPU transistors and basic MOSFET switches, telling a human engineering story about vehicle deformation math and game engine history.",
+   "avoid_patterns": [
+    "Explaining hardware at the atomic/MOSFET transistor level",
+    "Generic GPU vs CPU rendering comparisons in Blender",
+    "Clickbait titles asking 'How graphics cards actually work'",
+    "Overly dry lectures on linear algebra without cinematic narrative pacing"
    ]
   }
  }
