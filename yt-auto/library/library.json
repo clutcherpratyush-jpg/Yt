@@ -21239,132 +21239,282 @@
    },
    "source": "learned",
    "added": "2026-12-17"
+  },
+  "kesari": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       84.0
+      ],
+      "rx": 36.0,
+      "ry": 6.0,
+      "fill": "#E2E8F0",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       80.0
+      ],
+      "rx": 40.0,
+      "ry": 12.0,
+      "fill": "#F8FAFC",
+      "stroke": "#334155",
+      "w": 2.0
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       79.0
+      ],
+      "rx": 32.0,
+      "ry": 8.0,
+      "fill": "#FFFFFF",
+      "stroke": "#CBD5E1",
+      "w": 1.5
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       68.0
+      ],
+      "rx": 25.0,
+      "ry": 8.0,
+      "fill": "#C2410C",
+      "stroke": "#7C2D12",
+      "w": 2.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        25.0,
+        68.0
+       ],
+       [
+        28.0,
+        50.0
+       ],
+       [
+        37.0,
+        38.0
+       ],
+       [
+        50.0,
+        35.0
+       ],
+       [
+        63.0,
+        38.0
+       ],
+       [
+        72.0,
+        50.0
+       ],
+       [
+        75.0,
+        68.0
+       ]
+      ],
+      "fill": "#EA580C",
+      "stroke": "#7C2D12",
+      "w": 2.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        27.0,
+        66.0
+       ],
+       [
+        30.0,
+        50.0
+       ],
+       [
+        38.0,
+        40.0
+       ],
+       [
+        50.0,
+        37.0
+       ],
+       [
+        62.0,
+        40.0
+       ],
+       [
+        70.0,
+        50.0
+       ],
+       [
+        73.0,
+        66.0
+       ]
+      ],
+      "fill": "#F97316",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       48.0,
+       50.0
+      ],
+      "rx": 18.0,
+      "ry": 11.0,
+      "fill": "#FBBF24",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       44.0,
+       43.0
+      ],
+      "rx": 10.0,
+      "ry": 5.0,
+      "fill": "#FEF08A",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       48.0,
+       44.0
+      ],
+      "rx": 6.0,
+      "ry": 3.5,
+      "fill": "#FEF3C7",
+      "stroke": "#B45309",
+      "w": 1.5
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       58.0,
+       51.0
+      ],
+      "rx": 5.0,
+      "ry": 3.0,
+      "fill": "#FEF3C7",
+      "stroke": "#B45309",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       37.0,
+       52.0
+      ],
+      "r": 2.5,
+      "fill": "#581C87",
+      "stroke": "#3B0764",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       51.0,
+       57.0
+      ],
+      "r": 2.5,
+      "fill": "#581C87",
+      "stroke": "#3B0764",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       63.0,
+       60.0
+      ],
+      "r": 2.0,
+      "fill": "#581C87",
+      "stroke": "#3B0764",
+      "w": 1.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        44.0,
+        38.0
+       ],
+       [
+        47.0,
+        35.0
+       ]
+      ],
+      "stroke": "#DC2626",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        52.0,
+        38.0
+       ],
+       [
+        55.0,
+        36.0
+       ]
+      ],
+      "stroke": "#DC2626",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        43.0,
+        25.0
+       ],
+       [
+        40.0,
+        19.0
+       ],
+       [
+        43.0,
+        14.0
+       ]
+      ],
+      "stroke": "#FDBA74",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        52.0,
+        24.0
+       ],
+       [
+        55.0,
+        18.0
+       ],
+       [
+        52.0,
+        12.0
+       ]
+      ],
+      "stroke": "#FDBA74",
+      "w": 1.5
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-18"
   }
  },
  "examples": [
-  {
-   "idea": "Starter motor rotates the flywheel and moves pistons",
-   "objects": [
-    "starter_motor",
-    "flywheel",
-    "piston",
-    "car_engine"
-   ],
-   "motion": "The starter motor gear spins the large flywheel, forcing the pistons to move up and down.",
-   "video": "Tg4YeS2pQ_k",
-   "added": "2026-12-12"
-  },
-  {
-   "idea": "Fuel ignites in cylinders to sustain engine rotation",
-   "objects": [
-    "piston",
-    "car_engine",
-    "camshaft",
-    "alternator"
-   ],
-   "motion": "Flames flash inside the cylinders while the camshaft and alternator spin continuously.",
-   "video": "Tg4YeS2pQ_k",
-   "added": "2026-12-12"
-  },
-  {
-   "idea": "Why normal people cannot drive a Formula One car",
-   "objects": [
-    "race_car",
-    "driver"
-   ],
-   "motion": "A race car is pushed forward into the pit lane by crew members.",
-   "video": "DanZeMqdiW8",
-   "added": "2026-12-13"
-  },
-  {
-   "idea": "People assume it is solely due to the car's speed",
-   "objects": [
-    "race_car"
-   ],
-   "motion": "A race car speeds under an overpass and across the track.",
-   "video": "DanZeMqdiW8",
-   "added": "2026-12-13"
-  },
-  {
-   "idea": "Driver reaction time is three times faster than a normal person",
-   "objects": [
-    "driver",
-    "tennis_ball"
-   ],
-   "motion": "A driver quickly catches tennis balls dropped in front of him.",
-   "video": "DanZeMqdiW8",
-   "added": "2026-12-13"
-  },
-  {
-   "idea": "Fast reflexes help drivers avoid high-speed crashes",
-   "objects": [
-    "race_car"
-   ],
-   "motion": "A race car swerves smoothly around a stopped car on a narrow turn.",
-   "video": "DanZeMqdiW8",
-   "added": "2026-12-13"
-  },
-  {
-   "idea": "Extreme force is required to press the brake pedal fully",
-   "objects": [
-    "driver",
-    "brake_pedal"
-   ],
-   "motion": "The driver's foot pushes down forcefully against a stiff brake pedal mechanism.",
-   "video": "DanZeMqdiW8",
-   "added": "2026-12-13"
-  },
-  {
-   "idea": "Drivers endure up to six Gs of lateral force during turns",
-   "objects": [
-    "driver",
-    "steering_wheel"
-   ],
-   "motion": "A driver strains and shakes against heavy resistance while gripping a training wheel.",
-   "video": "DanZeMqdiW8",
-   "added": "2026-12-13"
-  },
-  {
-   "idea": "Intense G-forces can easily knock an average person unconscious",
-   "objects": [
-    "driver",
-    "seat"
-   ],
-   "motion": "A person strapped into a simulator seat grimaces as G-forces pull their face back.",
-   "video": "DanZeMqdiW8",
-   "added": "2026-12-13"
-  },
-  {
-   "idea": "A spinning tire appears when the viewer likes the video",
-   "objects": [
-    "race_car",
-    "tire"
-   ],
-   "motion": "A race car spins rapidly in circles on the road leaving burning tire tracks.",
-   "video": "DanZeMqdiW8",
-   "added": "2026-12-13"
-  },
-  {
-   "idea": "Turning the ignition key triggers electrical power flow",
-   "objects": [
-    "ignition_switch",
-    "battery"
-   ],
-   "motion": "A hand turns the key in the ignition switch while an electrical spark glows at the battery connection.",
-   "video": "Tg4YeS2pQ_k",
-   "added": "2026-12-13"
-  },
-  {
-   "idea": "Electric current powers the starter motor to spin the flywheel",
-   "objects": [
-    "battery",
-    "starter_motor",
-    "flywheel"
-   ],
-   "motion": "Current flows through the red wire into the starter motor, making its pinion gear rapidly rotate the flywheel.",
-   "video": "Tg4YeS2pQ_k",
-   "added": "2026-12-13"
-  },
   {
    "idea": "Pistons reciprocate and combustion begins to start the engine",
    "objects": [
@@ -21686,6 +21836,133 @@
    "motion": "A digital voltage display shows fourteen volts as the regulator glows green, turning off the indicator lamp and directing current back to the battery.",
    "video": "qodRW1Ki6Vc",
    "added": "2026-12-17"
+  },
+  {
+   "idea": "Reverse camera displays colored guidelines on the dashboard screen.",
+   "objects": [
+    "dashboard_screen",
+    "parking_guideline"
+   ],
+   "motion": "The dashboard screen illuminates as multicolored parking guidelines slide into view.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-18"
+  },
+  {
+   "idea": "Green and yellow lines indicate safe and approaching distance zones.",
+   "objects": [
+    "dashboard_screen",
+    "parking_guideline"
+   ],
+   "motion": "Green and yellow segments pulse sequentially downwards toward the screen edge.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-18"
+  },
+  {
+   "idea": "The red line marks the critical danger boundary nearest the bumper.",
+   "objects": [
+    "parking_guideline",
+    "rear_bumper"
+   ],
+   "motion": "The camera zooms sharply into the flashing red line beside the rear bumper.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-18"
+  },
+  {
+   "idea": "It indicates roughly twelve to eighteen inches of clearance remaining.",
+   "objects": [
+    "rear_bumper",
+    "wall",
+    "ruler"
+   ],
+   "motion": "A glowing ruler graphic stretches horizontally between the rear bumper and the wall.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-18"
+  },
+  {
+   "idea": "This remaining gap allows room to safely open the trunk.",
+   "objects": [
+    "car",
+    "car_trunk",
+    "wall"
+   ],
+   "motion": "The car trunk lifts smoothly open without contacting the obstacle wall.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-18"
+  },
+  {
+   "idea": "Stop reversing when an obstacle touches the red line.",
+   "objects": [
+    "car",
+    "parking_guideline",
+    "wall"
+   ],
+   "motion": "The reversing car halts instantly as the red line aligns with the wall.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-18"
+  },
+  {
+   "idea": "Car emits strange smoke pointing to hidden engine trouble",
+   "objects": [
+    "car",
+    "exhaust_pipe"
+   ],
+   "motion": "A side-profile car rolls onto the screen while its exhaust pipe pulses with a question mark.",
+   "video": "R4nkrW95lsM",
+   "added": "2026-12-18"
+  },
+  {
+   "idea": "Thick white smoke signals burning coolant or blown head gasket",
+   "objects": [
+    "exhaust_pipe",
+    "white_smoke",
+    "coolant_bottle"
+   ],
+   "motion": "Puffs of white smoke billow from the exhaust pipe as a dripping coolant bottle slides into view.",
+   "video": "R4nkrW95lsM",
+   "added": "2026-12-18"
+  },
+  {
+   "idea": "Heavy black smoke indicates too much fuel in combustion",
+   "objects": [
+    "exhaust_pipe",
+    "black_smoke",
+    "fuel_injector"
+   ],
+   "motion": "Dense black smoke rolls upward while a fuel injector sprays excess droplets beside the pipe.",
+   "video": "R4nkrW95lsM",
+   "added": "2026-12-18"
+  },
+  {
+   "idea": "Blue tinted smoke reveals engine oil burning inside cylinders",
+   "objects": [
+    "exhaust_pipe",
+    "blue_smoke",
+    "oil_can"
+   ],
+   "motion": "Hazy blue smoke drifts rightward as an oil can tips over and leaks drops onto the tailpipe.",
+   "video": "R4nkrW95lsM",
+   "added": "2026-12-18"
+  },
+  {
+   "idea": "Dense gray smoke often points to a damaged turbocharger",
+   "objects": [
+    "exhaust_pipe",
+    "gray_smoke",
+    "turbocharger"
+   ],
+   "motion": "Gray smoke clouds burst from the pipe as a spinning turbocharger icon flashes in warning.",
+   "video": "R4nkrW95lsM",
+   "added": "2026-12-18"
+  },
+  {
+   "idea": "Diagnosing exhaust smoke color early prevents total engine failure",
+   "objects": [
+    "car",
+    "exhaust_pipe"
+   ],
+   "motion": "The car zooms forward into the distance, leaving behind a clean transparent trail.",
+   "video": "R4nkrW95lsM",
+   "added": "2026-12-18"
   }
  ],
  "wanted": {
@@ -21742,7 +22019,6 @@
   "wolf": 1,
   "audience": 1,
   "arrow_indicator": 1,
-  "kesari": 50,
   "alarm_clock": 1,
   "snake": 1,
   "notification_box": 1,
@@ -21797,13 +22073,24 @@
   "handbrake": 1,
   "car_wheel": 1,
   "smoke": 1,
-  "fuel_injector": 1,
+  "fuel_injector": 2,
   "gasket": 1,
-  "coolant_bottle": 1,
+  "coolant_bottle": 2,
   "engine_piston": 1,
   "pcv_valve": 1,
   "water_droplets": 1,
-  "voltage_display": 1
+  "voltage_display": 1,
+  "dashboard_screen": 1,
+  "parking_guideline": 1,
+  "rear_bumper": 1,
+  "wall": 1,
+  "ruler": 1,
+  "car_trunk": 1,
+  "white_smoke": 1,
+  "black_smoke": 1,
+  "blue_smoke": 1,
+  "gray_smoke": 1,
+  "oil_can": 1
  },
  "attempts": {
   "microscope": 3,
