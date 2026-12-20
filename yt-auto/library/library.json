@@ -21512,176 +21512,235 @@
    },
    "source": "learned",
    "added": "2026-12-18"
+  },
+  "arrow": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       50.0
+      ],
+      "r": 44.0,
+      "fill": "#F1F5F9",
+      "stroke": "#CBD5E1",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        16.0,
+        62.0
+       ],
+       [
+        10.0,
+        68.0
+       ]
+      ],
+      "stroke": "#94A3B8",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        25.0,
+        83.0
+       ],
+       [
+        18.0,
+        90.0
+       ]
+      ],
+      "stroke": "#94A3B8",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        14.0,
+        75.0
+       ],
+       [
+        8.0,
+        81.0
+       ]
+      ],
+      "stroke": "#CBD5E1",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       85.0,
+       15.0
+      ],
+      "r": 2.0,
+      "fill": "#FBBF24",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       90.0,
+       23.0
+      ],
+      "r": 1.5,
+      "fill": "#FBBF24",
+      "w": 1.2
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        20.0,
+        70.0
+       ],
+       [
+        48.0,
+        42.0
+       ],
+       [
+        38.0,
+        32.0
+       ],
+       [
+        80.0,
+        24.0
+       ],
+       [
+        72.0,
+        66.0
+       ],
+       [
+        62.0,
+        56.0
+       ],
+       [
+        34.0,
+        84.0
+       ]
+      ],
+      "fill": "#C2410C",
+      "w": 1.2
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        20.0,
+        66.0
+       ],
+       [
+        48.0,
+        38.0
+       ],
+       [
+        38.0,
+        28.0
+       ],
+       [
+        80.0,
+        20.0
+       ],
+       [
+        72.0,
+        62.0
+       ],
+       [
+        62.0,
+        52.0
+       ],
+       [
+        34.0,
+        80.0
+       ]
+      ],
+      "fill": "#F97316",
+      "stroke": "#7C2D12",
+      "w": 3.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        20.0,
+        66.0
+       ],
+       [
+        48.0,
+        38.0
+       ],
+       [
+        38.0,
+        28.0
+       ],
+       [
+        80.0,
+        20.0
+       ],
+       [
+        55.0,
+        45.0
+       ],
+       [
+        27.0,
+        73.0
+       ]
+      ],
+      "fill": "#FB923C",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        25.0,
+        63.0
+       ],
+       [
+        45.0,
+        43.0
+       ]
+      ],
+      "stroke": "#FED7AA",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        42.0,
+        30.0
+       ],
+       [
+        73.0,
+        23.0
+       ]
+      ],
+      "stroke": "#FFFFFF",
+      "w": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       74.0,
+       24.0
+      ],
+      "r": 1.5,
+      "fill": "#FFFFFF",
+      "w": 1.2
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-20"
   }
  },
  "examples": [
-  {
-   "idea": "Pistons oscillate and combustion begins powering the running engine",
-   "objects": [
-    "engine",
-    "piston",
-    "camshaft",
-    "alternator"
-   ],
-   "motion": "Pistons pump vigorously up and down with glowing combustion flashes while the camshaft and alternator spin.",
-   "video": "Tg4YeS2pQ_k",
-   "added": "2026-12-14"
-  },
-  {
-   "idea": "Pulling the handbrake lever engages the brake cable mechanism",
-   "objects": [
-    "hand",
-    "handbrake_lever",
-    "brake_cable"
-   ],
-   "motion": "A hand pulls the handbrake lever upward, tensioning the mechanical brake cable.",
-   "video": "jeBPwLXhyRI",
-   "added": "2026-12-15"
-  },
-  {
-   "idea": "Tensioned cable pushes brake shoes outward against the wheel drum",
-   "objects": [
-    "brake_cable",
-    "brake_shoe",
-    "brake_drum",
-    "wheel",
-    "spring",
-    "arrow"
-   ],
-   "motion": "Red curved arrows highlight the brake shoes expanding outwards to press into the wheel drum.",
-   "video": "jeBPwLXhyRI",
-   "added": "2026-12-15"
-  },
-  {
-   "idea": "Turning the ignition key illuminates the dashboard indicator lamp",
-   "objects": [
-    "battery",
-    "key",
-    "ignition_switch",
-    "indicator_lamp",
-    "wire",
-    "arrow"
-   ],
-   "motion": "The key turns in the switch as animated red arrows trace electrical current to the glowing lamp.",
-   "video": "qodRW1Ki6Vc",
-   "added": "2026-12-16"
-  },
-  {
-   "idea": "The engine belt spins the alternator rotor to generate electricity",
-   "objects": [
-    "belt",
-    "rotor",
-    "alternator"
-   ],
-   "motion": "The belt spins rapidly around the pulleys as blue electromagnetic fields pulse around the rotor.",
-   "video": "qodRW1Ki6Vc",
-   "added": "2026-12-16"
-  },
-  {
-   "idea": "Regulated electrical power flows back to recharge the battery",
-   "objects": [
-    "alternator",
-    "battery",
-    "wire",
-    "arrow",
-    "indicator_lamp"
-   ],
-   "motion": "A digital voltage display lights up as blue arrows reverse current flow back into the battery and the lamp turns off.",
-   "video": "qodRW1Ki6Vc",
-   "added": "2026-12-16"
-  },
-  {
-   "idea": "Hand pulls the handbrake lever upward inside the car",
-   "objects": [
-    "hand",
-    "handbrake",
-    "cable",
-    "car_wheel",
-    "brake_drum"
-   ],
-   "motion": "A hand grips the parking brake lever and pulls it upward with a click.",
-   "video": "jeBPwLXhyRI",
-   "added": "2026-12-16"
-  },
-  {
-   "idea": "Handbrake cable pulls the brake shoe mechanism outward",
-   "objects": [
-    "handbrake",
-    "cable",
-    "brake_drum",
-    "arrow"
-   ],
-   "motion": "The tensioned cable pulls the lever inside the wheel hub as red curved arrows highlight the mechanical expansion.",
-   "video": "jeBPwLXhyRI",
-   "added": "2026-12-16"
-  },
-  {
-   "idea": "Brake shoes expand to clamp the wheel stationary",
-   "objects": [
-    "car_wheel",
-    "brake_drum",
-    "cable"
-   ],
-   "motion": "The internal brake shoes spread outwards to firmly lock the rotating wheel.",
-   "video": "jeBPwLXhyRI",
-   "added": "2026-12-16"
-  },
-  {
-   "idea": "Exhaust smoke colors indicate different engine problems",
-   "objects": [
-    "exhaust_pipe",
-    "smoke"
-   ],
-   "motion": "A diagram layout displays multiple exhaust pipes ready to emit colored smoke.",
-   "video": "R4nkrW95lsM",
-   "added": "2026-12-17"
-  },
-  {
-   "idea": "Black smoke indicates excessive fuel or restricted airflow",
-   "objects": [
-    "exhaust_pipe",
-    "smoke",
-    "fuel_injector",
-    "air_filter"
-   ],
-   "motion": "Black smoke billows from the first exhaust pipe next to fuel injector and filter icons.",
-   "video": "R4nkrW95lsM",
-   "added": "2026-12-17"
-  },
-  {
-   "idea": "Thick white smoke signifies internal coolant leakage",
-   "objects": [
-    "exhaust_pipe",
-    "smoke",
-    "gasket",
-    "coolant_bottle"
-   ],
-   "motion": "Dense white clouds puff continuously from the second pipe beside a gasket and coolant reservoir.",
-   "video": "R4nkrW95lsM",
-   "added": "2026-12-17"
-  },
-  {
-   "idea": "Blue smoke indicates burning engine oil",
-   "objects": [
-    "exhaust_pipe",
-    "smoke",
-    "engine_piston"
-   ],
-   "motion": "Blue tinted smoke drifts out of the pipe toward a piston illustration.",
-   "video": "R4nkrW95lsM",
-   "added": "2026-12-17"
-  },
-  {
-   "idea": "Gray smoke points to a PCV system fault",
-   "objects": [
-    "exhaust_pipe",
-    "smoke",
-    "pcv_valve"
-   ],
-   "motion": "Dark gray smoke expands from the tailpipe next to a PCV valve graphic.",
-   "video": "R4nkrW95lsM",
-   "added": "2026-12-17"
-  },
   {
    "idea": "Thin white vapor represents normal cold start condensation",
    "objects": [
@@ -21968,6 +22027,174 @@
    "motion": "Faint white vapor drifts gently next to water droplet and frost icons.",
    "video": "R4nkrW95lsM",
    "added": "2026-12-19"
+  },
+  {
+   "idea": "Driver wonders what the red camera guideline means",
+   "objects": [
+    "screen",
+    "line"
+   ],
+   "motion": "A rearview display screen slides in showing coloured parking guide lines.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-20"
+  },
+  {
+   "idea": "Instructed to reverse and align the red line with wall",
+   "objects": [
+    "car",
+    "wall",
+    "line"
+   ],
+   "motion": "The car backs up toward a brick wall until the red line touches the base.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-20"
+  },
+  {
+   "idea": "Car stops perfectly at the red line boundary",
+   "objects": [
+    "car",
+    "wall"
+   ],
+   "motion": "The car halts in place leaving a measured gap between bumper and wall.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-20"
+  },
+  {
+   "idea": "Opening trunk proves it clears the wall safely",
+   "objects": [
+    "car",
+    "trunk",
+    "wall"
+   ],
+   "motion": "The rear trunk lid swings fully open upwards just inches away from the wall.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-20"
+  },
+  {
+   "idea": "Crossing the red line causes trunk collision with wall",
+   "objects": [
+    "car",
+    "trunk",
+    "wall"
+   ],
+   "motion": "The car shifts closer to the wall causing the opening trunk to bump into it.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-20"
+  },
+  {
+   "idea": "Realizing the red line indicates boot clearance space",
+   "objects": [
+    "driver",
+    "car",
+    "trunk"
+   ],
+   "motion": "Driver nods approvingly with a checkmark appearing above the open trunk.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-20"
+  },
+  {
+   "idea": "Kimi Antonelli drives at Albert Park track",
+   "objects": [
+    "helmet",
+    "steering_wheel",
+    "race_car",
+    "race_track",
+    "flag"
+   ],
+   "motion": "The onboard camera moves forward down the straight as the driver steers.",
+   "video": "uuCjKoXDqU0",
+   "added": "2026-12-20"
+  },
+  {
+   "idea": "Lando Norris navigates a sharp curve at Shanghai",
+   "objects": [
+    "helmet",
+    "steering_wheel",
+    "race_car",
+    "race_track",
+    "flag"
+   ],
+   "motion": "The camera rotates smoothly along with the car turning into the hairpin bend.",
+   "video": "uuCjKoXDqU0",
+   "added": "2026-12-20"
+  },
+  {
+   "idea": "Alex Albon races past barriers at Miami",
+   "objects": [
+    "helmet",
+    "steering_wheel",
+    "race_car",
+    "race_track",
+    "flag"
+   ],
+   "motion": "The camera moves rapidly along the track around the bend.",
+   "video": "uuCjKoXDqU0",
+   "added": "2026-12-20"
+  },
+  {
+   "idea": "Charles Leclerc drives through Monaco street circuit",
+   "objects": [
+    "helmet",
+    "steering_wheel",
+    "race_car",
+    "race_track",
+    "flag"
+   ],
+   "motion": "The view shifts as the car enters a narrow section of the street circuit.",
+   "video": "uuCjKoXDqU0",
+   "added": "2026-12-20"
+  },
+  {
+   "idea": "Lewis Hamilton drives fast down Silverstone circuit",
+   "objects": [
+    "helmet",
+    "steering_wheel",
+    "race_car",
+    "race_track",
+    "flag"
+   ],
+   "motion": "The camera accelerates straight ahead down the pit straight.",
+   "video": "uuCjKoXDqU0",
+   "added": "2026-12-20"
+  },
+  {
+   "idea": "George Russell maneuvers around Baku city track",
+   "objects": [
+    "helmet",
+    "steering_wheel",
+    "race_car",
+    "race_track",
+    "flag"
+   ],
+   "motion": "The view pans with the car turns near the city walls.",
+   "video": "uuCjKoXDqU0",
+   "added": "2026-12-20"
+  },
+  {
+   "idea": "Sergio Perez drives through Mexico City track",
+   "objects": [
+    "helmet",
+    "steering_wheel",
+    "race_car",
+    "race_track",
+    "flag"
+   ],
+   "motion": "The camera sways slightly as the car navigates the chicane.",
+   "video": "uuCjKoXDqU0",
+   "added": "2026-12-20"
+  },
+  {
+   "idea": "Isack Hadjar completes the lap tune at Yas Marina",
+   "objects": [
+    "helmet",
+    "steering_wheel",
+    "race_car",
+    "race_track",
+    "flag"
+   ],
+   "motion": "The perspective shifts towards the finish line as the car completes the corner.",
+   "video": "uuCjKoXDqU0",
+   "added": "2026-12-20"
   }
  ],
  "wanted": {
@@ -21992,7 +22219,6 @@
   "glass_cutter": 1,
   "glass_sheet": 1,
   "crack": 1,
-  "arrow": 11,
   "laser_head": 1,
   "laser_beam": 1,
   "cutout_shape": 1,
@@ -22027,14 +22253,14 @@
   "alarm_clock": 1,
   "snake": 1,
   "notification_box": 1,
-  "race_car": 4,
+  "race_car": 5,
   "stopwatch": 2,
   "brain": 1,
-  "race_track": 1,
+  "race_track": 2,
   "barrier": 1,
   "brake_pedal": 5,
   "weight": 2,
-  "helmet": 3,
+  "helmet": 4,
   "tire": 4,
   "dog": 1,
   "sports_bike": 1,
@@ -22055,7 +22281,7 @@
   "speech_balloon": 1,
   "notification": 1,
   "checkered_flag": 1,
-  "flag": 1,
+  "flag": 2,
   "chicken": 1,
   "key": 4,
   "wire": 4,
@@ -22066,7 +22292,7 @@
   "ball": 2,
   "car_engine": 3,
   "ignition_switch": 5,
-  "driver": 1,
+  "driver": 2,
   "tennis_ball": 1,
   "seat": 2,
   "shoe": 1,
@@ -22088,7 +22314,7 @@
   "dashboard_screen": 1,
   "parking_guideline": 1,
   "rear_bumper": 1,
-  "wall": 2,
+  "wall": 3,
   "ruler": 1,
   "car_trunk": 1,
   "white_smoke": 1,
@@ -22098,7 +22324,9 @@
   "oil_can": 2,
   "reverse_camera_screen": 1,
   "red_line": 1,
-  "trunk": 1
+  "trunk": 2,
+  "screen": 1,
+  "line": 1
  },
  "attempts": {
   "microscope": 3,
@@ -22113,7 +22341,8 @@
   "silo": 3,
   "turbine_wheel": 1,
   "compressor_wheel": 2,
-  "arrow": 1
+  "arrow": 1,
+  "hand": 1
  },
  "actions": [
   "appear",
