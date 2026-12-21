@@ -21738,78 +21738,383 @@
    },
    "source": "learned",
    "added": "2026-12-20"
+  },
+  "hand": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "poly",
+      "pts": [
+       [
+        38.0,
+        90.0
+       ],
+       [
+        38.0,
+        76.0
+       ],
+       [
+        32.0,
+        73.0
+       ],
+       [
+        24.0,
+        66.0
+       ],
+       [
+        19.0,
+        58.0
+       ],
+       [
+        18.0,
+        50.0
+       ],
+       [
+        19.0,
+        45.0
+       ],
+       [
+        22.0,
+        41.0
+       ],
+       [
+        27.0,
+        41.0
+       ],
+       [
+        31.0,
+        46.0
+       ],
+       [
+        34.0,
+        52.0
+       ],
+       [
+        36.0,
+        58.0
+       ],
+       [
+        37.0,
+        48.0
+       ],
+       [
+        37.0,
+        28.0
+       ],
+       [
+        39.0,
+        24.0
+       ],
+       [
+        44.0,
+        24.0
+       ],
+       [
+        46.0,
+        28.0
+       ],
+       [
+        46.0,
+        38.0
+       ],
+       [
+        49.0,
+        38.0
+       ],
+       [
+        49.0,
+        22.0
+       ],
+       [
+        51.0,
+        18.0
+       ],
+       [
+        56.0,
+        18.0
+       ],
+       [
+        58.0,
+        22.0
+       ],
+       [
+        58.0,
+        39.0
+       ],
+       [
+        61.0,
+        39.0
+       ],
+       [
+        61.0,
+        27.0
+       ],
+       [
+        63.0,
+        23.0
+       ],
+       [
+        68.0,
+        23.0
+       ],
+       [
+        70.0,
+        27.0
+       ],
+       [
+        70.0,
+        42.0
+       ],
+       [
+        73.0,
+        42.0
+       ],
+       [
+        73.0,
+        37.0
+       ],
+       [
+        75.0,
+        33.0
+       ],
+       [
+        79.0,
+        33.0
+       ],
+       [
+        81.0,
+        37.0
+       ],
+       [
+        80.0,
+        56.0
+       ],
+       [
+        76.0,
+        72.0
+       ],
+       [
+        66.0,
+        76.0
+       ],
+       [
+        66.0,
+        90.0
+       ]
+      ],
+      "fill": "#FFAF75",
+      "stroke": "#592308",
+      "w": 2.5
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       56.0,
+       64.0
+      ],
+      "rx": 8.0,
+      "ry": 6.0,
+      "fill": "#FFC89E",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       32.0,
+       66.0
+      ],
+      "rx": 5.0,
+      "ry": 7.0,
+      "fill": "#FFC89E",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       24.0,
+       44.0
+      ],
+      "r": 2.5,
+      "fill": "#FFE5D0",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       41.5,
+       27.0
+      ],
+      "rx": 2.5,
+      "ry": 2.0,
+      "fill": "#FFE5D0",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       53.5,
+       21.0
+      ],
+      "rx": 2.5,
+      "ry": 2.0,
+      "fill": "#FFE5D0",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       65.5,
+       26.0
+      ],
+      "rx": 2.5,
+      "ry": 2.0,
+      "fill": "#FFE5D0",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       77.0,
+       36.0
+      ],
+      "rx": 2.0,
+      "ry": 1.8,
+      "fill": "#FFE5D0",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        37.0,
+        59.0
+       ],
+       [
+        44.0,
+        67.0
+       ],
+       [
+        52.0,
+        74.0
+       ]
+      ],
+      "stroke": "#DB7436",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        49.0,
+        50.0
+       ],
+       [
+        61.0,
+        52.0
+       ],
+       [
+        72.0,
+        57.0
+       ]
+      ],
+      "stroke": "#DB7436",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        39.0,
+        34.0
+       ],
+       [
+        44.0,
+        34.0
+       ]
+      ],
+      "stroke": "#DB7436",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        51.0,
+        30.0
+       ],
+       [
+        56.0,
+        30.0
+       ]
+      ],
+      "stroke": "#DB7436",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        63.0,
+        34.0
+       ],
+       [
+        68.0,
+        34.0
+       ]
+      ],
+      "stroke": "#DB7436",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        74.0,
+        43.0
+       ],
+       [
+        79.0,
+        43.0
+       ]
+      ],
+      "stroke": "#DB7436",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       34.0,
+       81.0,
+       36.0,
+       12.0
+      ],
+      "radius": 4.0,
+      "fill": "#38BDF8",
+      "stroke": "#0369A1",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        38.0,
+        84.0
+       ],
+       [
+        66.0,
+        84.0
+       ]
+      ],
+      "stroke": "#BAE6FD",
+      "w": 1.5
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-21"
   }
  },
  "examples": [
-  {
-   "idea": "Thin white vapor represents normal cold start condensation",
-   "objects": [
-    "exhaust_pipe",
-    "smoke",
-    "water_droplets"
-   ],
-   "motion": "Faint white vapor streams gently from the final pipe alongside droplet icons.",
-   "video": "R4nkrW95lsM",
-   "added": "2026-12-17"
-  },
-  {
-   "idea": "Turning ignition key powers indicator lamp and alternator from battery",
-   "objects": [
-    "ignition_switch",
-    "key",
-    "indicator_lamp",
-    "battery",
-    "wire",
-    "alternator"
-   ],
-   "motion": "A key turns in the ignition switch causing the indicator lamp to glow red while arrows flow along wires from the battery to the alternator.",
-   "video": "qodRW1Ki6Vc",
-   "added": "2026-12-17"
-  },
-  {
-   "idea": "Engine belt spins the alternator rotor to produce electromagnetic field",
-   "objects": [
-    "belt",
-    "alternator",
-    "rotor"
-   ],
-   "motion": "The belt rapidly drives the pulley to spin the inner rotor with glowing blue energy rings.",
-   "video": "qodRW1Ki6Vc",
-   "added": "2026-12-17"
-  },
-  {
-   "idea": "Voltage regulator sends charging current back into the battery",
-   "objects": [
-    "alternator",
-    "voltage_display",
-    "battery",
-    "wire",
-    "indicator_lamp"
-   ],
-   "motion": "A digital voltage display shows fourteen volts as the regulator glows green, turning off the indicator lamp and directing current back to the battery.",
-   "video": "qodRW1Ki6Vc",
-   "added": "2026-12-17"
-  },
-  {
-   "idea": "Reverse camera displays colored guidelines on the dashboard screen.",
-   "objects": [
-    "dashboard_screen",
-    "parking_guideline"
-   ],
-   "motion": "The dashboard screen illuminates as multicolored parking guidelines slide into view.",
-   "video": "EL7Gzg51SfE",
-   "added": "2026-12-18"
-  },
-  {
-   "idea": "Green and yellow lines indicate safe and approaching distance zones.",
-   "objects": [
-    "dashboard_screen",
-    "parking_guideline"
-   ],
-   "motion": "Green and yellow segments pulse sequentially downwards toward the screen edge.",
-   "video": "EL7Gzg51SfE",
-   "added": "2026-12-18"
-  },
   {
    "idea": "The red line marks the critical danger boundary nearest the bumper.",
    "objects": [
@@ -22195,6 +22500,67 @@
    "motion": "The perspective shifts towards the finish line as the car completes the corner.",
    "video": "uuCjKoXDqU0",
    "added": "2026-12-20"
+  },
+  {
+   "idea": "Spotting the common yellow Baby on Board car sticker.",
+   "objects": [
+    "car",
+    "sticker"
+   ],
+   "motion": "The camera zooms in quickly onto the yellow diamond sticker on the rear car glass.",
+   "video": "-JUm17qYp40",
+   "added": "2026-12-21"
+  },
+  {
+   "idea": "Wondering if the sticker is just for cute decoration.",
+   "objects": [
+    "sticker",
+    "question_mark"
+   ],
+   "motion": "A large question mark bounces in above the sticker with a gentle wobble.",
+   "video": "-JUm17qYp40",
+   "added": "2026-12-21"
+  },
+  {
+   "idea": "Warning surrounding drivers to drive carefully and keep distance.",
+   "objects": [
+    "car",
+    "shield"
+   ],
+   "motion": "A protective shield icon pulses outward from the car to push approaching traffic back.",
+   "video": "-JUm17qYp40",
+   "added": "2026-12-21"
+  },
+  {
+   "idea": "Revealing that a vulnerable infant is riding inside.",
+   "objects": [
+    "car",
+    "baby"
+   ],
+   "motion": "The car body fades translucent to reveal a smiling baby secured in a seat.",
+   "video": "-JUm17qYp40",
+   "added": "2026-12-21"
+  },
+  {
+   "idea": "Alerting emergency rescue teams in case of an accident.",
+   "objects": [
+    "sticker",
+    "ambulance"
+   ],
+   "motion": "An ambulance races into frame while the sticker flashes brightly in the corner.",
+   "video": "-JUm17qYp40",
+   "added": "2026-12-21"
+  },
+  {
+   "idea": "Urging drivers to respect the sticker and stay alert.",
+   "objects": [
+    "car",
+    "sticker",
+    "shield"
+   ],
+   "motion": "The car safely drives away into the distance as a shield icon shines overhead.",
+   "video": "-JUm17qYp40",
+   "added": "2026-12-21"
   }
  ],
  "wanted": {
@@ -22215,7 +22581,6 @@
   "anchor": 1,
   "chain": 1,
   "propeller": 1,
-  "hand": 8,
   "glass_cutter": 1,
   "glass_sheet": 1,
   "crack": 1,
@@ -22326,7 +22691,11 @@
   "red_line": 1,
   "trunk": 2,
   "screen": 1,
-  "line": 1
+  "line": 1,
+  "sticker": 1,
+  "baby": 1,
+  "ambulance": 1,
+  "question_mark": 1
  },
  "attempts": {
   "microscope": 3,
