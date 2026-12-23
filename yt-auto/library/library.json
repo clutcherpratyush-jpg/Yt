@@ -22588,20 +22588,199 @@
    },
    "source": "learned",
    "added": "2026-12-22"
+  },
+  "brake_pedal": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "rect",
+      "p": [
+       44.0,
+       8.0,
+       12.0,
+       42.0
+      ],
+      "radius": 3.0,
+      "fill": "#94A3B8",
+      "stroke": "#1E293B",
+      "w": 3.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        47.0,
+        18.0
+       ],
+       [
+        47.0,
+        44.0
+       ]
+      ],
+      "stroke": "#CBD5E1",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       16.0
+      ],
+      "r": 9.0,
+      "fill": "#CBD5E1",
+      "stroke": "#1E293B",
+      "w": 3.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       16.0
+      ],
+      "r": 4.0,
+      "fill": "#475569",
+      "stroke": "#1E293B",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       38.0,
+       42.0,
+       24.0,
+       12.0
+      ],
+      "radius": 3.0,
+      "fill": "#64748B",
+      "stroke": "#1E293B",
+      "w": 3.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       17.0,
+       46.0,
+       66.0,
+       46.0
+      ],
+      "radius": 9.0,
+      "fill": "#1E293B",
+      "stroke": "#0F172A",
+      "w": 3.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       20.0,
+       49.0,
+       60.0,
+       40.0
+      ],
+      "radius": 6.0,
+      "fill": "#EF4444",
+      "stroke": "#B91C1C",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       24.0,
+       52.0,
+       52.0,
+       4.0
+      ],
+      "radius": 2.0,
+      "fill": "#FCA5A5",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       26.0,
+       59.0,
+       48.0,
+       5.0
+      ],
+      "radius": 2.5,
+      "fill": "#1E293B",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        28.0,
+        63.0
+       ],
+       [
+        72.0,
+        63.0
+       ]
+      ],
+      "stroke": "#475569",
+      "w": 1.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       26.0,
+       67.0,
+       48.0,
+       5.0
+      ],
+      "radius": 2.5,
+      "fill": "#1E293B",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        28.0,
+        71.0
+       ],
+       [
+        72.0,
+        71.0
+       ]
+      ],
+      "stroke": "#475569",
+      "w": 1.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       26.0,
+       75.0,
+       48.0,
+       5.0
+      ],
+      "radius": 2.5,
+      "fill": "#1E293B",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        28.0,
+        79.0
+       ],
+       [
+        72.0,
+        79.0
+       ]
+      ],
+      "stroke": "#475569",
+      "w": 1.0
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-23"
   }
  },
  "examples": [
-  {
-   "idea": "Dense gray smoke often points to a damaged turbocharger",
-   "objects": [
-    "exhaust_pipe",
-    "gray_smoke",
-    "turbocharger"
-   ],
-   "motion": "Gray smoke clouds burst from the pipe as a spinning turbocharger icon flashes in warning.",
-   "video": "R4nkrW95lsM",
-   "added": "2026-12-18"
-  },
   {
    "idea": "Diagnosing exhaust smoke color early prevents total engine failure",
    "objects": [
@@ -23041,6 +23220,18 @@
    "motion": "A cutaway schematic remains completely static on screen with labeled components.",
    "video": "7fUIk7NzhZc",
    "added": "2026-12-22"
+  },
+  {
+   "idea": "Explaining how differential gears rotate wheels equally when moving straight",
+   "objects": [
+    "driveshaft",
+    "gear",
+    "wheel",
+    "differential_casing"
+   ],
+   "motion": "A labeled cutaway illustration of a vehicle differential mechanism remains static on screen.",
+   "video": "7fUIk7NzhZc",
+   "added": "2026-12-23"
   }
  ],
  "wanted": {
@@ -23101,7 +23292,6 @@
   "brain": 1,
   "race_track": 2,
   "barrier": 1,
-  "brake_pedal": 5,
   "weight": 2,
   "helmet": 4,
   "tire": 4,
@@ -23139,7 +23329,7 @@
   "seat": 2,
   "shoe": 1,
   "brake_cable": 1,
-  "wheel": 2,
+  "wheel": 3,
   "indicator_lamp": 2,
   "rotor": 2,
   "belt": 2,
@@ -23173,11 +23363,11 @@
   "baby": 1,
   "ambulance": 1,
   "question_mark": 1,
-  "driveshaft": 1,
+  "driveshaft": 2,
   "pinion_gear": 1,
   "spider_gear": 1,
   "ring_gear": 1,
-  "differential_casing": 1
+  "differential_casing": 2
  },
  "attempts": {
   "microscope": 3,
@@ -23193,7 +23383,8 @@
   "turbine_wheel": 1,
   "compressor_wheel": 2,
   "arrow": 1,
-  "hand": 1
+  "hand": 1,
+  "ignition_switch": 1
  },
  "actions": [
   "appear",
