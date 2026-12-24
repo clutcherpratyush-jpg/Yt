@@ -22778,161 +22778,649 @@
    },
    "source": "learned",
    "added": "2026-12-23"
+  },
+  "ignition_switch": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       50.0
+      ],
+      "r": 44.0,
+      "fill": "#1E293B",
+      "stroke": "#0F172A",
+      "w": 3.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       50.0
+      ],
+      "r": 36.0,
+      "fill": "#94A3B8",
+      "stroke": "#0F172A",
+      "w": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       50.0
+      ],
+      "r": 27.0,
+      "fill": "#334155",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       18.0
+      ],
+      "rx": 14.0,
+      "ry": 3.0,
+      "fill": "#CBD5E1",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       25.0,
+       36.0
+      ],
+      "r": 3.5,
+      "fill": "#EF4444",
+      "stroke": "#0F172A",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       37.0,
+       23.0
+      ],
+      "r": 3.5,
+      "fill": "#F59E0B",
+      "stroke": "#0F172A",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       63.0,
+       23.0
+      ],
+      "r": 3.5,
+      "fill": "#10B981",
+      "stroke": "#0F172A",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       75.0,
+       36.0
+      ],
+      "r": 3.5,
+      "fill": "#3B82F6",
+      "stroke": "#0F172A",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       50.0
+      ],
+      "r": 18.0,
+      "fill": "#64748B",
+      "stroke": "#0F172A",
+      "w": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       50.0
+      ],
+      "r": 13.0,
+      "fill": "#475569",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       47.5,
+       33.0,
+       5.0,
+       22.0
+      ],
+      "radius": 2.0,
+      "fill": "#0F172A",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       47.0,
+       38.0,
+       6.0,
+       23.0
+      ],
+      "radius": 1.0,
+      "fill": "#E2E8F0",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       44.0,
+       42.0,
+       4.0,
+       4.0
+      ],
+      "radius": 1.0,
+      "fill": "#E2E8F0",
+      "stroke": "#0F172A",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       44.0,
+       49.0,
+       4.0,
+       4.0
+      ],
+      "radius": 1.0,
+      "fill": "#E2E8F0",
+      "stroke": "#0F172A",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       43.0,
+       58.0,
+       14.0,
+       5.0
+      ],
+      "radius": 1.5,
+      "fill": "#94A3B8",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       35.0,
+       62.0,
+       30.0,
+       22.0
+      ],
+      "radius": 7.0,
+      "fill": "#F97316",
+      "stroke": "#0F172A",
+      "w": 2.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       39.0,
+       65.0,
+       22.0,
+       4.0
+      ],
+      "radius": 2.0,
+      "fill": "#FDBA74",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       76.0
+      ],
+      "r": 3.5,
+      "fill": "#1E293B",
+      "stroke": "#0F172A",
+      "w": 1.5
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-24"
+  },
+  "wall": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "rect",
+      "p": [
+       18.0,
+       34.0,
+       64.0,
+       41.0
+      ],
+      "radius": 2.0,
+      "fill": "#D5CCC0",
+      "stroke": "#2E2A27",
+      "w": 2.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       21.0,
+       38.0,
+       27.0,
+       9.0
+      ],
+      "radius": 2.0,
+      "fill": "#F16142",
+      "stroke": "#2E2A27",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       51.0,
+       38.0,
+       28.0,
+       9.0
+      ],
+      "radius": 2.0,
+      "fill": "#E35334",
+      "stroke": "#2E2A27",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       21.0,
+       49.0,
+       12.0,
+       9.0
+      ],
+      "radius": 2.0,
+      "fill": "#E35334",
+      "stroke": "#2E2A27",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       35.0,
+       49.0,
+       29.0,
+       9.0
+      ],
+      "radius": 2.0,
+      "fill": "#F16142",
+      "stroke": "#2E2A27",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       66.0,
+       49.0,
+       13.0,
+       9.0
+      ],
+      "radius": 2.0,
+      "fill": "#E35334",
+      "stroke": "#2E2A27",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       21.0,
+       60.0,
+       27.0,
+       9.0
+      ],
+      "radius": 2.0,
+      "fill": "#F16142",
+      "stroke": "#2E2A27",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       51.0,
+       60.0,
+       28.0,
+       9.0
+      ],
+      "radius": 2.0,
+      "fill": "#F16142",
+      "stroke": "#2E2A27",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        24.0,
+        41.0
+       ],
+       [
+        44.0,
+        41.0
+       ]
+      ],
+      "stroke": "#FFA690",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        38.0,
+        52.0
+       ],
+       [
+        60.0,
+        52.0
+       ]
+      ],
+      "stroke": "#FFA690",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        54.0,
+        63.0
+       ],
+       [
+        75.0,
+        63.0
+       ]
+      ],
+      "stroke": "#FFA690",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       14.0,
+       25.0,
+       72.0,
+       10.0
+      ],
+      "radius": 3.0,
+      "fill": "#EDE8DF",
+      "stroke": "#2E2A27",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        18.0,
+        28.0
+       ],
+       [
+        82.0,
+        28.0
+       ]
+      ],
+      "stroke": "#FFFFFF",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       12.0,
+       74.0,
+       76.0,
+       8.0
+      ],
+      "radius": 4.0,
+      "fill": "#60B644",
+      "stroke": "#2E2A27",
+      "w": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       24.0,
+       74.0
+      ],
+      "r": 4.5,
+      "fill": "#60B644",
+      "stroke": "#2E2A27",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       77.0,
+       74.0
+      ],
+      "r": 4.0,
+      "fill": "#60B644",
+      "stroke": "#2E2A27",
+      "w": 2.0
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-24"
+  },
+  "helmet": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       83.0
+      ],
+      "rx": 24.0,
+      "ry": 4.0,
+      "fill": "#E2E8F0",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        32.0,
+        56.0
+       ],
+       [
+        50.0,
+        72.0
+       ],
+       [
+        68.0,
+        56.0
+       ]
+      ],
+      "stroke": "#334155",
+      "w": 3.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       46.0,
+       70.0,
+       8.0,
+       4.0
+      ],
+      "radius": 1.0,
+      "fill": "#1E293B",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       45.0
+      ],
+      "rx": 28.0,
+      "ry": 23.0,
+      "fill": "#FFB703",
+      "stroke": "#0F172A",
+      "w": 3.5
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       47.0
+      ],
+      "rx": 25.0,
+      "ry": 20.0,
+      "fill": "#F77F00",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       48.0,
+       43.0
+      ],
+      "rx": 24.0,
+      "ry": 20.0,
+      "fill": "#FFC300",
+      "w": 1.2
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        46.0,
+        22.0
+       ],
+       [
+        54.0,
+        22.0
+       ],
+       [
+        56.0,
+        54.0
+       ],
+       [
+        44.0,
+        54.0
+       ]
+      ],
+      "fill": "#FFB703",
+      "stroke": "#0F172A",
+      "w": 3.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        48.0,
+        23.0
+       ],
+       [
+        52.0,
+        23.0
+       ],
+       [
+        53.0,
+        53.0
+       ],
+       [
+        47.0,
+        53.0
+       ]
+      ],
+      "fill": "#FFE066",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       56.0
+      ],
+      "rx": 35.0,
+      "ry": 8.0,
+      "fill": "#FFB703",
+      "stroke": "#0F172A",
+      "w": 3.5
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       55.0
+      ],
+      "rx": 32.0,
+      "ry": 5.0,
+      "fill": "#FFC300",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       44.0,
+       37.0,
+       12.0,
+       12.0
+      ],
+      "radius": 3.0,
+      "fill": "#FFFFFF",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       48.0,
+       39.0,
+       4.0,
+       8.0
+      ],
+      "radius": 1.0,
+      "fill": "#EF4444",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       46.0,
+       41.0,
+       8.0,
+       4.0
+      ],
+      "radius": 1.0,
+      "fill": "#EF4444",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       30.0,
+       33.0
+      ],
+      "rx": 5.0,
+      "ry": 2.5,
+      "fill": "#FFFFFF",
+      "w": 1.2
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-24"
   }
  },
  "examples": [
-  {
-   "idea": "Diagnosing exhaust smoke color early prevents total engine failure",
-   "objects": [
-    "car",
-    "exhaust_pipe"
-   ],
-   "motion": "The car zooms forward into the distance, leaving behind a clean transparent trail.",
-   "video": "R4nkrW95lsM",
-   "added": "2026-12-18"
-  },
-  {
-   "idea": "Driver wonders what the red guideline on the screen indicates",
-   "objects": [
-    "reverse_camera_screen",
-    "red_line"
-   ],
-   "motion": "A display zooms in focusing on a red guideline superimposed on parking lines.",
-   "video": "EL7Gzg51SfE",
-   "added": "2026-12-19"
-  },
-  {
-   "idea": "Passenger advises aligning the red line with the rear wall",
-   "objects": [
-    "car",
-    "wall",
-    "red_line"
-   ],
-   "motion": "A car moves in reverse toward a wall until the red line reaches the wall edge.",
-   "video": "EL7Gzg51SfE",
-   "added": "2026-12-19"
-  },
-  {
-   "idea": "The car stops with the red line aligned against the wall",
-   "objects": [
-    "reverse_camera_screen",
-    "wall",
-    "red_line"
-   ],
-   "motion": "The camera view freezes as the red line sits flush against the bottom of the wall.",
-   "video": "EL7Gzg51SfE",
-   "added": "2026-12-19"
-  },
-  {
-   "idea": "Opening the trunk without scratching against the wall",
-   "objects": [
-    "car",
-    "trunk",
-    "wall"
-   ],
-   "motion": "The trunk door lifts open fully, clearing the wall with minimal gap.",
-   "video": "EL7Gzg51SfE",
-   "added": "2026-12-19"
-  },
-  {
-   "idea": "The red line represents the clearance needed to open trunk",
-   "objects": [
-    "car",
-    "trunk",
-    "red_line",
-    "wall"
-   ],
-   "motion": "An outline arc sweeps from the trunk downward to match the red line position.",
-   "video": "EL7Gzg51SfE",
-   "added": "2026-12-19"
-  },
-  {
-   "idea": "Black exhaust smoke indicates excess fuel or insufficient air intake",
-   "objects": [
-    "exhaust_pipe",
-    "smoke"
-   ],
-   "motion": "Dark black smoke puffs out continuously from the top exhaust pipe.",
-   "video": "R4nkrW95lsM",
-   "added": "2026-12-19"
-  },
-  {
-   "idea": "Thick white exhaust smoke signals an internal engine coolant leak",
-   "objects": [
-    "exhaust_pipe",
-    "smoke",
-    "gasket",
-    "coolant_bottle"
-   ],
-   "motion": "Dense white smoke billows rapidly beside icons of a head gasket and coolant bottle.",
-   "video": "R4nkrW95lsM",
-   "added": "2026-12-19"
-  },
-  {
-   "idea": "Blue smoke reveals that engine oil is burning inside the engine",
-   "objects": [
-    "exhaust_pipe",
-    "smoke",
-    "car_engine",
-    "oil_can"
-   ],
-   "motion": "Blue smoke streams steadily outward next to an engine block and oil bottle graphic.",
-   "video": "R4nkrW95lsM",
-   "added": "2026-12-19"
-  },
-  {
-   "idea": "Gray exhaust smoke points to a malfunctioning PCV system valve",
-   "objects": [
-    "exhaust_pipe",
-    "smoke",
-    "pcv_valve"
-   ],
-   "motion": "Gray smoke curls outward beside a diagram of a PCV valve component.",
-   "video": "R4nkrW95lsM",
-   "added": "2026-12-19"
-  },
-  {
-   "idea": "Thin white vapor indicates harmless condensation during a cold start",
-   "objects": [
-    "exhaust_pipe",
-    "smoke",
-    "water_drop"
-   ],
-   "motion": "Faint white vapor drifts gently next to water droplet and frost icons.",
-   "video": "R4nkrW95lsM",
-   "added": "2026-12-19"
-  },
-  {
-   "idea": "Driver wonders what the red camera guideline means",
-   "objects": [
-    "screen",
-    "line"
-   ],
-   "motion": "A rearview display screen slides in showing coloured parking guide lines.",
-   "video": "EL7Gzg51SfE",
-   "added": "2026-12-20"
-  },
-  {
-   "idea": "Instructed to reverse and align the red line with wall",
-   "objects": [
-    "car",
-    "wall",
-    "line"
-   ],
-   "motion": "The car backs up toward a brick wall until the red line touches the base.",
-   "video": "EL7Gzg51SfE",
-   "added": "2026-12-20"
-  },
-  {
-   "idea": "Car stops perfectly at the red line boundary",
-   "objects": [
-    "car",
-    "wall"
-   ],
-   "motion": "The car halts in place leaving a measured gap between bumper and wall.",
-   "video": "EL7Gzg51SfE",
-   "added": "2026-12-20"
-  },
   {
    "idea": "Opening trunk proves it clears the wall safely",
    "objects": [
@@ -23232,6 +23720,157 @@
    "motion": "A labeled cutaway illustration of a vehicle differential mechanism remains static on screen.",
    "video": "7fUIk7NzhZc",
    "added": "2026-12-23"
+  },
+  {
+   "idea": "A driver covers a cockpit hole with their gloved hand",
+   "objects": [
+    "race_car",
+    "driver",
+    "steering_wheel",
+    "glove"
+   ],
+   "motion": "A driver lifts one gloved hand from the steering wheel and places it over a glowing circular duct.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-24"
+  },
+  {
+   "idea": "The car gains speed on the straightaway against rivals",
+   "objects": [
+    "race_car",
+    "driver"
+   ],
+   "motion": "Two cars race parallel down a straight track as pink air trails behind the rear wing.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-24"
+  },
+  {
+   "idea": "Rules forbid movable wings on race cars",
+   "objects": [
+    "race_car",
+    "rear_wing"
+   ],
+   "motion": "A banned sign slams onto the rear wing of the vehicle.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-24"
+  },
+  {
+   "idea": "Air travels through an internal pipe to stall the wing",
+   "objects": [
+    "race_car",
+    "driver",
+    "pipe",
+    "rear_wing"
+   ],
+   "motion": "A cutaway view displays blue airflow traveling through a chassis pipe directly to the rear wing.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-24"
+  },
+  {
+   "idea": "Rival team sews a sealing pad onto the glove",
+   "objects": [
+    "glove"
+   ],
+   "motion": "The camera peers through the cockpit hole to reveal a glove fitted with a special pad.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-24"
+  },
+  {
+   "idea": "Team representatives vote to ban the driver operated duct",
+   "objects": [
+    "screen",
+    "driver"
+   ],
+   "motion": "Officials raise their hands in a meeting room while reviewing footage on a large screen.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-24"
+  },
+  {
+   "idea": "The duct is closed off with a bolted metal plate",
+   "objects": [
+    "race_car",
+    "screwdriver",
+    "metal_plate"
+   ],
+   "motion": "A hand fastens a metal cover over the cockpit hole using a screwdriver.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-24"
+  },
+  {
+   "idea": "A rival driver ends up using the system anyway",
+   "objects": [
+    "race_car",
+    "driver",
+    "glove",
+    "steering_wheel"
+   ],
+   "motion": "A driver in a different car steers with one hand while holding a gloved finger against the duct.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-24"
+  },
+  {
+   "idea": "Driver questions purpose of the red guideline on reverse camera",
+   "objects": [
+    "car",
+    "screen",
+    "guideline"
+   ],
+   "motion": "A car dashboard screen zooms in with the red guideline flashing prominently.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-24"
+  },
+  {
+   "idea": "Advice given to align the red line with the rear wall",
+   "objects": [
+    "car",
+    "guideline",
+    "wall"
+   ],
+   "motion": "The car backs up toward a wall until the red line overlaps the wall base.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-24"
+  },
+  {
+   "idea": "Car parks safely aligned with the wall boundary",
+   "objects": [
+    "car",
+    "wall"
+   ],
+   "motion": "The car comes to a complete halt right in front of the wall.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-24"
+  },
+  {
+   "idea": "Trunk opens completely without striking the wall behind",
+   "objects": [
+    "car",
+    "trunk",
+    "wall"
+   ],
+   "motion": "The car trunk swings open smoothly, leaving a narrow gap before the wall.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-24"
+  },
+  {
+   "idea": "Red line marks required clearance space to open trunk safely",
+   "objects": [
+    "trunk",
+    "guideline",
+    "wall"
+   ],
+   "motion": "A red measuring line expands vertically between the open trunk and the wall.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-24"
+  },
+  {
+   "idea": "Parking past red line causes trunk to hit the wall",
+   "objects": [
+    "car",
+    "trunk",
+    "wall"
+   ],
+   "motion": "The car shifts further back and the trunk collides against the wall.",
+   "video": "EL7Gzg51SfE",
+   "added": "2026-12-24"
   }
  ],
  "wanted": {
@@ -23293,7 +23932,6 @@
   "race_track": 2,
   "barrier": 1,
   "weight": 2,
-  "helmet": 4,
   "tire": 4,
   "dog": 1,
   "sports_bike": 1,
@@ -23323,8 +23961,7 @@
   "camshaft": 4,
   "ball": 2,
   "car_engine": 3,
-  "ignition_switch": 5,
-  "driver": 3,
+  "driver": 4,
   "tennis_ball": 1,
   "seat": 2,
   "shoe": 1,
@@ -23346,7 +23983,6 @@
   "dashboard_screen": 1,
   "parking_guideline": 1,
   "rear_bumper": 1,
-  "wall": 4,
   "ruler": 1,
   "car_trunk": 1,
   "white_smoke": 1,
@@ -23356,8 +23992,8 @@
   "oil_can": 2,
   "reverse_camera_screen": 1,
   "red_line": 1,
-  "trunk": 3,
-  "screen": 2,
+  "trunk": 4,
+  "screen": 4,
   "line": 2,
   "sticker": 1,
   "baby": 1,
@@ -23367,7 +24003,13 @@
   "pinion_gear": 1,
   "spider_gear": 1,
   "ring_gear": 1,
-  "differential_casing": 2
+  "differential_casing": 2,
+  "glove": 1,
+  "rear_wing": 1,
+  "pipe": 1,
+  "screwdriver": 1,
+  "metal_plate": 1,
+  "guideline": 1
  },
  "attempts": {
   "microscope": 3,
