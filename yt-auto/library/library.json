@@ -23418,176 +23418,909 @@
    },
    "source": "learned",
    "added": "2026-12-24"
+  },
+  "tire": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       50.0
+      ],
+      "r": 42.0,
+      "fill": "#2F3542",
+      "stroke": "#1E222D",
+      "w": 3.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        50.0,
+        8.0
+       ],
+       [
+        50.0,
+        15.0
+       ]
+      ],
+      "stroke": "#1E222D",
+      "w": 3.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        80.0,
+        20.0
+       ],
+       [
+        75.0,
+        25.0
+       ]
+      ],
+      "stroke": "#1E222D",
+      "w": 3.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        92.0,
+        50.0
+       ],
+       [
+        85.0,
+        50.0
+       ]
+      ],
+      "stroke": "#1E222D",
+      "w": 3.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        80.0,
+        80.0
+       ],
+       [
+        75.0,
+        75.0
+       ]
+      ],
+      "stroke": "#1E222D",
+      "w": 3.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        50.0,
+        92.0
+       ],
+       [
+        50.0,
+        85.0
+       ]
+      ],
+      "stroke": "#1E222D",
+      "w": 3.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        20.0,
+        80.0
+       ],
+       [
+        25.0,
+        75.0
+       ]
+      ],
+      "stroke": "#1E222D",
+      "w": 3.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        8.0,
+        50.0
+       ],
+       [
+        15.0,
+        50.0
+       ]
+      ],
+      "stroke": "#1E222D",
+      "w": 3.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        20.0,
+        20.0
+       ],
+       [
+        25.0,
+        25.0
+       ]
+      ],
+      "stroke": "#1E222D",
+      "w": 3.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       50.0
+      ],
+      "r": 30.0,
+      "fill": "#262B36",
+      "stroke": "#1E222D",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        28.0,
+        30.0
+       ],
+       [
+        38.0,
+        22.0
+       ],
+       [
+        50.0,
+        20.0
+       ],
+       [
+        62.0,
+        22.0
+       ],
+       [
+        72.0,
+        30.0
+       ]
+      ],
+      "stroke": "#4A5268",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       50.0
+      ],
+      "r": 22.0,
+      "fill": "#E2E8F0",
+      "stroke": "#475569",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       50.0
+      ],
+      "r": 18.0,
+      "fill": "#CBD5E1",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       38.0
+      ],
+      "r": 3.0,
+      "fill": "#1E222D",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       61.0,
+       46.0
+      ],
+      "r": 3.0,
+      "fill": "#1E222D",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       57.0,
+       59.0
+      ],
+      "r": 3.0,
+      "fill": "#1E222D",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       43.0,
+       59.0
+      ],
+      "r": 3.0,
+      "fill": "#1E222D",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       39.0,
+       46.0
+      ],
+      "r": 3.0,
+      "fill": "#1E222D",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       50.0
+      ],
+      "r": 7.0,
+      "fill": "#94A3B8",
+      "stroke": "#334155",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       50.0
+      ],
+      "r": 3.5,
+      "fill": "#38BDF8",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       43.0,
+       36.0
+      ],
+      "rx": 3.0,
+      "ry": 1.5,
+      "fill": "#FFFFFF",
+      "w": 1.2
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-25"
+  },
+  "key": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       50.0
+      ],
+      "r": 44.0,
+      "fill": "#EBF3FA",
+      "w": 1.2
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        76.0,
+        26.0
+       ],
+       [
+        78.0,
+        20.0
+       ],
+       [
+        80.0,
+        26.0
+       ],
+       [
+        86.0,
+        28.0
+       ],
+       [
+        80.0,
+        30.0
+       ],
+       [
+        78.0,
+        36.0
+       ],
+       [
+        76.0,
+        30.0
+       ],
+       [
+        70.0,
+        28.0
+       ]
+      ],
+      "fill": "#FFD13B",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       20.0,
+       75.0
+      ],
+      "r": 2.5,
+      "fill": "#FFD13B",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       28.0,
+       50.0
+      ],
+      "r": 16.0,
+      "fill": "#2D3142",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       36.0,
+       44.0,
+       45.0,
+       12.0
+      ],
+      "radius": 3.0,
+      "fill": "#2D3142",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       60.0,
+       54.0,
+       7.0,
+       10.0
+      ],
+      "radius": 2.0,
+      "fill": "#2D3142",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       71.0,
+       54.0,
+       8.0,
+       14.0
+      ],
+      "radius": 2.0,
+      "fill": "#2D3142",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       28.0,
+       50.0
+      ],
+      "r": 13.5,
+      "fill": "#FFC01D",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       36.0,
+       46.0,
+       43.0,
+       8.0
+      ],
+      "radius": 1.0,
+      "fill": "#E5A108",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       36.0,
+       46.0,
+       43.0,
+       5.0
+      ],
+      "radius": 1.0,
+      "fill": "#FFC01D",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       61.0,
+       54.0,
+       5.0,
+       8.0
+      ],
+      "radius": 1.0,
+      "fill": "#E5A108",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       61.0,
+       54.0,
+       5.0,
+       6.0
+      ],
+      "radius": 0,
+      "fill": "#FFC01D",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       72.0,
+       54.0,
+       6.0,
+       12.0
+      ],
+      "radius": 1.0,
+      "fill": "#E5A108",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       72.0,
+       54.0,
+       6.0,
+       10.0
+      ],
+      "radius": 0,
+      "fill": "#FFC01D",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        18.0,
+        44.0
+       ],
+       [
+        28.0,
+        39.0
+       ],
+       [
+        38.0,
+        44.0
+       ]
+      ],
+      "stroke": "#FFF3B3",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        37.0,
+        47.5
+       ],
+       [
+        77.0,
+        47.5
+       ]
+      ],
+      "stroke": "#FFF3B3",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       28.0,
+       50.0
+      ],
+      "r": 6.0,
+      "fill": "#2D3142",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       28.0,
+       50.0
+      ],
+      "r": 4.0,
+      "fill": "#EBF3FA",
+      "w": 1.2
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-25"
+  },
+  "wire": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       50.0
+      ],
+      "r": 42.0,
+      "fill": "#F0F4F8",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        35.0,
+        75.0
+       ],
+       [
+        56.0,
+        75.0
+       ],
+       [
+        72.0,
+        60.0
+       ],
+       [
+        66.0,
+        42.0
+       ],
+       [
+        50.0,
+        38.0
+       ],
+       [
+        56.0,
+        26.0
+       ],
+       [
+        68.0,
+        26.0
+       ]
+      ],
+      "stroke": "#1E272C",
+      "w": 12
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        35.0,
+        75.0
+       ],
+       [
+        56.0,
+        75.0
+       ],
+       [
+        72.0,
+        60.0
+       ],
+       [
+        66.0,
+        42.0
+       ],
+       [
+        50.0,
+        38.0
+       ],
+       [
+        56.0,
+        26.0
+       ],
+       [
+        68.0,
+        26.0
+       ]
+      ],
+      "stroke": "#3498DB",
+      "w": 8.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        35.0,
+        73.0
+       ],
+       [
+        55.0,
+        73.0
+       ],
+       [
+        70.0,
+        59.0
+       ],
+       [
+        65.0,
+        43.0
+       ],
+       [
+        51.0,
+        40.0
+       ],
+       [
+        55.0,
+        28.0
+       ],
+       [
+        67.0,
+        28.0
+       ]
+      ],
+      "stroke": "#EBF5FB",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       8.0,
+       69.0,
+       9.0,
+       4.0
+      ],
+      "radius": 1.0,
+      "fill": "#F39C12",
+      "stroke": "#1E272C",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       8.0,
+       77.0,
+       9.0,
+       4.0
+      ],
+      "radius": 1.0,
+      "fill": "#F39C12",
+      "stroke": "#1E272C",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       16.0,
+       65.0,
+       14.0,
+       20.0
+      ],
+      "radius": 3.0,
+      "fill": "#E74C3C",
+      "stroke": "#1E272C",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        23.0,
+        67.0
+       ],
+       [
+        23.0,
+        83.0
+       ]
+      ],
+      "stroke": "#C0392B",
+      "w": 2.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        30.0,
+        70.0
+       ],
+       [
+        37.0,
+        72.0
+       ],
+       [
+        37.0,
+        78.0
+       ],
+       [
+        30.0,
+        80.0
+       ]
+      ],
+      "fill": "#C0392B",
+      "stroke": "#1E272C",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        68.0,
+        24.0
+       ],
+       [
+        78.0,
+        18.0
+       ]
+      ],
+      "stroke": "#1E272C",
+      "w": 5.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        68.0,
+        24.0
+       ],
+       [
+        78.0,
+        18.0
+       ]
+      ],
+      "stroke": "#E74C3C",
+      "w": 3.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        68.0,
+        28.0
+       ],
+       [
+        78.0,
+        34.0
+       ]
+      ],
+      "stroke": "#1E272C",
+      "w": 5.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        68.0,
+        28.0
+       ],
+       [
+        78.0,
+        34.0
+       ]
+      ],
+      "stroke": "#F1C40F",
+      "w": 3.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        78.0,
+        18.0
+       ],
+       [
+        86.0,
+        13.0
+       ]
+      ],
+      "stroke": "#D35400",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        78.0,
+        34.0
+       ],
+       [
+        86.0,
+        39.0
+       ]
+      ],
+      "stroke": "#D35400",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       68.0,
+       26.0
+      ],
+      "r": 5.5,
+      "fill": "#2980B9",
+      "stroke": "#1E272C",
+      "w": 1.5
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        84.0,
+        22.0
+       ],
+       [
+        88.0,
+        22.0
+       ],
+       [
+        85.0,
+        26.0
+       ],
+       [
+        89.0,
+        26.0
+       ],
+       [
+        83.0,
+        32.0
+       ],
+       [
+        85.0,
+        28.0
+       ],
+       [
+        82.0,
+        28.0
+       ]
+      ],
+      "fill": "#F1C40F",
+      "stroke": "#1E272C",
+      "w": 1.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        88.0,
+        8.0
+       ],
+       [
+        90.0,
+        12.0
+       ],
+       [
+        88.0,
+        16.0
+       ],
+       [
+        86.0,
+        12.0
+       ]
+      ],
+      "fill": "#F1C40F",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       91.0,
+       38.0
+      ],
+      "r": 2.0,
+      "fill": "#F39C12",
+      "w": 1.2
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-25"
   }
  },
  "examples": [
-  {
-   "idea": "Opening trunk proves it clears the wall safely",
-   "objects": [
-    "car",
-    "trunk",
-    "wall"
-   ],
-   "motion": "The rear trunk lid swings fully open upwards just inches away from the wall.",
-   "video": "EL7Gzg51SfE",
-   "added": "2026-12-20"
-  },
-  {
-   "idea": "Crossing the red line causes trunk collision with wall",
-   "objects": [
-    "car",
-    "trunk",
-    "wall"
-   ],
-   "motion": "The car shifts closer to the wall causing the opening trunk to bump into it.",
-   "video": "EL7Gzg51SfE",
-   "added": "2026-12-20"
-  },
-  {
-   "idea": "Realizing the red line indicates boot clearance space",
-   "objects": [
-    "driver",
-    "car",
-    "trunk"
-   ],
-   "motion": "Driver nods approvingly with a checkmark appearing above the open trunk.",
-   "video": "EL7Gzg51SfE",
-   "added": "2026-12-20"
-  },
-  {
-   "idea": "Kimi Antonelli drives at Albert Park track",
-   "objects": [
-    "helmet",
-    "steering_wheel",
-    "race_car",
-    "race_track",
-    "flag"
-   ],
-   "motion": "The onboard camera moves forward down the straight as the driver steers.",
-   "video": "uuCjKoXDqU0",
-   "added": "2026-12-20"
-  },
-  {
-   "idea": "Lando Norris navigates a sharp curve at Shanghai",
-   "objects": [
-    "helmet",
-    "steering_wheel",
-    "race_car",
-    "race_track",
-    "flag"
-   ],
-   "motion": "The camera rotates smoothly along with the car turning into the hairpin bend.",
-   "video": "uuCjKoXDqU0",
-   "added": "2026-12-20"
-  },
-  {
-   "idea": "Alex Albon races past barriers at Miami",
-   "objects": [
-    "helmet",
-    "steering_wheel",
-    "race_car",
-    "race_track",
-    "flag"
-   ],
-   "motion": "The camera moves rapidly along the track around the bend.",
-   "video": "uuCjKoXDqU0",
-   "added": "2026-12-20"
-  },
-  {
-   "idea": "Charles Leclerc drives through Monaco street circuit",
-   "objects": [
-    "helmet",
-    "steering_wheel",
-    "race_car",
-    "race_track",
-    "flag"
-   ],
-   "motion": "The view shifts as the car enters a narrow section of the street circuit.",
-   "video": "uuCjKoXDqU0",
-   "added": "2026-12-20"
-  },
-  {
-   "idea": "Lewis Hamilton drives fast down Silverstone circuit",
-   "objects": [
-    "helmet",
-    "steering_wheel",
-    "race_car",
-    "race_track",
-    "flag"
-   ],
-   "motion": "The camera accelerates straight ahead down the pit straight.",
-   "video": "uuCjKoXDqU0",
-   "added": "2026-12-20"
-  },
-  {
-   "idea": "George Russell maneuvers around Baku city track",
-   "objects": [
-    "helmet",
-    "steering_wheel",
-    "race_car",
-    "race_track",
-    "flag"
-   ],
-   "motion": "The view pans with the car turns near the city walls.",
-   "video": "uuCjKoXDqU0",
-   "added": "2026-12-20"
-  },
-  {
-   "idea": "Sergio Perez drives through Mexico City track",
-   "objects": [
-    "helmet",
-    "steering_wheel",
-    "race_car",
-    "race_track",
-    "flag"
-   ],
-   "motion": "The camera sways slightly as the car navigates the chicane.",
-   "video": "uuCjKoXDqU0",
-   "added": "2026-12-20"
-  },
-  {
-   "idea": "Isack Hadjar completes the lap tune at Yas Marina",
-   "objects": [
-    "helmet",
-    "steering_wheel",
-    "race_car",
-    "race_track",
-    "flag"
-   ],
-   "motion": "The perspective shifts towards the finish line as the car completes the corner.",
-   "video": "uuCjKoXDqU0",
-   "added": "2026-12-20"
-  },
-  {
-   "idea": "Spotting the common yellow Baby on Board car sticker.",
-   "objects": [
-    "car",
-    "sticker"
-   ],
-   "motion": "The camera zooms in quickly onto the yellow diamond sticker on the rear car glass.",
-   "video": "-JUm17qYp40",
-   "added": "2026-12-21"
-  },
-  {
-   "idea": "Wondering if the sticker is just for cute decoration.",
-   "objects": [
-    "sticker",
-    "question_mark"
-   ],
-   "motion": "A large question mark bounces in above the sticker with a gentle wobble.",
-   "video": "-JUm17qYp40",
-   "added": "2026-12-21"
-  },
-  {
-   "idea": "Warning surrounding drivers to drive carefully and keep distance.",
-   "objects": [
-    "car",
-    "shield"
-   ],
-   "motion": "A protective shield icon pulses outward from the car to push approaching traffic back.",
-   "video": "-JUm17qYp40",
-   "added": "2026-12-21"
-  },
   {
    "idea": "Revealing that a vulnerable infant is riding inside.",
    "objects": [
@@ -23871,6 +24604,154 @@
    "motion": "The car shifts further back and the trunk collides against the wall.",
    "video": "EL7Gzg51SfE",
    "added": "2026-12-24"
+  },
+  {
+   "idea": "Driver covers a cockpit hole with their hand instead of steering",
+   "objects": [
+    "race_car",
+    "steering_wheel",
+    "glove"
+   ],
+   "motion": "A gloved hand lifts off the steering wheel and covers a circular vent inside the cockpit.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-25"
+  },
+  {
+   "idea": "Rear wing drag limits top speed on straightaways",
+   "objects": [
+    "race_car",
+    "rear_wing"
+   ],
+   "motion": "Two cars drive down the straight as pink drag trails behind the rear wing.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-25"
+  },
+  {
+   "idea": "With moving wings banned, McLaren moves the driver instead",
+   "objects": [
+    "race_car",
+    "rear_wing",
+    "glove"
+   ],
+   "motion": "A banned stamp pops onto the rear wing before cutting to the driver covering the hole.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-25"
+  },
+  {
+   "idea": "Sealing the hole redirects airflow through a pipe to the wing",
+   "objects": [
+    "race_car",
+    "pipe",
+    "rear_wing"
+   ],
+   "motion": "An internal transparent view shows airflow passing down a pipe to blow across the rear wing.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-25"
+  },
+  {
+   "idea": "Officials inspect the cockpit vent and declare it legal",
+   "objects": [
+    "race_car",
+    "hose"
+   ],
+   "motion": "A technician inserts a smoke hose into the intake duct to test the airflow.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-25"
+  },
+  {
+   "idea": "Ferrari attaches a pad onto the glove to seal the hole",
+   "objects": [
+    "glove",
+    "race_car",
+    "steering_wheel"
+   ],
+   "motion": "The camera zooms into the glove pad sealing the duct while the driver steers one-handed.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-25"
+  },
+  {
+   "idea": "Teams vote to ban the system, requiring a screwed plate",
+   "objects": [
+    "television",
+    "screwdriver",
+    "metal_plate",
+    "race_car"
+   ],
+   "motion": "Team representatives raise their hands in a meeting room, followed by a screwdriver securing a metal cover.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-25"
+  },
+  {
+   "idea": "Red Bull installs a similar cockpit hole weeks later",
+   "objects": [
+    "race_car",
+    "steering_wheel",
+    "glove"
+   ],
+   "motion": "A driver in a Red Bull car presses a red glove over an identical air hole.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-25"
+  },
+  {
+   "idea": "Notice the baby on board sticker and keep distance from car",
+   "objects": [
+    "car",
+    "warning_sign"
+   ],
+   "motion": "A yellow warning sign appears on the back window of a moving car.",
+   "video": "-JUm17qYp40",
+   "added": "2026-12-25"
+  },
+  {
+   "idea": "The yellow sticker has a vital safety purpose beyond simple decoration",
+   "objects": [
+    "warning_sign"
+   ],
+   "motion": "The yellow warning sign zooms into full view and shines brightly.",
+   "video": "-JUm17qYp40",
+   "added": "2026-12-25"
+  },
+  {
+   "idea": "Drivers learn an infant is traveling inside the car",
+   "objects": [
+    "car",
+    "baby",
+    "seatbelt"
+   ],
+   "motion": "The car becomes transparent to reveal a baby securely strapped in a seatbelt.",
+   "video": "-JUm17qYp40",
+   "added": "2026-12-25"
+  },
+  {
+   "idea": "Surrounding vehicles should maintain extra following distance and caution",
+   "objects": [
+    "car"
+   ],
+   "motion": "A trailing car slows down to increase the gap behind the front car.",
+   "video": "-JUm17qYp40",
+   "added": "2026-12-25"
+  },
+  {
+   "idea": "In an accident, the sign alerts emergency rescue workers",
+   "objects": [
+    "car",
+    "firefighter",
+    "rescue_tool"
+   ],
+   "motion": "A firefighter rushes toward a damaged car carrying a hydraulic rescue tool.",
+   "video": "-JUm17qYp40",
+   "added": "2026-12-25"
+  },
+  {
+   "idea": "Emergency responders search the vehicle specifically for the baby",
+   "objects": [
+    "car",
+    "warning_sign",
+    "baby"
+   ],
+   "motion": "The warning sign pulses with light as rescuers locate the baby inside.",
+   "video": "-JUm17qYp40",
+   "added": "2026-12-25"
   }
  ],
  "wanted": {
@@ -23932,7 +24813,6 @@
   "race_track": 2,
   "barrier": 1,
   "weight": 2,
-  "tire": 4,
   "dog": 1,
   "sports_bike": 1,
   "city_building": 1,
@@ -23954,8 +24834,6 @@
   "checkered_flag": 1,
   "flag": 2,
   "chicken": 1,
-  "key": 4,
-  "wire": 4,
   "starter_motor": 4,
   "flywheel": 4,
   "camshaft": 4,
@@ -23996,7 +24874,7 @@
   "screen": 4,
   "line": 2,
   "sticker": 1,
-  "baby": 1,
+  "baby": 2,
   "ambulance": 1,
   "question_mark": 1,
   "driveshaft": 2,
@@ -24004,12 +24882,18 @@
   "spider_gear": 1,
   "ring_gear": 1,
   "differential_casing": 2,
-  "glove": 1,
-  "rear_wing": 1,
-  "pipe": 1,
-  "screwdriver": 1,
-  "metal_plate": 1,
-  "guideline": 1
+  "glove": 2,
+  "rear_wing": 2,
+  "pipe": 2,
+  "screwdriver": 2,
+  "metal_plate": 2,
+  "guideline": 1,
+  "hose": 1,
+  "television": 1,
+  "warning_sign": 1,
+  "seatbelt": 1,
+  "firefighter": 1,
+  "rescue_tool": 1
  },
  "attempts": {
   "microscope": 3,
