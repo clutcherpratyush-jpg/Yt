@@ -394,43 +394,42 @@
    "format": "vertical",
    "source": "gemini",
    "style": {
-    "shot_len": 3.6,
-    "hook_shot_len": 2.5,
-    "zoom": 0.05,
+    "shot_len": 3.0,
+    "hook_shot_len": 2.8,
+    "zoom": 0.07,
     "transition": 0.15,
     "studio": true,
     "caption_highlight": true,
     "caption_y": 0.85
    },
    "visual_types": [
-    "lego toy aesthetic",
-    "blocky 3D animation",
-    "neon cybernetic landscape",
-    "educational tech explainer"
+    "toy minifigure 3D animation",
+    "futuristic tech platformer",
+    "stylized digital environment"
    ],
    "visual_blueprint": {
     "dimension": "3d_world",
     "character_blueprint": {
      "rig_style": "blocky_voxel",
-     "face_style": "inked_cartoon",
+     "face_style": "minimal",
      "body_proportions": "standard",
-     "outfit_detail": "blue zip-up jacket over a white collared shirt with a gold buckle belt and grey trousers",
+     "outfit_detail": "blue jacket over white collared shirt with brown belt and dark trousers",
      "accessories": [
       "glasses"
      ],
-     "acting_energy": "calm_expressive"
+     "acting_energy": "slapstick_energetic"
     },
     "world_blueprint": {
      "env_archetype": "tech_lab",
-     "architecture_detail": "digital cyber-towers with cyan LED traces, floating platform blocks, sleek wooden server desks, and glowing doorway portals",
+     "architecture_detail": "geometric platforms with cyan neon floor traces, glowing doorway portal, and floating circuit blocks",
      "lighting_mood": "night",
      "atmosphere": "clear",
      "palette": {
-      "sky_top": "#0a0d18",
-      "sky_horizon": "#1f102a",
-      "ground": "#121722",
-      "wall": "#0b1b2d",
-      "accent": "#00d2ff"
+      "sky_top": "#050b14",
+      "sky_horizon": "#0d1b2a",
+      "ground": "#111827",
+      "wall": "#1f2937",
+      "accent": "#00b4d8"
      },
      "key_props": [
       "laptop_screen",
@@ -443,14 +442,14 @@
      "music_style": "playful_comedy",
      "tempo_feel": "fast_bouncy"
     },
-    "notes": "Rhythmic cuts between third-person walk cycles and deadpan facial close-ups amplify the comedic, toy-like LEGO aesthetic. High-contrast neon blue grid floors and moody architectural backdrops create an atmospheric cyber-realm that makes technical hardware concepts visually accessible."
+    "notes": "Fast-paced cutting alternates between full-body platform shots and expressive toy-face closeups. Glowing neon grid accents offset the dark, low-poly computational environment."
    },
    "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
    "domain": "",
    "category": "",
-   "notes": "Rhythmic cuts between third-person walk cycles and deadpan facial close-ups amplify the comedic, toy-like LEGO aesthetic. High-contrast neon blue grid floors and moody architectural backdrops create an atmospheric cyber-realm that makes technical hardware concepts visually accessible.",
+   "notes": "Fast-paced cutting alternates between full-body platform shots and expressive toy-face closeups. Glowing neon grid accents offset the dark, low-poly computational environment.",
    "mode": "how_cars_video_games_3d_graphics_sto_09b2e401",
-   "learned": "2026-12-15"
+   "learned": "2026-12-25"
   }
  }
 }
