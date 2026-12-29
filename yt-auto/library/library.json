@@ -26902,168 +26902,1257 @@
    },
    "source": "learned",
    "added": "2026-12-28"
+  },
+  "metal_plate": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       81.0
+      ],
+      "rx": 36.0,
+      "ry": 5.0,
+      "fill": "#94a3b8",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       14.0,
+       22.0,
+       72.0,
+       54.0
+      ],
+      "radius": 8.0,
+      "fill": "#475569",
+      "stroke": "#1e293b",
+      "w": 2.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       14.0,
+       16.0,
+       72.0,
+       54.0
+      ],
+      "radius": 8.0,
+      "fill": "#94a3b8",
+      "stroke": "#1e293b",
+      "w": 2.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       17.0,
+       19.0,
+       66.0,
+       48.0
+      ],
+      "radius": 5.0,
+      "fill": "#cbd5e1",
+      "w": 1.2
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        40.0,
+        19.0
+       ],
+       [
+        54.0,
+        19.0
+       ],
+       [
+        36.0,
+        67.0
+       ],
+       [
+        22.0,
+        67.0
+       ]
+      ],
+      "fill": "#ffffff",
+      "w": 1.2
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        60.0,
+        19.0
+       ],
+       [
+        66.0,
+        19.0
+       ],
+       [
+        48.0,
+        67.0
+       ],
+       [
+        42.0,
+        67.0
+       ]
+      ],
+      "fill": "#ffffff",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       24.0,
+       26.0
+      ],
+      "r": 4.5,
+      "fill": "#f1f5f9",
+      "stroke": "#334155",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        22.0,
+        24.0
+       ],
+       [
+        26.0,
+        28.0
+       ]
+      ],
+      "stroke": "#334155",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       76.0,
+       26.0
+      ],
+      "r": 4.5,
+      "fill": "#f1f5f9",
+      "stroke": "#334155",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        74.0,
+        28.0
+       ],
+       [
+        78.0,
+        24.0
+       ]
+      ],
+      "stroke": "#334155",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       24.0,
+       60.0
+      ],
+      "r": 4.5,
+      "fill": "#f1f5f9",
+      "stroke": "#334155",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        22.0,
+        62.0
+       ],
+       [
+        26.0,
+        58.0
+       ]
+      ],
+      "stroke": "#334155",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       76.0,
+       60.0
+      ],
+      "r": 4.5,
+      "fill": "#f1f5f9",
+      "stroke": "#334155",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        74.0,
+        58.0
+       ],
+       [
+        78.0,
+        62.0
+       ]
+      ],
+      "stroke": "#334155",
+      "w": 2.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        67.0,
+        28.0
+       ],
+       [
+        69.0,
+        32.0
+       ],
+       [
+        73.0,
+        34.0
+       ],
+       [
+        69.0,
+        36.0
+       ],
+       [
+        67.0,
+        40.0
+       ],
+       [
+        65.0,
+        36.0
+       ],
+       [
+        61.0,
+        34.0
+       ],
+       [
+        65.0,
+        32.0
+       ]
+      ],
+      "fill": "#ffffff",
+      "stroke": "#38bdf8",
+      "w": 1.0
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-29"
+  },
+  "trophy": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "line",
+      "pts": [
+       [
+        35.0,
+        26.0
+       ],
+       [
+        17.0,
+        26.0
+       ],
+       [
+        13.0,
+        36.0
+       ],
+       [
+        15.0,
+        46.0
+       ],
+       [
+        24.0,
+        52.0
+       ],
+       [
+        37.0,
+        52.0
+       ]
+      ],
+      "stroke": "#92400e",
+      "w": 6.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        35.0,
+        26.0
+       ],
+       [
+        17.0,
+        26.0
+       ],
+       [
+        13.0,
+        36.0
+       ],
+       [
+        15.0,
+        46.0
+       ],
+       [
+        24.0,
+        52.0
+       ],
+       [
+        37.0,
+        52.0
+       ]
+      ],
+      "stroke": "#fbbf24",
+      "w": 3.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        65.0,
+        26.0
+       ],
+       [
+        83.0,
+        26.0
+       ],
+       [
+        87.0,
+        36.0
+       ],
+       [
+        85.0,
+        46.0
+       ],
+       [
+        76.0,
+        52.0
+       ],
+       [
+        63.0,
+        52.0
+       ]
+      ],
+      "stroke": "#92400e",
+      "w": 6.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        65.0,
+        26.0
+       ],
+       [
+        83.0,
+        26.0
+       ],
+       [
+        87.0,
+        36.0
+       ],
+       [
+        85.0,
+        46.0
+       ],
+       [
+        76.0,
+        52.0
+       ],
+       [
+        63.0,
+        52.0
+       ]
+      ],
+      "stroke": "#fbbf24",
+      "w": 3.5
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        43.0,
+        63.0
+       ],
+       [
+        57.0,
+        63.0
+       ],
+       [
+        54.0,
+        76.0
+       ],
+       [
+        46.0,
+        76.0
+       ]
+      ],
+      "fill": "#d97706",
+      "stroke": "#92400e",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       41.0,
+       68.0,
+       18.0,
+       5.0
+      ],
+      "radius": 2.0,
+      "fill": "#f59e0b",
+      "stroke": "#92400e",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       27.0,
+       75.0,
+       46.0,
+       9.0
+      ],
+      "radius": 2.0,
+      "fill": "#334155",
+      "stroke": "#0f172a",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       20.0,
+       83.0,
+       60.0,
+       10.0
+      ],
+      "radius": 2.0,
+      "fill": "#1e293b",
+      "stroke": "#0f172a",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       37.0,
+       85.0,
+       26.0,
+       6.0
+      ],
+      "radius": 1.0,
+      "fill": "#fde047",
+      "stroke": "#92400e",
+      "w": 1.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        27.0,
+        21.0
+       ],
+       [
+        73.0,
+        21.0
+       ],
+       [
+        71.0,
+        43.0
+       ],
+       [
+        61.0,
+        57.0
+       ],
+       [
+        56.0,
+        63.0
+       ],
+       [
+        44.0,
+        63.0
+       ],
+       [
+        39.0,
+        57.0
+       ],
+       [
+        29.0,
+        43.0
+       ]
+      ],
+      "fill": "#fbbf24",
+      "stroke": "#92400e",
+      "w": 2.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        50.0,
+        21.0
+       ],
+       [
+        73.0,
+        21.0
+       ],
+       [
+        71.0,
+        43.0
+       ],
+       [
+        61.0,
+        57.0
+       ],
+       [
+        56.0,
+        63.0
+       ],
+       [
+        50.0,
+        63.0
+       ]
+      ],
+      "fill": "#f59e0b",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       21.0
+      ],
+      "rx": 23.0,
+      "ry": 4.5,
+      "fill": "#fde047",
+      "stroke": "#92400e",
+      "w": 2.0
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       21.0
+      ],
+      "rx": 19.0,
+      "ry": 2.5,
+      "fill": "#b45309",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        32.0,
+        28.0
+       ],
+       [
+        32.0,
+        42.0
+       ],
+       [
+        38.0,
+        52.0
+       ]
+      ],
+      "stroke": "#ffffff",
+      "w": 2.5
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        50.0,
+        33.0
+       ],
+       [
+        51.5,
+        37.0
+       ],
+       [
+        56.0,
+        37.5
+       ],
+       [
+        52.5,
+        40.5
+       ],
+       [
+        54.0,
+        45.0
+       ],
+       [
+        50.0,
+        42.0
+       ],
+       [
+        46.0,
+        45.0
+       ],
+       [
+        47.5,
+        40.5
+       ],
+       [
+        44.0,
+        37.5
+       ],
+       [
+        48.5,
+        37.0
+       ]
+      ],
+      "fill": "#ffffff",
+      "stroke": "#d97706",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       79.0,
+       15.0
+      ],
+      "r": 2.0,
+      "fill": "#fde047",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       21.0,
+       18.0
+      ],
+      "r": 1.5,
+      "fill": "#fde047",
+      "w": 1.2
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-29"
+  },
+  "brake_drum": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "poly",
+      "pts": [
+       [
+        12.0,
+        44.0
+       ],
+       [
+        88.0,
+        44.0
+       ],
+       [
+        88.0,
+        68.0
+       ],
+       [
+        12.0,
+        68.0
+       ]
+      ],
+      "fill": "#475569",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       68.0
+      ],
+      "rx": 38.0,
+      "ry": 16.0,
+      "fill": "#334155",
+      "stroke": "#0F172A",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        12.0,
+        44.0
+       ],
+       [
+        12.0,
+        68.0
+       ]
+      ],
+      "stroke": "#0F172A",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        88.0,
+        44.0
+       ],
+       [
+        88.0,
+        68.0
+       ]
+      ],
+      "stroke": "#0F172A",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        24.0,
+        48.0
+       ],
+       [
+        24.0,
+        76.0
+       ]
+      ],
+      "stroke": "#1E293B",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        37.0,
+        50.0
+       ],
+       [
+        37.0,
+        81.0
+       ]
+      ],
+      "stroke": "#1E293B",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        50.0,
+        51.0
+       ],
+       [
+        50.0,
+        82.0
+       ]
+      ],
+      "stroke": "#1E293B",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        63.0,
+        50.0
+       ],
+       [
+        63.0,
+        81.0
+       ]
+      ],
+      "stroke": "#1E293B",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        76.0,
+        48.0
+       ],
+       [
+        76.0,
+        76.0
+       ]
+      ],
+      "stroke": "#1E293B",
+      "w": 2.5
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       44.0
+      ],
+      "rx": 38.0,
+      "ry": 16.0,
+      "fill": "#64748B",
+      "stroke": "#0F172A",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        20.0,
+        44.0
+       ],
+       [
+        36.0,
+        39.0
+       ],
+       [
+        52.0,
+        38.0
+       ]
+      ],
+      "stroke": "#94A3B8",
+      "w": 2.0
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       42.0
+      ],
+      "rx": 31.0,
+      "ry": 13.0,
+      "fill": "#94A3B8",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        30.0,
+        36.0
+       ],
+       [
+        70.0,
+        36.0
+       ],
+       [
+        70.0,
+        42.0
+       ],
+       [
+        30.0,
+        42.0
+       ]
+      ],
+      "fill": "#475569",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       36.0
+      ],
+      "rx": 20.0,
+      "ry": 8.0,
+      "fill": "#E2E8F0",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        36.0,
+        34.0
+       ],
+       [
+        46.0,
+        32.0
+       ]
+      ],
+      "stroke": "#FFFFFF",
+      "w": 1.5
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       36.0
+      ],
+      "rx": 6.5,
+      "ry": 3.0,
+      "fill": "#0F172A",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       31.0
+      ],
+      "rx": 2.0,
+      "ry": 1.1,
+      "fill": "#FBBF24",
+      "stroke": "#B45309",
+      "w": 1.0
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       62.0,
+       34.5
+      ],
+      "rx": 2.0,
+      "ry": 1.1,
+      "fill": "#FBBF24",
+      "stroke": "#B45309",
+      "w": 1.0
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       58.0,
+       40.0
+      ],
+      "rx": 2.0,
+      "ry": 1.1,
+      "fill": "#FBBF24",
+      "stroke": "#B45309",
+      "w": 1.0
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       42.0,
+       40.0
+      ],
+      "rx": 2.0,
+      "ry": 1.1,
+      "fill": "#FBBF24",
+      "stroke": "#B45309",
+      "w": 1.0
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       38.0,
+       34.5
+      ],
+      "rx": 2.0,
+      "ry": 1.1,
+      "fill": "#FBBF24",
+      "stroke": "#B45309",
+      "w": 1.0
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-29"
+  },
+  "car_engine": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "poly",
+      "pts": [
+       [
+        38.0,
+        80.0
+       ],
+       [
+        62.0,
+        80.0
+       ],
+       [
+        58.0,
+        88.0
+       ],
+       [
+        42.0,
+        88.0
+       ]
+      ],
+      "fill": "#334155",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       26.0,
+       40.0,
+       48.0,
+       40.0
+      ],
+      "radius": 3.0,
+      "fill": "#475569",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       28.0,
+       42.0,
+       3.0,
+       36.0
+      ],
+      "radius": 1.0,
+      "fill": "#64748B",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       15.0,
+       60.0,
+       11.0,
+       15.0
+      ],
+      "radius": 3.0,
+      "fill": "#F97316",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        15.0,
+        65.0
+       ],
+       [
+        26.0,
+        65.0
+       ]
+      ],
+      "stroke": "#C2410C",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       74.0,
+       46.0,
+       11.0,
+       14.0
+      ],
+      "radius": 2.0,
+      "fill": "#64748B",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        77.0,
+        50.0
+       ],
+       [
+        82.0,
+        50.0
+       ]
+      ],
+      "stroke": "#334155",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        77.0,
+        56.0
+       ],
+       [
+        82.0,
+        56.0
+       ]
+      ],
+      "stroke": "#334155",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       28.0,
+       26.0,
+       44.0,
+       14.0
+      ],
+      "radius": 4.0,
+      "fill": "#DC2626",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       31.0,
+       28.0,
+       38.0,
+       3.0
+      ],
+      "radius": 1.0,
+      "fill": "#F87171",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       34.0,
+       20.0,
+       11.0,
+       6.0
+      ],
+      "radius": 2.0,
+      "fill": "#F59E0B",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        63.0,
+        20.0
+       ],
+       [
+        63.0,
+        26.0
+       ]
+      ],
+      "stroke": "#F59E0B",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       63.0,
+       17.0
+      ],
+      "r": 3.5,
+      "fill": "#F59E0B",
+      "stroke": "#0F172A",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       63.0,
+       17.0
+      ],
+      "r": 1.5,
+      "fill": "#FFFFFF",
+      "w": 1.2
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        39.0,
+        43.5
+       ],
+       [
+        61.0,
+        43.5
+       ],
+       [
+        67.5,
+        50.0
+       ],
+       [
+        59.5,
+        71.0
+       ],
+       [
+        50.0,
+        77.5
+       ],
+       [
+        40.5,
+        71.0
+       ],
+       [
+        32.5,
+        50.0
+       ]
+      ],
+      "stroke": "#0F172A",
+      "w": 3.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       39.0,
+       50.0
+      ],
+      "r": 6.5,
+      "fill": "#94A3B8",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       39.0,
+       50.0
+      ],
+      "r": 2.5,
+      "fill": "#334155",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       61.0,
+       50.0
+      ],
+      "r": 6.5,
+      "fill": "#94A3B8",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       61.0,
+       50.0
+      ],
+      "r": 2.5,
+      "fill": "#334155",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       68.0
+      ],
+      "r": 9.5,
+      "fill": "#CBD5E1",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       68.0
+      ],
+      "r": 3.5,
+      "fill": "#334155",
+      "w": 1.2
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-29"
   }
  },
  "examples": [
-  {
-   "idea": "In an accident, the sign alerts emergency rescue workers",
-   "objects": [
-    "car",
-    "firefighter",
-    "rescue_tool"
-   ],
-   "motion": "A firefighter rushes toward a damaged car carrying a hydraulic rescue tool.",
-   "video": "-JUm17qYp40",
-   "added": "2026-12-25"
-  },
-  {
-   "idea": "Emergency responders search the vehicle specifically for the baby",
-   "objects": [
-    "car",
-    "warning_sign",
-    "baby"
-   ],
-   "motion": "The warning sign pulses with light as rescuers locate the baby inside.",
-   "video": "-JUm17qYp40",
-   "added": "2026-12-25"
-  },
-  {
-   "idea": "Driver covers a hole inside cockpit to increase speed",
-   "objects": [
-    "f1_car",
-    "steering_wheel",
-    "glove",
-    "hole"
-   ],
-   "motion": "The driver lifts one hand from the steering wheel and covers a glowing circular opening inside the cockpit.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-26"
-  },
-  {
-   "idea": "Rear wings cause drag on straights but movable wings are banned",
-   "objects": [
-    "f1_car",
-    "rear_wing"
-   ],
-   "motion": "Two racing cars sprint down the straight as pink drag trails stream behind the rear wing before a banned stamp appears.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-26"
-  },
-  {
-   "idea": "Air travels through internal pipe to stall the rear wing",
-   "objects": [
-    "f1_car",
-    "pipe",
-    "rear_wing"
-   ],
-   "motion": "A translucent car view illustrates air streaming past the driver through a chassis pipe directly to the rear wing.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-26"
-  },
-  {
-   "idea": "Race officials inspect the vent and declare it fully legal",
-   "objects": [
-    "f1_car",
-    "hole",
-    "inspection_tool"
-   ],
-   "motion": "An official lowers a cylindrical inspection nozzle over the cockpit opening to evaluate the airflow duct.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-26"
-  },
-  {
-   "idea": "Ferrari copies the system with a special pad on driver gloves",
-   "objects": [
-    "glove",
-    "hole",
-    "steering_wheel"
-   ],
-   "motion": "The view zooms into a padded glove sealing the circular vent while the driver steers with the other hand.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-26"
-  },
-  {
-   "idea": "Rivals complain about safety and teams vote to ban it",
-   "objects": [
-    "monitor"
-   ],
-   "motion": "Pit wall staff monitor telemetry and race video before delegates in a boardroom raise their hands to vote.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-26"
-  },
-  {
-   "idea": "The vent system is sealed shut with a metal cover plate",
-   "objects": [
-    "screwdriver",
-    "metal_plate",
-    "hole"
-   ],
-   "motion": "A gloved hand fastens a metal plate over the duct opening using a screwdriver.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-26"
-  },
-  {
-   "idea": "Rival team races with the same system weeks later",
-   "objects": [
-    "f1_car",
-    "steering_wheel",
-    "glove",
-    "hole"
-   ],
-   "motion": "A driver wearing a red racing glove presses their hand against the cockpit duct while navigating the track.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-26"
-  },
-  {
-   "idea": "Michael Jai White reveals he does not care about GTA 6.",
-   "objects": [
-    "actor",
-    "video_game_controller"
-   ],
-   "motion": "The actor icon slides in from the left while a video game controller drops down and turns grayscale.",
-   "video": "noN6blhAXFU",
-   "added": "2026-12-26"
-  },
-  {
-   "idea": "He explains how gaming drains hours without offering real returns.",
-   "objects": [
-    "hourglass",
-    "clock"
-   ],
-   "motion": "Sand quickly flows down inside the hourglass as the clock hands spin rapidly clockwise.",
-   "video": "noN6blhAXFU",
-   "added": "2026-12-26"
-  },
-  {
-   "idea": "Time spent gaming could be used for workouts and learning.",
-   "objects": [
-    "dumbbell",
-    "book"
-   ],
-   "motion": "A dumbbell and an open book pop up side by side while tilting gently.",
-   "video": "noN6blhAXFU",
-   "added": "2026-12-26"
-  },
-  {
-   "idea": "In-game achievements do not equal real-world progress or growth.",
-   "objects": [
-    "trophy",
-    "screen"
-   ],
-   "motion": "A digital trophy inside a television screen shrinks and slowly fades away.",
-   "video": "noN6blhAXFU",
-   "added": "2026-12-26"
-  },
-  {
-   "idea": "Investing in self-improvement leads to tangible long-term success.",
-   "objects": [
-    "growth_chart",
-    "calendar"
-   ],
-   "motion": "Calendar pages flip continuously as a bright arrow shoots upward along the growth chart.",
-   "video": "noN6blhAXFU",
-   "added": "2026-12-26"
-  },
   {
    "idea": "Driver removes one hand to cover hole and go faster",
    "objects": [
@@ -27327,6 +28416,169 @@
    "motion": "A circular loading spinner appears over the speaker's face and rotates.",
    "video": "noN6blhAXFU",
    "added": "2026-12-28"
+  },
+  {
+   "idea": "Number plate colors reveal who is inside the vehicle",
+   "objects": [
+    "man",
+    "car",
+    "license_plate"
+   ],
+   "motion": "A man stands in the street and salutes an approaching car.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2026-12-29"
+  },
+  {
+   "idea": "White license plates belong to ordinary private citizens",
+   "objects": [
+    "car",
+    "license_plate",
+    "balloon"
+   ],
+   "motion": "A white private car drives forward as a red balloon strikes its windshield.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2026-12-29"
+  },
+  {
+   "idea": "Yellow license plates are for commercial transport vehicles",
+   "objects": [
+    "taxi",
+    "truck",
+    "license_plate"
+   ],
+   "motion": "A yellow taxi zooms past followed by an Indian highway truck.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2026-12-29"
+  },
+  {
+   "idea": "Green license plates denote electric vehicles avoiding petrol",
+   "objects": [
+    "car",
+    "fuel_pump"
+   ],
+   "motion": "A green electric hatchback drives past an expensive petrol station pump.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2026-12-29"
+  },
+  {
+   "idea": "Blue license plates belong to immune foreign diplomats",
+   "objects": [
+    "car",
+    "license_plate",
+    "police_officer"
+   ],
+   "motion": "A diplomat in a luxury sedan brushes off an reaching police officer.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2026-12-29"
+  },
+  {
+   "idea": "Black plates with arrows belong to military armed forces",
+   "objects": [
+    "license_plate",
+    "arrow",
+    "soldier"
+   ],
+   "motion": "A cloth wipes a military plate clean before cutting to soldiers saluting.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2026-12-29"
+  },
+  {
+   "idea": "Black plates with yellow text signify rental cars",
+   "objects": [
+    "car",
+    "license_plate",
+    "flamingo_float",
+    "man"
+   ],
+   "motion": "A rental car carrying cheering friends and a flamingo float speeds past.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2026-12-29"
+  },
+  {
+   "idea": "F1 driver covers a cockpit hole with one hand to go faster",
+   "objects": [
+    "race_car",
+    "steering_wheel",
+    "glove"
+   ],
+   "motion": "A gloved hand lifts off the steering wheel to cover a glowing blue opening in the cockpit.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-29"
+  },
+  {
+   "idea": "Driver races with one hand off wheel to gain speed",
+   "objects": [
+    "race_car",
+    "steering_wheel",
+    "glove",
+    "helmet"
+   ],
+   "motion": "The camera circles around the cockpit showing the helmeted driver steering with only one hand.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-29"
+  },
+  {
+   "idea": "Rear wing drag holds the car back on straightaways",
+   "objects": [
+    "race_car",
+    "rear_wing"
+   ],
+   "motion": "Two cars race down a straight track while red airflow streams behind the rear wing.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-29"
+  },
+  {
+   "idea": "Air flows through internal pipe to stall the rear wing",
+   "objects": [
+    "race_car",
+    "glove",
+    "pipe",
+    "rear_wing"
+   ],
+   "motion": "An X-ray view reveals blue airflow traveling through internal tubing toward the rear wing.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-29"
+  },
+  {
+   "idea": "Ferrari adapts design by adding a pad to the glove",
+   "objects": [
+    "race_car",
+    "glove"
+   ],
+   "motion": "A close-up view zooms into the driver's glove showing a padded patch sealing the cockpit vent.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-29"
+  },
+  {
+   "idea": "Team bosses complain while watching race monitors",
+   "objects": [
+    "monitor",
+    "race_car",
+    "glove"
+   ],
+   "motion": "Team engineers seated in a pit box watch cockpit footage on a monitor and gesture in complaint.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-29"
+  },
+  {
+   "idea": "Officials vote to ban the cockpit hole device next season",
+   "objects": [
+    "monitor"
+   ],
+   "motion": "Delegates seated in a meeting room raise their hands to vote for the rule ban shown on screen.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-29"
+  },
+  {
+   "idea": "Mechanics screw a cover plate over the cockpit opening",
+   "objects": [
+    "race_car",
+    "screwdriver",
+    "metal_plate"
+   ],
+   "motion": "A hand turns a screwdriver to fasten a metal plate over the circular cockpit opening.",
+   "video": "hTZo0fjAMZw",
+   "added": "2026-12-29"
   }
  ],
  "wanted": {
@@ -27392,7 +28644,6 @@
   "sports_bike": 1,
   "city_building": 1,
   "dinosaur": 1,
-  "trophy": 3,
   "racecar": 1,
   "racing_helmet": 1,
   "racing_boot": 1,
@@ -27403,14 +28654,12 @@
   "cable": 2,
   "brake_shoe": 2,
   "spring": 2,
-  "brake_drum": 3,
   "speech_balloon": 1,
   "notification": 1,
   "checkered_flag": 1,
   "flag": 2,
   "chicken": 1,
   "ball": 2,
-  "car_engine": 3,
   "tennis_ball": 1,
   "seat": 2,
   "shoe": 1,
@@ -27451,7 +28700,6 @@
   "spider_gear": 1,
   "ring_gear": 1,
   "differential_casing": 2,
-  "metal_plate": 3,
   "guideline": 1,
   "hose": 1,
   "television": 2,
@@ -27476,7 +28724,16 @@
   "loading_spinner": 2,
   "chair": 1,
   "logo": 1,
-  "character_art": 1
+  "character_art": 1,
+  "man": 1,
+  "license_plate": 1,
+  "balloon": 1,
+  "taxi": 1,
+  "truck": 1,
+  "fuel_pump": 1,
+  "police_officer": 1,
+  "soldier": 1,
+  "flamingo_float": 1
  },
  "attempts": {
   "microscope": 3,
