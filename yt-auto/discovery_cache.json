@@ -500,99 +500,6 @@
    ]
   }
  },
- "0bcc93ed44377dbf": {
-  "ts": 1798450387.7758274,
-  "date": "2026-12-28",
-  "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
-  "domain": "",
-  "main_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
-  "sub_topic": "",
-  "category_type": "",
-  "format_kind": "short",
-  "niche_top": [],
-  "category_top": [
-   {
-    "id": "GG9kzfI8uoo",
-    "title": "How Cars, Video Games and Gadgets Actually Work",
-    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
-    "channel": "@Bytebeat",
-    "duration_s": 96,
-    "is_short": true,
-    "views": 2,
-    "likes": 1,
-    "comments": 0,
-    "vph": 0.0,
-    "eng_rate": 0.5,
-    "outperform": 0.01,
-    "score": 0.01
-   }
-  ],
-  "topic_top": [
-   {
-    "id": "GG9kzfI8uoo",
-    "title": "How Cars, Video Games and Gadgets Actually Work",
-    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
-    "channel": "@Bytebeat",
-    "duration_s": 96,
-    "is_short": true,
-    "views": 2,
-    "likes": 1,
-    "comments": 0,
-    "vph": 0.0,
-    "eng_rate": 0.5,
-    "outperform": 0.01,
-    "score": 0.01
-   }
-  ],
-  "winners": [
-   {
-    "id": "GG9kzfI8uoo",
-    "title": "How Cars, Video Games and Gadgets Actually Work",
-    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
-    "channel": "@Bytebeat",
-    "duration_s": 96,
-    "is_short": true,
-    "views": 2,
-    "likes": 1,
-    "comments": 0,
-    "vph": 0.0,
-    "eng_rate": 0.5,
-    "outperform": 0.01,
-    "score": 0.01
-   }
-  ],
-  "weak": [],
-  "synthesis": {
-   "niche_themes": [
-    "Behind-the-scenes software tricks that bypass hardware limitations",
-    "Cross-pollination between modern automotive technology and 3D render engines",
-    "Evolution of real-time physics calculation shortcuts in modern gadgets"
-   ],
-   "category_themes": [
-    "Origin stories of single mathematical breakthroughs that changed computer graphics",
-    "Dramatic narratives of developers fighting impossible hardware constraints",
-    "Unsung engineers whose obscure papers revolutionized modern gaming and animation"
-   ],
-   "youtube_ideas": [
-    "How early graphics programmers tricked human vision before dedicated physics chips existed",
-    "The secret mathematical shortcut that keeps phone processors from overheating during 3D rendering",
-    "How real-world automotive telemetry code accidentally became the standard for modern game engines"
-   ],
-   "viewer_questions": [
-    "How do game engines calculate complex rubber friction without melting modern CPUs?",
-    "Why did early 3D video games feel like driving on ice?"
-   ],
-   "chosen_topic": "How Cars, Video Games, 3D Graphics (Blender) and Gadgets Work | The Story of Tire Friction Algorithms",
-   "unique_angle": "Uncover the narrative of how an obscure automotive paper on tire friction—Pacejka's Magic Formula—became the foundational code powering modern racing games, Blender animations, and smart vehicle stability gadgets. Follow how engineers condensed complex rubber thermodynamics into a elegant math trick that delivers real-time handling physics on low-power chips.",
-   "why_different": "It focuses specifically on the dramatic backstory and clever math hacks of tire friction modeling (Pacejka's Magic Formula), completely avoiding past video themes like soft-body damage, force feedback, ray tracing, wind tunnels, or microchip architectures.",
-   "avoid_patterns": [
-    "Generic overviews of graphics cards or CPU architecture",
-    "Re-explaining force feedback, soft-body damage, or wind tunnel physics covered in past videos",
-    "Overly dry academic explanations lacking human developer drama or practical gadget context",
-    "Clickbait titles promising to explain all of rendering in 60 seconds"
-   ]
-  }
- },
  "c7bca449cb0495d4": {
   "ts": 1798450414.0299644,
   "date": "2026-12-28",
@@ -684,6 +591,102 @@
     "Re-explaining general microchip transistor logic or electron flow inside GPUs",
     "Repeating basic soft-body damage or force feedback telemetry concepts",
     "Using generic, broad overviews without a focused technological origin storyline"
+   ]
+  }
+ },
+ "0bcc93ed44377dbf": {
+  "ts": 1798545971.4780264,
+  "date": "2026-12-29",
+  "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
+  "domain": "",
+  "main_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
+  "sub_topic": "",
+  "category_type": "",
+  "format_kind": "short",
+  "niche_top": [],
+  "category_top": [
+   {
+    "id": "GG9kzfI8uoo",
+    "title": "How Cars, Video Games and Gadgets Actually Work",
+    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 96,
+    "is_short": true,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.5,
+    "outperform": 0.01,
+    "score": 0.01
+   }
+  ],
+  "topic_top": [
+   {
+    "id": "GG9kzfI8uoo",
+    "title": "How Cars, Video Games and Gadgets Actually Work",
+    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 96,
+    "is_short": true,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.5,
+    "outperform": 0.01,
+    "score": 0.01
+   }
+  ],
+  "winners": [
+   {
+    "id": "GG9kzfI8uoo",
+    "title": "How Cars, Video Games and Gadgets Actually Work",
+    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 96,
+    "is_short": true,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.5,
+    "outperform": 0.01,
+    "score": 0.01
+   }
+  ],
+  "weak": [],
+  "synthesis": {
+   "niche_themes": [
+    "Deep-dive technical breakdowns of everyday tech",
+    "Connecting hardware microchips to real-world physical simulations",
+    "Visualizing invisible digital processes using 3D graphics"
+   ],
+   "category_themes": [
+    "Narrative-driven engineering stories",
+    "Origin stories of digital physics and rendering algorithms",
+    "Humanizing silicon chips and software engines through storytelling",
+    "Explaining complex computing systems via relatable physical objects like cars"
+   ],
+   "youtube_ideas": [
+    "How transistors make real-time physics possible",
+    "The microscopic journey of a single frame in a video game",
+    "How microprocessors calculate car crashes in milliseconds",
+    "The secret architecture inside your pocket-sized gadget",
+    "How electrons translate into 3D pixels on your screen"
+   ],
+   "viewer_questions": [
+    "How do microchips process both car physics and 3D graphics at the same time?",
+    "What actually happens inside a gadget when a game runs at 60fps?",
+    "How do transistors handle complex physics calculations?"
+   ],
+   "chosen_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
+   "unique_angle": "Trace the epic microsecond journey of a single electron as it simultaneously calculates a supercar's suspension physics, renders a Blender viewport frame, and powers your smartphone processor. This narrative bridges the invisible silicon hardware with the visible digital worlds we interact with daily.",
+   "why_different": "It focuses on a microsecond timeline of a single electron bridging hardware and software, rather than discussing broader software algorithms or physics engines.",
+   "avoid_patterns": [
+    "Generic title formats like 'How X and Y Work'",
+    "Purely dry technical textbook explanations without a narrative thread",
+    "Repeating past video angles on ray tracing, tire friction, or LiDAR"
    ]
   }
  }
