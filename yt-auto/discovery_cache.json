@@ -500,100 +500,6 @@
    ]
   }
  },
- "c7bca449cb0495d4": {
-  "ts": 1798450414.0299644,
-  "date": "2026-12-28",
-  "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
-  "domain": "",
-  "main_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
-  "sub_topic": "",
-  "category_type": "",
-  "format_kind": "long",
-  "niche_top": [],
-  "category_top": [
-   {
-    "id": "GG9kzfI8uoo",
-    "title": "How Cars, Video Games and Gadgets Actually Work",
-    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
-    "channel": "@Bytebeat",
-    "duration_s": 96,
-    "is_short": true,
-    "views": 2,
-    "likes": 1,
-    "comments": 0,
-    "vph": 0.0,
-    "eng_rate": 0.5,
-    "outperform": 0.01,
-    "score": 0.01
-   }
-  ],
-  "topic_top": [
-   {
-    "id": "GG9kzfI8uoo",
-    "title": "How Cars, Video Games and Gadgets Actually Work",
-    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
-    "channel": "@Bytebeat",
-    "duration_s": 96,
-    "is_short": true,
-    "views": 2,
-    "likes": 1,
-    "comments": 0,
-    "vph": 0.0,
-    "eng_rate": 0.5,
-    "outperform": 0.01,
-    "score": 0.01
-   }
-  ],
-  "winners": [
-   {
-    "id": "GG9kzfI8uoo",
-    "title": "How Cars, Video Games and Gadgets Actually Work",
-    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
-    "channel": "@Bytebeat",
-    "duration_s": 96,
-    "is_short": true,
-    "views": 2,
-    "likes": 1,
-    "comments": 0,
-    "vph": 0.0,
-    "eng_rate": 0.5,
-    "outperform": 0.01,
-    "score": 0.01
-   }
-  ],
-  "weak": [],
-  "synthesis": {
-   "niche_themes": [
-    "Deep-dive technical breakdowns explaining complex hardware-software synergy",
-    "Evolution of physics engines bridging real-world mechanics and digital worlds",
-    "Micro-scale hardware journeys from silicon transistors to macro screen outputs"
-   ],
-   "category_themes": [
-    "Origin stories of breakthrough graphics innovations and simulation milestones",
-    "Narrative journeys following a single photon or spatial data point through multiple tech pipelines",
-    "Behind-the-scenes engineering sagas where automotive technology influenced consumer entertainment tech"
-   ],
-   "youtube_ideas": [
-    "How depth sensors translate real physical distance into digital point clouds",
-    "The secret history of photogrammetry bringing real cars into video games",
-    "How smartphone camera depth sensors evolved from industrial spatial scanning",
-    "Why modern autonomous vehicle vision pipelines resemble real-time 3D game engines"
-   ],
-   "viewer_questions": [
-    "How does a gadget's depth sensor convert light into a 3D model in real time?",
-    "Why do autonomous cars use point cloud data similar to 3D graphics software like Blender?",
-    "How did 3D scanning transition from expensive automotive labs to handheld consumer devices?"
-   ],
-   "chosen_topic": "How LiDAR and Spatial Depth Sensors Map Real Supercars into Games, Blender 3D, and Mobile Gadgets",
-   "unique_angle": "The narrative story of spatial depth sensing, following how light pulse data evolved from modern automotive LiDAR systems into video game photogrammetry, Blender point-cloud geometry, and handheld smartphone depth cameras. It traces the hardware-to-software arc of how light bounces transform physical vehicle surfaces into navigable digital dimensions across gadgets.",
-   "why_different": "Unlike past videos focused on physics, force feedback, or microchip rendering, this focuses specifically on the narrative evolution of optical spatial mapping (LiDAR/depth sensing) connecting real car telemetry to 3D pipelines.",
-   "avoid_patterns": [
-    "Re-explaining general microchip transistor logic or electron flow inside GPUs",
-    "Repeating basic soft-body damage or force feedback telemetry concepts",
-    "Using generic, broad overviews without a focused technological origin storyline"
-   ]
-  }
- },
  "0bcc93ed44377dbf": {
   "ts": 1798545971.4780264,
   "date": "2026-12-29",
@@ -687,6 +593,100 @@
     "Generic title formats like 'How X and Y Work'",
     "Purely dry technical textbook explanations without a narrative thread",
     "Repeating past video angles on ray tracing, tire friction, or LiDAR"
+   ]
+  }
+ },
+ "c7bca449cb0495d4": {
+  "ts": 1798622058.3096519,
+  "date": "2026-12-30",
+  "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
+  "domain": "",
+  "main_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
+  "sub_topic": "",
+  "category_type": "",
+  "format_kind": "long",
+  "niche_top": [],
+  "category_top": [
+   {
+    "id": "GG9kzfI8uoo",
+    "title": "How Cars, Video Games and Gadgets Actually Work",
+    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 96,
+    "is_short": true,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.5,
+    "outperform": 0.01,
+    "score": 0.01
+   }
+  ],
+  "topic_top": [
+   {
+    "id": "GG9kzfI8uoo",
+    "title": "How Cars, Video Games and Gadgets Actually Work",
+    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 96,
+    "is_short": true,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.5,
+    "outperform": 0.01,
+    "score": 0.01
+   }
+  ],
+  "winners": [
+   {
+    "id": "GG9kzfI8uoo",
+    "title": "How Cars, Video Games and Gadgets Actually Work",
+    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 96,
+    "is_short": true,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.5,
+    "outperform": 0.01,
+    "score": 0.01
+   }
+  ],
+  "weak": [],
+  "synthesis": {
+   "niche_themes": [
+    "Visualizing sub-millisecond electronic hardware execution inside modern GPUs",
+    "Story-driven breakdowns of hardware-software interaction across consumer gadgets",
+    "Cross-disciplinary technical evolution linking automotive telemetry to graphics pipelines"
+   ],
+   "category_themes": [
+    "Origin stories of forgotten hardware architecture breakthroughs that transformed 3D rendering",
+    "Step-by-step narrative journeys of data packets travelling through silicon",
+    "Chronological engineering triumphs showing how mobile devices inherited desktop-grade graphics"
+   ],
+   "youtube_ideas": [
+    "How compute shaders transformed GPUs from simple math engines into full physical simulators",
+    "The 16-millisecond lifecycle of a single VRAM frame buffer draw call",
+    "Why memory bandwidth is the ultimate hidden bottleneck for real-time graphics",
+    "How mobile silicon pipelines evolved to process complex 3D vehicle geometry"
+   ],
+   "viewer_questions": [
+    "What actually happens inside GPU VRAM during the 16 milliseconds it takes to render one frame?",
+    "How do compute shaders execute geometry math simultaneously across games, Blender, and mobile apps?",
+    "Why does memory bandwidth bottleneck 3D car rendering even on top-tier GPUs?"
+   ],
+   "chosen_topic": "How GPU Frame Buffers and Compute Shaders Render Real-Time Cars in Games, Blender, and Mobile Gadgets",
+   "unique_angle": "Follow the epic 16-millisecond journey of a single pixel's data packet as compute shaders transform raw vehicle geometry into final frame buffer output across game engines, Blender viewports, and smartphone chips. This narrative reveals the unseen silicon relay race that synchronizes hardware compute units to draw complex metallic surfaces in real time.",
+   "why_different": "Unlike previous videos focusing on ray tracing, tire friction math, or telemetry, this narrative strictly explores the 16-millisecond pipeline lifetime of GPU frame buffers and compute shader executions.",
+   "avoid_patterns": [
+    "Re-explaining ray tracing, LiDAR mapping, or tire friction math covered in past videos",
+    "Dry textbook lectures on GPU architecture without narrative visual metaphors",
+    "Generic 'How GPUs Work' breakdowns that lack a focused car rendering story arc"
    ]
   }
  }
