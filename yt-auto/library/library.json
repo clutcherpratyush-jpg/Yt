@@ -28803,143 +28803,816 @@
    },
    "source": "learned",
    "added": "2026-12-30"
+  },
+  "drum": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       73.0
+      ],
+      "rx": 32.0,
+      "ry": 12.0,
+      "fill": "#FF4757",
+      "stroke": "#2F3542",
+      "w": 2.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       18.0,
+       45.0,
+       64.0,
+       28.0
+      ],
+      "radius": 0,
+      "fill": "#FF4757",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       23.0,
+       48.0,
+       4.0,
+       22.0
+      ],
+      "radius": 2.0,
+      "fill": "#FF6B81",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        18.0,
+        45.0
+       ],
+       [
+        18.0,
+        73.0
+       ]
+      ],
+      "stroke": "#2F3542",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        82.0,
+        45.0
+       ],
+       [
+        82.0,
+        73.0
+       ]
+      ],
+      "stroke": "#2F3542",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        21.0,
+        48.0
+       ],
+       [
+        31.0,
+        74.0
+       ],
+       [
+        41.0,
+        49.0
+       ],
+       [
+        50.0,
+        75.0
+       ],
+       [
+        59.0,
+        49.0
+       ],
+       [
+        69.0,
+        74.0
+       ],
+       [
+        79.0,
+        48.0
+       ]
+      ],
+      "stroke": "#FFFFFF",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       31.0,
+       74.0
+      ],
+      "r": 2.0,
+      "fill": "#FFD32A",
+      "stroke": "#2F3542",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       75.0
+      ],
+      "r": 2.0,
+      "fill": "#FFD32A",
+      "stroke": "#2F3542",
+      "w": 1.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       69.0,
+       74.0
+      ],
+      "r": 2.0,
+      "fill": "#FFD32A",
+      "stroke": "#2F3542",
+      "w": 1.0
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       45.0
+      ],
+      "rx": 32.0,
+      "ry": 12.0,
+      "fill": "#FFA502",
+      "stroke": "#2F3542",
+      "w": 2.5
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       45.0
+      ],
+      "rx": 26.0,
+      "ry": 9.0,
+      "fill": "#F8F9FA",
+      "stroke": "#2F3542",
+      "w": 2.0
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       46.0,
+       43.0
+      ],
+      "rx": 16.0,
+      "ry": 4.5,
+      "fill": "#FFFFFF",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        37.0,
+        34.0
+       ],
+       [
+        32.0,
+        29.0
+       ]
+      ],
+      "stroke": "#FFA502",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        63.0,
+        34.0
+       ],
+       [
+        68.0,
+        29.0
+       ]
+      ],
+      "stroke": "#FFA502",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        16.0,
+        17.0
+       ],
+       [
+        42.0,
+        40.0
+       ]
+      ],
+      "stroke": "#E58E26",
+      "w": 3.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       44.0,
+       42.0
+      ],
+      "r": 3.5,
+      "fill": "#FFF3CD",
+      "stroke": "#2F3542",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        84.0,
+        17.0
+       ],
+       [
+        58.0,
+        40.0
+       ]
+      ],
+      "stroke": "#E58E26",
+      "w": 3.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       56.0,
+       42.0
+      ],
+      "r": 3.5,
+      "fill": "#FFF3CD",
+      "stroke": "#2F3542",
+      "w": 1.5
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-31"
+  },
+  "elephant": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "line",
+      "pts": [
+       [
+        21.0,
+        52.0
+       ],
+       [
+        16.0,
+        58.0
+       ],
+       [
+        17.0,
+        63.0
+       ]
+      ],
+      "stroke": "#2B4C63",
+      "w": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       17.0,
+       64.0
+      ],
+      "r": 2.5,
+      "fill": "#2B4C63",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       26.0,
+       57.0,
+       10.0,
+       24.0
+      ],
+      "radius": 4.0,
+      "fill": "#6597B8",
+      "stroke": "#2B4C63",
+      "w": 2.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       50.0,
+       57.0,
+       10.0,
+       24.0
+      ],
+      "radius": 4.0,
+      "fill": "#6597B8",
+      "stroke": "#2B4C63",
+      "w": 2.5
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       42.0,
+       53.0
+      ],
+      "rx": 22.0,
+      "ry": 18.0,
+      "fill": "#85B5D5",
+      "stroke": "#2B4C63",
+      "w": 2.5
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       38.0,
+       40.0
+      ],
+      "rx": 9.0,
+      "ry": 3.0,
+      "fill": "#B8DCF5",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       33.0,
+       60.0,
+       10.0,
+       23.0
+      ],
+      "radius": 4.0,
+      "fill": "#85B5D5",
+      "stroke": "#2B4C63",
+      "w": 2.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       58.0,
+       60.0,
+       10.0,
+       23.0
+      ],
+      "radius": 4.0,
+      "fill": "#85B5D5",
+      "stroke": "#2B4C63",
+      "w": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       60.0,
+       40.0
+      ],
+      "r": 16.0,
+      "fill": "#85B5D5",
+      "stroke": "#2B4C63",
+      "w": 2.5
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       58.0,
+       29.0
+      ],
+      "rx": 5.0,
+      "ry": 2.5,
+      "fill": "#B8DCF5",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        68.0,
+        44.0
+       ],
+       [
+        78.0,
+        49.0
+       ],
+       [
+        84.0,
+        43.0
+       ],
+       [
+        80.0,
+        36.0
+       ]
+      ],
+      "stroke": "#2B4C63",
+      "w": 7.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        68.0,
+        44.0
+       ],
+       [
+        78.0,
+        49.0
+       ],
+       [
+        84.0,
+        43.0
+       ],
+       [
+        80.0,
+        36.0
+       ]
+      ],
+      "stroke": "#85B5D5",
+      "w": 3.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       80.0,
+       36.0
+      ],
+      "r": 1.8,
+      "fill": "#85B5D5",
+      "w": 1.2
+     },
+     {
+      "t": "poly",
+      "pts": [
+       [
+        67.0,
+        47.0
+       ],
+       [
+        76.0,
+        49.0
+       ],
+       [
+        70.0,
+        43.0
+       ]
+      ],
+      "fill": "#FFFFFF",
+      "stroke": "#2B4C63",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       62.0,
+       44.0
+      ],
+      "r": 3.5,
+      "fill": "#FFAEC0",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       66.0,
+       36.0
+      ],
+      "r": 2.5,
+      "fill": "#2B4C63",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       65.3,
+       35.3
+      ],
+      "r": 0.9,
+      "fill": "#FFFFFF",
+      "w": 1.2
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       50.0,
+       41.0
+      ],
+      "rx": 10.0,
+      "ry": 13.0,
+      "fill": "#85B5D5",
+      "stroke": "#2B4C63",
+      "w": 2.5
+     },
+     {
+      "t": "ellipse",
+      "c": [
+       51.0,
+       42.0
+      ],
+      "rx": 6.0,
+      "ry": 8.5,
+      "fill": "#FFAEC0",
+      "w": 1.2
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-31"
+  },
+  "stopwatch": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "poly",
+      "pts": [
+       [
+        64.0,
+        28.0
+       ],
+       [
+        70.0,
+        22.0
+       ],
+       [
+        75.0,
+        27.0
+       ],
+       [
+        69.0,
+        33.0
+       ]
+      ],
+      "fill": "#FFA801",
+      "stroke": "#2C3A47",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       47.0,
+       15.0,
+       6.0,
+       9.0
+      ],
+      "radius": 0,
+      "fill": "#FFA801",
+      "stroke": "#2C3A47",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       42.0,
+       9.0,
+       16.0,
+       6.0
+      ],
+      "radius": 3.0,
+      "fill": "#FFD32A",
+      "stroke": "#2C3A47",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       57.0
+      ],
+      "r": 33.0,
+      "fill": "#00CEC9",
+      "stroke": "#2C3A47",
+      "w": 3.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       57.0
+      ],
+      "r": 25.0,
+      "fill": "#F8F9FA",
+      "stroke": "#2C3A47",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        50.0,
+        35.0
+       ],
+       [
+        50.0,
+        39.0
+       ]
+      ],
+      "stroke": "#57606F",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        50.0,
+        75.0
+       ],
+       [
+        50.0,
+        79.0
+       ]
+      ],
+      "stroke": "#57606F",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        68.0,
+        57.0
+       ],
+       [
+        72.0,
+        57.0
+       ]
+      ],
+      "stroke": "#57606F",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        28.0,
+        57.0
+       ],
+       [
+        32.0,
+        57.0
+       ]
+      ],
+      "stroke": "#57606F",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        64.0,
+        43.0
+       ],
+       [
+        61.0,
+        46.0
+       ]
+      ],
+      "stroke": "#A4B0BE",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        64.0,
+        71.0
+       ],
+       [
+        61.0,
+        68.0
+       ]
+      ],
+      "stroke": "#A4B0BE",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        36.0,
+        71.0
+       ],
+       [
+        39.0,
+        68.0
+       ]
+      ],
+      "stroke": "#A4B0BE",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        36.0,
+        43.0
+       ],
+       [
+        39.0,
+        46.0
+       ]
+      ],
+      "stroke": "#A4B0BE",
+      "w": 1.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        50.0,
+        57.0
+       ],
+       [
+        41.0,
+        50.0
+       ]
+      ],
+      "stroke": "#2C3A47",
+      "w": 2.5
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        50.0,
+        57.0
+       ],
+       [
+        65.0,
+        42.0
+       ]
+      ],
+      "stroke": "#FF4757",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        50.0,
+        57.0
+       ],
+       [
+        45.0,
+        62.0
+       ]
+      ],
+      "stroke": "#FF4757",
+      "w": 2.0
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       57.0
+      ],
+      "r": 3.5,
+      "fill": "#2C3A47",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       50.0,
+       57.0
+      ],
+      "r": 1.5,
+      "fill": "#FFFFFF",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       39.0,
+       46.0
+      ],
+      "r": 2.5,
+      "fill": "#FFFFFF",
+      "w": 1.2
+     },
+     {
+      "t": "circle",
+      "c": [
+       43.0,
+       42.0
+      ],
+      "r": 1.5,
+      "fill": "#FFFFFF",
+      "w": 1.2
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2026-12-31"
   }
  },
  "examples": [
-  {
-   "idea": "Teams vote to ban system and cover hole next season",
-   "objects": [
-    "monitor",
-    "screwdriver",
-    "hole"
-   ],
-   "motion": "Pit wall members raise hands in a meeting room, followed by a screwdriver bolting a metal plate over the hole.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-27"
-  },
-  {
-   "idea": "Red Bull copies the hole system on their own car",
-   "objects": [
-    "f1_car",
-    "steering_wheel",
-    "glove",
-    "hole"
-   ],
-   "motion": "A driver in red gloves reaches over to block the cockpit hole while speeding down the track.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-27"
-  },
-  {
-   "idea": "Never having played Grand Theft Auto",
-   "objects": [
-    "video_game_logo"
-   ],
-   "motion": "A video game title logo appears over the speaker.",
-   "video": "noN6blhAXFU",
-   "added": "2026-12-27"
-  },
-  {
-   "idea": "Exercising instead of spending time playing games",
-   "objects": [
-    "barbell"
-   ],
-   "motion": "A weightlifter performs squats with a heavy barbell.",
-   "video": "noN6blhAXFU",
-   "added": "2026-12-27"
-  },
-  {
-   "idea": "Watching a grown person sitting and gaming",
-   "objects": [
-    "television",
-    "game_controller"
-   ],
-   "motion": "A man sits holding a game controller while looking at a television.",
-   "video": "noN6blhAXFU",
-   "added": "2026-12-27"
-  },
-  {
-   "idea": "Viewing video games as a waste of time",
-   "objects": [
-    "cable_machine"
-   ],
-   "motion": "A muscular man flexes while exercising on a cable machine.",
-   "video": "noN6blhAXFU",
-   "added": "2026-12-27"
-  },
-  {
-   "idea": "Being asked about his video game character role",
-   "objects": [
-    "game_character"
-   ],
-   "motion": "A cutout image of a video game character appears on screen.",
-   "video": "noN6blhAXFU",
-   "added": "2026-12-27"
-  },
-  {
-   "idea": "Drawing a blank and trying to remember",
-   "objects": [
-    "loading_spinner"
-   ],
-   "motion": "A circular loading spinner rotates continuously over the man's face.",
-   "video": "noN6blhAXFU",
-   "added": "2026-12-27"
-  },
-  {
-   "idea": "Driver covers a cockpit hole to increase straight-line speed",
-   "objects": [
-    "race_car",
-    "steering_wheel",
-    "glove",
-    "hole"
-   ],
-   "motion": "A gloved hand reaches over and covers a circular hole beside the steering wheel.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-28"
-  },
-  {
-   "idea": "Rear wings cause drag, but moving aerodynamic parts are banned",
-   "objects": [
-    "race_car",
-    "rear_wing"
-   ],
-   "motion": "Pink smoke streams behind the rear wing to show drag before a banned graphic appears.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-28"
-  },
-  {
-   "idea": "McLaren uses the driver as the moving part, angering rivals",
-   "objects": [
-    "race_car",
-    "glove",
-    "hole",
-    "helmet"
-   ],
-   "motion": "The driver covers the hole as a rival driver pulls alongside and gestures in complaint.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-28"
-  },
-  {
-   "idea": "Covering the internal pipe redirects airflow to stall the rear wing",
-   "objects": [
-    "race_car",
-    "pipe",
-    "rear_wing"
-   ],
-   "motion": "A transparent car view shows air diverting through an internal duct to blow across the rear wing.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-28"
-  },
-  {
-   "idea": "Officials permit the design and Ferrari integrates a pad into the glove",
-   "objects": [
-    "race_car",
-    "hole",
-    "glove"
-   ],
-   "motion": "An inspection probe checks the cockpit hole before a magnifying circle zooms in on a glove pad.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-28"
-  },
   {
    "idea": "Rival team bosses complain about unsafe one-handed steering",
    "objects": [
@@ -29230,6 +29903,143 @@
    "motion": "Foot lifts off pedal, allowing pressure plate to clamp disc back against spinning flywheel.",
    "video": "iTbO6KBNuX4",
    "added": "2026-12-30"
+  },
+  {
+   "idea": "License plate colors reveal the vehicle owner's identity",
+   "objects": [
+    "car",
+    "license_plate"
+   ],
+   "motion": "A car number plate flips through different colors in the center of the frame.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2026-12-31"
+  },
+  {
+   "idea": "White license plates belong to private civilian car owners",
+   "objects": [
+    "car",
+    "license_plate"
+   ],
+   "motion": "A white car carrying roof luggage drives forward toward the viewer.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2026-12-31"
+  },
+  {
+   "idea": "Yellow plates identify commercial transport like taxis and trucks",
+   "objects": [
+    "taxi",
+    "truck",
+    "license_plate"
+   ],
+   "motion": "A yellow taxi cuts across the screen followed by a colorful cargo truck.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2026-12-31"
+  },
+  {
+   "idea": "Green license plates denote electric vehicles",
+   "objects": [
+    "electric_car",
+    "gas_pump"
+   ],
+   "motion": "A green electric car speeds away leaving a fuel dispenser behind.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2026-12-31"
+  },
+  {
+   "idea": "Blue plates represent foreign diplomats who cannot be arrested",
+   "objects": [
+    "car",
+    "diplomat",
+    "police_officer"
+   ],
+   "motion": "A police officer approaches the diplomat's car window and gets waved off.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2026-12-31"
+  },
+  {
+   "idea": "Black plates with upward arrows belong to military vehicles",
+   "objects": [
+    "military_truck",
+    "arrow",
+    "soldier"
+   ],
+   "motion": "A painted arrow stamp imprints firmly onto a vehicle plate carrying soldiers.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2026-12-31"
+  },
+  {
+   "idea": "Black plates with yellow letters signify self-drive rental cars",
+   "objects": [
+    "car",
+    "license_plate"
+   ],
+   "motion": "A rental car loaded with cheering passengers and flamingo floats drives past.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2026-12-31"
+  },
+  {
+   "idea": "Plant a rhythmic thumper in the sand to attract the worm",
+   "objects": [
+    "sand_dune",
+    "thumper"
+   ],
+   "motion": "The thumper pounds steadily into the sand dune, sending visible rhythmic vibration rings outward.",
+   "video": "2OL-6A2Zugo",
+   "added": "2026-12-31"
+  },
+  {
+   "idea": "The massive sandworm charges directly toward the rhythmic sound",
+   "objects": [
+    "sandworm",
+    "sand_cloud",
+    "sand_dune"
+   ],
+   "motion": "A gigantic sandworm breaches through the sand dune, trailing a massive sand cloud toward the viewer.",
+   "video": "2OL-6A2Zugo",
+   "added": "2026-12-31"
+  },
+  {
+   "idea": "A Fremen rider readies two sharp maker hooks and leaps",
+   "objects": [
+    "fremen_rider",
+    "hook",
+    "sand_dune"
+   ],
+   "motion": "The fremen rider leaps forward off the ridge holding two metal hooks high.",
+   "video": "2OL-6A2Zugo",
+   "added": "2026-12-31"
+  },
+  {
+   "idea": "Latching a hook beneath a single thick worm scale",
+   "objects": [
+    "hook",
+    "worm_scale"
+   ],
+   "motion": "The hook wedges firmly under the edge of the worm scale, prying it open.",
+   "video": "2OL-6A2Zugo",
+   "added": "2026-12-31"
+  },
+  {
+   "idea": "The worm rotates away from sand, lifting the rider upward",
+   "objects": [
+    "sandworm",
+    "worm_scale",
+    "fremen_rider"
+   ],
+   "motion": "The sandworm rolls along its axis, swinging the fremen rider smoothly into the air.",
+   "video": "2OL-6A2Zugo",
+   "added": "2026-12-31"
+  },
+  {
+   "idea": "Steering atop the colossal beast across the open desert",
+   "objects": [
+    "sandworm",
+    "fremen_rider",
+    "hook"
+   ],
+   "motion": "The fremen rider balances atop the crest while the sandworm glides across the screen.",
+   "video": "2OL-6A2Zugo",
+   "added": "2026-12-31"
   }
  ],
  "wanted": {
@@ -29268,8 +30078,6 @@
   "clay_block": 1,
   "sculpting_tool": 1,
   "sleeping_giant": 1,
-  "drum": 2,
-  "elephant": 2,
   "golden_crown": 1,
   "paint_brush": 1,
   "finished_idol": 1,
@@ -29286,7 +30094,6 @@
   "alarm_clock": 1,
   "snake": 1,
   "notification_box": 1,
-  "stopwatch": 2,
   "brain": 1,
   "race_track": 2,
   "barrier": 1,
@@ -29374,13 +30181,13 @@
   "logo": 2,
   "character_art": 1,
   "man": 1,
-  "license_plate": 1,
+  "license_plate": 2,
   "balloon": 1,
-  "taxi": 1,
-  "truck": 1,
+  "taxi": 2,
+  "truck": 2,
   "fuel_pump": 1,
-  "police_officer": 1,
-  "soldier": 1,
+  "police_officer": 2,
+  "soldier": 2,
   "flamingo_float": 1,
   "subscribe_button": 1,
   "bell_icon": 1,
@@ -29391,7 +30198,18 @@
   "fluid": 1,
   "slave_cylinder": 1,
   "clutch_pressure_plate": 1,
-  "clutch_disc": 1
+  "clutch_disc": 1,
+  "electric_car": 1,
+  "gas_pump": 1,
+  "diplomat": 1,
+  "military_truck": 1,
+  "sand_dune": 1,
+  "thumper": 1,
+  "sandworm": 1,
+  "fremen_rider": 1,
+  "hook": 1,
+  "worm_scale": 1,
+  "sand_cloud": 1
  },
  "attempts": {
   "microscope": 3,
