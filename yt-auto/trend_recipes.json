@@ -321,6 +321,89 @@
    "views": 2,
    "title": "How Cars, Video Games and Gadgets Actually Work",
    "learned": "2026-12-15"
+  },
+  {
+   "quality": "weak_cringe",
+   "hook": {
+    "seconds": 2.5,
+    "pattern": "mid-action tracking shot of character running with high-stakes narration",
+    "text_style": "dramatic exposition phrasing a tiny technical process as an epic journey"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 2.5,
+     "shown": "voxel-style stylized character running down a narrow platform track",
+     "motion": "steady lateral tracking camera following cyclic running animation"
+    },
+    {
+     "beat": "setup",
+     "seconds": 5.0,
+     "shown": "character continues running through blocky neon-lit corridor",
+     "motion": "continuous side-scrolling follow shot"
+    },
+    {
+     "beat": "build",
+     "seconds": 7.0,
+     "shown": "crosshair sniper-like overlay framing the running character from the front",
+     "motion": "static centered target framing with subtle head bob"
+    },
+    {
+     "beat": "build",
+     "seconds": 4.0,
+     "shown": "character running toward camera along glowing guide rails",
+     "motion": "forward tracking shot keeping character centered in mid-shot"
+    },
+    {
+     "beat": "build",
+     "seconds": 5.0,
+     "shown": "close-up reaction face of blocky character with changing expressions",
+     "motion": "static front-facing shot with exaggerated mouth-flap and eye shapes"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 8.0,
+     "shown": "character reaches terminal interaction and performs a jump/action sequence",
+     "motion": "vertical pan up and down matching character leap"
+    },
+    {
+     "beat": "loop",
+     "seconds": 35.0,
+     "shown": "repetitive switching between character running sideways and close-up talking head",
+     "motion": "cyclic run cycle looping over static backdrop"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 3.8,
+    "cuts_per_minute": 16
+   },
+   "visual_language": "Blocky voxel 3D low-poly character model set against minimalist dark cybernetic backgrounds with neon cyan and orange accents. Heavy repetition of identical run cycles and static close-up framing creates an unpolished, prototype feel.",
+   "animation_moves": [
+    "canned cyclic run cycle",
+    "rigid mechanical arm swings",
+    "instantaneous 2D face texture swaps",
+    "digital crosshair vignette overlay",
+    "vertical translation leap and fall",
+    "repeating linear path traversal"
+   ],
+   "captions": "bottom-center, simple bold yellow text, single-word synced pop-in without outline or background bar",
+   "voice": "deep dramatic documentary narration style delivered with clinical seriousness, pausing mid-clause",
+   "audio_bed": "subtle ambient electronic synth pulse paired with repetitive mechanical footstep sound effects",
+   "avoid": [
+    "repetitive looping of the same run cycle across multiple narrative beats",
+    "disconnect between epic high-stakes voiceover and low-energy static animation",
+    "reliance on face texture swaps rather than dynamic body movement to express action"
+   ],
+   "why_it_works": "The attempt to dramatize an invisible technical process through a personified character has potential for educational engagement. However, the visually repetitive walk cycles and static camera framing fail to match the kinetic urgency promised by the dramatic audio narrative.",
+   "id": "ti-Jp0N4JNo",
+   "source": "youtube",
+   "focus": "how_cars_video_games_3d_graphics_sto_09b2e401",
+   "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
+   "domain": "",
+   "category": "",
+   "views": 11,
+   "title": "How Cars, Games, and Blender Work Inside Your Gadget",
+   "learned": "2026-12-31"
   }
  ]
 }

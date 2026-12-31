@@ -450,6 +450,67 @@
    "notes": "Fast-paced cutting alternates between full-body platform shots and expressive toy-face closeups. Glowing neon grid accents offset the dark, low-poly computational environment.",
    "mode": "how_cars_video_games_3d_graphics_sto_09b2e401",
    "learned": "2026-12-25"
+  },
+  "trend_how_cars_video_games_3d_graphics_sto_09b2e401_ti-Jp0N4JNo": {
+   "format": "vertical",
+   "source": "gemini",
+   "style": {
+    "shot_len": 2.2,
+    "hook_shot_len": 2.0,
+    "zoom": 0.07,
+    "transition": 0.15,
+    "studio": true,
+    "caption_highlight": true,
+    "caption_y": 0.7
+   },
+   "visual_types": [
+    "voxel 3d animation",
+    "cyberpunk tech lab aesthetic",
+    "electronic circuit pathway environment"
+   ],
+   "visual_blueprint": {
+    "dimension": "3d_world",
+    "character_blueprint": {
+     "rig_style": "blocky_voxel",
+     "face_style": "inked_cartoon",
+     "body_proportions": "kid",
+     "outfit_detail": "blue collared jacket over dark shirt with grey trousers and black belt",
+     "accessories": [
+      "glasses"
+     ],
+     "acting_energy": "slapstick_energetic"
+    },
+    "world_blueprint": {
+     "env_archetype": "tech_lab",
+     "architecture_detail": "dark digital sci-fi circuit grid with glowing neon blue and red floor trace lines, dark server pillar towers",
+     "lighting_mood": "night",
+     "atmosphere": "clear",
+     "palette": {
+      "sky_top": "#001b1b",
+      "sky_horizon": "#07393c",
+      "ground": "#141518",
+      "wall": "#0f2027",
+      "accent": "#00e5ff"
+     },
+     "key_props": [
+      "lever",
+      "scope",
+      "crate"
+     ],
+     "crowd_style": "none"
+    },
+    "music_direction": {
+     "music_style": "mystery_suspense",
+     "tempo_feel": "fast_bouncy"
+    },
+    "notes": "Dynamic perspective switching between wide running tracking shots and comedic extreme close-ups amplifies the character's panicked urgency. Glowing neon circuit tracks provide vibrant specular reflections against dark matte blocky materials, establishing a distinct retro-digital micro-world."
+   },
+   "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
+   "domain": "",
+   "category": "",
+   "notes": "Dynamic perspective switching between wide running tracking shots and comedic extreme close-ups amplifies the character's panicked urgency. Glowing neon circuit tracks provide vibrant specular reflections against dark matte blocky materials, establishing a distinct retro-digital micro-world.",
+   "mode": "how_cars_video_games_3d_graphics_sto_09b2e401",
+   "learned": "2026-12-31"
   }
  }
 }
