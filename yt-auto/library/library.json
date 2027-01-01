@@ -29610,180 +29610,191 @@
    },
    "source": "learned",
    "added": "2026-12-31"
+  },
+  "truck": {
+   "recipe": {
+    "parts": [
+     {
+      "t": "ellipse",
+      "c": [
+       49.0,
+       75.0
+      ],
+      "rx": 37.0,
+      "ry": 4.0,
+      "fill": "#CBD5E1",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       22.0,
+       61.0,
+       52.0,
+       4.0
+      ],
+      "radius": 0,
+      "fill": "#0F172A",
+      "w": 1.2
+     },
+     {
+      "t": "rect",
+      "p": [
+       54.0,
+       38.0,
+       28.0,
+       27.0
+      ],
+      "radius": 5.0,
+      "fill": "#0EA5E9",
+      "stroke": "#0F172A",
+      "w": 2.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       14.0,
+       28.0,
+       42.0,
+       37.0
+      ],
+      "radius": 4.0,
+      "fill": "#38BDF8",
+      "stroke": "#0F172A",
+      "w": 2.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       16.0,
+       45.0,
+       38.0,
+       7.0
+      ],
+      "radius": 0,
+      "fill": "#0284C7",
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        18.0,
+        32.0
+       ],
+       [
+        52.0,
+        32.0
+       ]
+      ],
+      "stroke": "#BAE6FD",
+      "w": 2.0
+     },
+     {
+      "t": "rect",
+      "p": [
+       65.0,
+       41.0,
+       14.0,
+       11.0
+      ],
+      "radius": 2.0,
+      "fill": "#E0F2FE",
+      "stroke": "#0F172A",
+      "w": 2.0
+     },
+     {
+      "t": "line",
+      "pts": [
+       [
+        73.0,
+        43.0
+       ],
+       [
+        69.0,
+        50.0
+       ]
+      ],
+      "stroke": "#FFFFFF",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       82.0,
+       53.0,
+       3.0,
+       5.0
+      ],
+      "radius": 1.0,
+      "fill": "#FDE047",
+      "stroke": "#0F172A",
+      "w": 1.5
+     },
+     {
+      "t": "rect",
+      "p": [
+       82.0,
+       60.0,
+       4.0,
+       4.0
+      ],
+      "radius": 1.0,
+      "fill": "#94A3B8",
+      "stroke": "#0F172A",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       28.0,
+       66.0
+      ],
+      "r": 9.0,
+      "fill": "#334155",
+      "stroke": "#0F172A",
+      "w": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       28.0,
+       66.0
+      ],
+      "r": 4.0,
+      "fill": "#F8FAFC",
+      "stroke": "#0F172A",
+      "w": 1.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       68.0,
+       66.0
+      ],
+      "r": 9.0,
+      "fill": "#334155",
+      "stroke": "#0F172A",
+      "w": 2.5
+     },
+     {
+      "t": "circle",
+      "c": [
+       68.0,
+       66.0
+      ],
+      "r": 4.0,
+      "fill": "#F8FAFC",
+      "stroke": "#0F172A",
+      "w": 1.5
+     }
+    ]
+   },
+   "source": "learned",
+   "added": "2027-01-01"
   }
  },
  "examples": [
-  {
-   "idea": "Rival team bosses complain about unsafe one-handed steering",
-   "objects": [
-    "steering_wheel",
-    "glove",
-    "monitor"
-   ],
-   "motion": "Engineers watch race footage on wall monitors while an executive gestures angrily.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-28"
-  },
-  {
-   "idea": "Teams vote to ban the system starting the next year",
-   "objects": [
-    "chair",
-    "screwdriver",
-    "hole"
-   ],
-   "motion": "Team representatives raise hands in unison, followed by a screwdriver bolting a metal cover over the duct.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-28"
-  },
-  {
-   "idea": "The rival team copies the hole design on their own car",
-   "objects": [
-    "race_car",
-    "glove",
-    "steering_wheel",
-    "hole"
-   ],
-   "motion": "A red-gloved hand covers the duct inside a white car cockpit as it speeds down the track.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-28"
-  },
-  {
-   "idea": "Speaker states he has never played Grand Theft Auto",
-   "objects": [
-    "logo"
-   ],
-   "motion": "A video game logo graphic appears on screen and stays fixed.",
-   "video": "noN6blhAXFU",
-   "added": "2026-12-28"
-  },
-  {
-   "idea": "A video game character associated with the speaker is shown",
-   "objects": [
-    "character_art"
-   ],
-   "motion": "A cutout image of the muscular character pops up at the bottom.",
-   "video": "noN6blhAXFU",
-   "added": "2026-12-28"
-  },
-  {
-   "idea": "Speaker hesitates trying to remember the character",
-   "objects": [
-    "loading_spinner"
-   ],
-   "motion": "A circular loading spinner appears over the speaker's face and rotates.",
-   "video": "noN6blhAXFU",
-   "added": "2026-12-28"
-  },
-  {
-   "idea": "Number plate colors reveal who is inside the vehicle",
-   "objects": [
-    "man",
-    "car",
-    "license_plate"
-   ],
-   "motion": "A man stands in the street and salutes an approaching car.",
-   "video": "_nf7E3Cpdfo",
-   "added": "2026-12-29"
-  },
-  {
-   "idea": "White license plates belong to ordinary private citizens",
-   "objects": [
-    "car",
-    "license_plate",
-    "balloon"
-   ],
-   "motion": "A white private car drives forward as a red balloon strikes its windshield.",
-   "video": "_nf7E3Cpdfo",
-   "added": "2026-12-29"
-  },
-  {
-   "idea": "Yellow license plates are for commercial transport vehicles",
-   "objects": [
-    "taxi",
-    "truck",
-    "license_plate"
-   ],
-   "motion": "A yellow taxi zooms past followed by an Indian highway truck.",
-   "video": "_nf7E3Cpdfo",
-   "added": "2026-12-29"
-  },
-  {
-   "idea": "Green license plates denote electric vehicles avoiding petrol",
-   "objects": [
-    "car",
-    "fuel_pump"
-   ],
-   "motion": "A green electric hatchback drives past an expensive petrol station pump.",
-   "video": "_nf7E3Cpdfo",
-   "added": "2026-12-29"
-  },
-  {
-   "idea": "Blue license plates belong to immune foreign diplomats",
-   "objects": [
-    "car",
-    "license_plate",
-    "police_officer"
-   ],
-   "motion": "A diplomat in a luxury sedan brushes off an reaching police officer.",
-   "video": "_nf7E3Cpdfo",
-   "added": "2026-12-29"
-  },
-  {
-   "idea": "Black plates with arrows belong to military armed forces",
-   "objects": [
-    "license_plate",
-    "arrow",
-    "soldier"
-   ],
-   "motion": "A cloth wipes a military plate clean before cutting to soldiers saluting.",
-   "video": "_nf7E3Cpdfo",
-   "added": "2026-12-29"
-  },
-  {
-   "idea": "Black plates with yellow text signify rental cars",
-   "objects": [
-    "car",
-    "license_plate",
-    "flamingo_float",
-    "man"
-   ],
-   "motion": "A rental car carrying cheering friends and a flamingo float speeds past.",
-   "video": "_nf7E3Cpdfo",
-   "added": "2026-12-29"
-  },
-  {
-   "idea": "F1 driver covers a cockpit hole with one hand to go faster",
-   "objects": [
-    "race_car",
-    "steering_wheel",
-    "glove"
-   ],
-   "motion": "A gloved hand lifts off the steering wheel to cover a glowing blue opening in the cockpit.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-29"
-  },
-  {
-   "idea": "Driver races with one hand off wheel to gain speed",
-   "objects": [
-    "race_car",
-    "steering_wheel",
-    "glove",
-    "helmet"
-   ],
-   "motion": "The camera circles around the cockpit showing the helmeted driver steering with only one hand.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-29"
-  },
-  {
-   "idea": "Rear wing drag holds the car back on straightaways",
-   "objects": [
-    "race_car",
-    "rear_wing"
-   ],
-   "motion": "Two cars race down a straight track while red airflow streams behind the rear wing.",
-   "video": "hTZo0fjAMZw",
-   "added": "2026-12-29"
-  },
   {
    "idea": "Air flows through internal pipe to stall the rear wing",
    "objects": [
@@ -30040,6 +30051,184 @@
    "motion": "The fremen rider balances atop the crest while the sandworm glides across the screen.",
    "video": "2OL-6A2Zugo",
    "added": "2026-12-31"
+  },
+  {
+   "idea": "License plate colors reveal who is inside the vehicle",
+   "objects": [
+    "man",
+    "car",
+    "license_plate"
+   ],
+   "motion": "A man drops his cup and salutes as a car drives past showing switching number plates.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2027-01-01"
+  },
+  {
+   "idea": "White license plates belong to regular private citizens",
+   "objects": [
+    "car",
+    "license_plate"
+   ],
+   "motion": "A white car carrying passengers drives forward while a water balloon hits the windshield.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2027-01-01"
+  },
+  {
+   "idea": "Yellow license plates indicate commercial transport like taxis and trucks",
+   "objects": [
+    "car",
+    "truck",
+    "license_plate"
+   ],
+   "motion": "A yellow taxi speeds by followed by a brightly decorated transport truck.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2027-01-01"
+  },
+  {
+   "idea": "Green license plates signify electric vehicles that avoid fuel costs",
+   "objects": [
+    "car",
+    "gas_pump",
+    "license_plate"
+   ],
+   "motion": "An electric car cruises past an attendant pumping fuel into a vehicle.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2027-01-01"
+  },
+  {
+   "idea": "Blue license plates belong to foreign diplomats immune to police",
+   "objects": [
+    "car",
+    "police_officer",
+    "license_plate"
+   ],
+   "motion": "A diplomat inside a car pushes away the grasping hand of a police officer.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2027-01-01"
+  },
+  {
+   "idea": "Black plates with upward arrows originated as military property marks",
+   "objects": [
+    "stamp",
+    "arrow",
+    "license_plate"
+   ],
+   "motion": "An arrow symbol is stamped onto boxes and a cup before appearing on a vehicle plate.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2027-01-01"
+  },
+  {
+   "idea": "Upward arrow black plates belong to armed forces personnel",
+   "objects": [
+    "soldiers",
+    "truck",
+    "man",
+    "license_plate"
+   ],
+   "motion": "A man stands on the road saluting soldiers riding in the back of an army vehicle.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2027-01-01"
+  },
+  {
+   "idea": "Yellow text on black plates means a tourist rental car",
+   "objects": [
+    "man",
+    "car",
+    "flamingo_float",
+    "license_plate"
+   ],
+   "motion": "Four cheering friends party out the windows with a flamingo float as the man looks embarrassed.",
+   "video": "_nf7E3Cpdfo",
+   "added": "2027-01-01"
+  },
+  {
+   "idea": "Attracting a giant sandworm by inviting it to eat you",
+   "objects": [
+    "stickman",
+    "sandworm",
+    "metal_hook"
+   ],
+   "motion": "A colossal sandworm rises high into the sky behind a calm stickman holding hooks.",
+   "video": "2OL-6A2Zugo",
+   "added": "2027-01-01"
+  },
+  {
+   "idea": "Sandworms hunt by detecting rhythmic vibrations underground",
+   "objects": [
+    "desert_mouse",
+    "sandworm"
+   ],
+   "motion": "A desert mouse hops along the surface while pulsing sound rings travel underground to the worm.",
+   "video": "2OL-6A2Zugo",
+   "added": "2027-01-01"
+  },
+  {
+   "idea": "Planting a mechanical thumper in the sand to bait the monster",
+   "objects": [
+    "stickman",
+    "thumper",
+    "sandworm"
+   ],
+   "motion": "The thumper rhythmically hammers the ground, sending shockwaves downward to divert the worm's path.",
+   "video": "2OL-6A2Zugo",
+   "added": "2027-01-01"
+  },
+  {
+   "idea": "Standing in the path of the speeding sandworm with hooks",
+   "objects": [
+    "stickman",
+    "metal_hook",
+    "popcorn",
+    "sandworm"
+   ],
+   "motion": "A stickman with popcorn panics and runs as the massive worm barrels past them like a train.",
+   "video": "2OL-6A2Zugo",
+   "added": "2027-01-01"
+  },
+  {
+   "idea": "Jumping onto the worm and prying open a scale",
+   "objects": [
+    "stickman",
+    "metal_hook",
+    "sandworm"
+   ],
+   "motion": "The stickman embeds hooks into the edge of a scale and pulls it wide open.",
+   "video": "2OL-6A2Zugo",
+   "added": "2027-01-01"
+  },
+  {
+   "idea": "The worm hates getting sand inside its soft flesh",
+   "objects": [
+    "sandworm",
+    "bed",
+    "lamp"
+   ],
+   "motion": "Cut to a comical worm lying in a bed as crumbs sprinkle uncomfortably under its covers.",
+   "video": "2OL-6A2Zugo",
+   "added": "2027-01-01"
+  },
+  {
+   "idea": "The worm rolls upward, carrying the rider onto its back",
+   "objects": [
+    "stickman",
+    "sandworm",
+    "metal_hook"
+   ],
+   "motion": "The worm rotates its body away from the sand, lifting the stickman smoothly to the top of its ridge.",
+   "video": "2OL-6A2Zugo",
+   "added": "2027-01-01"
+  },
+  {
+   "idea": "Steering the giant beast before jumping off safely",
+   "objects": [
+    "stickman",
+    "sandworm",
+    "metal_hook",
+    "popcorn"
+   ],
+   "motion": "The stickman pulls the guide ropes across vast desert dunes before dismounting into the night.",
+   "video": "2OL-6A2Zugo",
+   "added": "2027-01-01"
   }
  ],
  "wanted": {
@@ -30180,15 +30369,14 @@
   "chair": 1,
   "logo": 2,
   "character_art": 1,
-  "man": 1,
-  "license_plate": 2,
+  "man": 2,
+  "license_plate": 3,
   "balloon": 1,
   "taxi": 2,
-  "truck": 2,
   "fuel_pump": 1,
-  "police_officer": 2,
+  "police_officer": 3,
   "soldier": 2,
-  "flamingo_float": 1,
+  "flamingo_float": 2,
   "subscribe_button": 1,
   "bell_icon": 1,
   "like_button": 1,
@@ -30200,16 +30388,24 @@
   "clutch_pressure_plate": 1,
   "clutch_disc": 1,
   "electric_car": 1,
-  "gas_pump": 1,
+  "gas_pump": 2,
   "diplomat": 1,
   "military_truck": 1,
   "sand_dune": 1,
-  "thumper": 1,
-  "sandworm": 1,
+  "thumper": 2,
+  "sandworm": 2,
   "fremen_rider": 1,
   "hook": 1,
   "worm_scale": 1,
-  "sand_cloud": 1
+  "sand_cloud": 1,
+  "stamp": 1,
+  "soldiers": 1,
+  "stickman": 1,
+  "desert_mouse": 1,
+  "metal_hook": 1,
+  "popcorn": 1,
+  "bed": 1,
+  "lamp": 1
  },
  "attempts": {
   "microscope": 3,
@@ -30226,7 +30422,8 @@
   "compressor_wheel": 2,
   "arrow": 1,
   "hand": 1,
-  "ignition_switch": 1
+  "ignition_switch": 1,
+  "license_plate": 1
  },
  "actions": [
   "appear",
