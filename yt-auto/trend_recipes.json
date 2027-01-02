@@ -404,6 +404,112 @@
    "views": 11,
    "title": "How Cars, Games, and Blender Work Inside Your Gadget",
    "learned": "2026-12-31"
+  },
+  {
+   "quality": "weak_cringe",
+   "hook": {
+    "seconds": 8,
+    "pattern": "High-stakes mechanical crisis described over static low-poly character reaction",
+    "text_style": "Sensory-heavy technical jargon establishing an impending overheating failure"
+   },
+   "structure": [
+    {
+     "beat": "hook",
+     "seconds": 8,
+     "shown": "Blocky character standing near glowing digital apparatus reacting with surprise",
+     "motion": "Static wide cut to rigid face zoom-in"
+    },
+    {
+     "beat": "setup",
+     "seconds": 8,
+     "shown": "Character running and aiming an optical device seen through a crosshair scope overlay",
+     "motion": "Simulated circular scope tracking rigid walking cycle"
+    },
+    {
+     "beat": "build",
+     "seconds": 8,
+     "shown": "Character holding a floating panel with complex physics equations",
+     "motion": "Static medium shot with slight mouth animation"
+    },
+    {
+     "beat": "build",
+     "seconds": 7,
+     "shown": "Character pulling an oversized mechanical lever switch",
+     "motion": "Slow stepped pull animation on a mechanical prop"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 11,
+     "shown": "Character raising arms in victory next to desktop terminal",
+     "motion": "Repetitive looped victory pose arms raised"
+    },
+    {
+     "beat": "twist",
+     "seconds": 9,
+     "shown": "Environment switches color palette to indicate a secondary overheating device",
+     "motion": "Wide shot to sudden camera punch-in on distressed expression"
+    },
+    {
+     "beat": "build",
+     "seconds": 10,
+     "shown": "Crosshair scope overlay reused to simulate micro inspection of internal components",
+     "motion": "Repetitive tracking scope motion"
+    },
+    {
+     "beat": "build",
+     "seconds": 9,
+     "shown": "Character pulls lever switch again in matching environment",
+     "motion": "Stepped mechanical switch action"
+    },
+    {
+     "beat": "payoff",
+     "seconds": 8,
+     "shown": "Character celebratory pose as benchmark stabilizes",
+     "motion": "Cheering gesture loop"
+    },
+    {
+     "beat": "lesson",
+     "seconds": 10,
+     "shown": "Character points to screen summarizing thermodynamic unified theory",
+     "motion": "Static medium close-up with minimal head bobbing"
+    },
+    {
+     "beat": "loop",
+     "seconds": 9,
+     "shown": "Character sips drink at desk then waves to camera in dark neon hallway",
+     "motion": "Abrupt arm raise wave to camera"
+    }
+   ],
+   "pacing": {
+    "avg_shot_seconds": 4.1,
+    "cuts_per_minute": 15
+   },
+   "visual_language": "Blocky voxel-style 3D character design set inside dark cyberpunk grid chambers with neon accent trims. Lighting is flat and shadowless, punctuated by an artificial circular sniper scope graphic overlay for diagnostics.",
+   "animation_moves": [
+    "Rigid stepped walk cycle",
+    "Robotic linear arm raise gestures",
+    "Circular crosshair scope overlay transition",
+    "Camera focal snap punch-in on character face",
+    "Minimal two-frame mouth flap sync"
+   ],
+   "captions": "Bottom-center aligned, bold yellow keyword highlight on clean white sans-serif text.",
+   "voice": "Monotone synthetic AI narrator delivering dense technical exposition at a constant unhurried cadence.",
+   "audio_bed": "Subtle ambient hum with mechanical whooshes and stylized synth tones under voiceover.",
+   "avoid": [
+    "Overusing repetitive camera overlay gimmicks like sniper crosshairs for non-combat diagnostics",
+    "Stiff voxel character animation that clashes with serious technical or scientific storytelling",
+    "Recycling identical lever-pull animations across multiple problem-solving beats"
+   ],
+   "why_it_works": "The content struggles to retain attention because the rigid, unpolished 3D animation fails to visually depict the high-tech fluid dynamics described in the script. Relying on recycled crosshairs and repetitive lever-pulling makes complex thermodynamics feel abstract and unengaging.",
+   "id": "RmCa7j-9D5o",
+   "source": "youtube",
+   "focus": "how_cars_video_games_3d_graphics_sto_09b2e401",
+   "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
+   "domain": "",
+   "category": "",
+   "views": 0,
+   "title": "How Cars, Video Games, 3D Graphics and Gadgets Work",
+   "learned": "2027-01-02"
   }
  ]
 }
