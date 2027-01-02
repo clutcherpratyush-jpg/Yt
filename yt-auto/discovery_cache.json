@@ -500,190 +500,6 @@
    ]
   }
  },
- "0bcc93ed44377dbf": {
-  "ts": 1798795094.0754433,
-  "date": "2027-01-01",
-  "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
-  "domain": "",
-  "main_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
-  "sub_topic": "",
-  "category_type": "",
-  "format_kind": "short",
-  "niche_top": [],
-  "category_top": [
-   {
-    "id": "ti-Jp0N4JNo",
-    "title": "How Cars, Games, and Blender Work Inside Your Gadget",
-    "description": "A tiny electron races through your device, turning code into realistic car crashes in Blender and games. Narration generated with AI text-to-speech. #Shorts",
-    "channel": "@Bytebeat",
-    "duration_s": 67,
-    "is_short": true,
-    "views": 11,
-    "likes": 0,
-    "comments": 0,
-    "vph": 0.1,
-    "eng_rate": 0.0,
-    "outperform": 0.05,
-    "score": 0.03
-   },
-   {
-    "id": "GG9kzfI8uoo",
-    "title": "How Cars, Video Games and Gadgets Actually Work",
-    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
-    "channel": "@Bytebeat",
-    "duration_s": 96,
-    "is_short": true,
-    "views": 2,
-    "likes": 1,
-    "comments": 0,
-    "vph": 0.0,
-    "eng_rate": 0.5,
-    "outperform": 0.01,
-    "score": 0.0
-   },
-   {
-    "id": "RmCa7j-9D5o",
-    "title": "How Cars, Video Games, 3D Graphics and Gadgets Work",
-    "description": "Discover how fluid dynamics math unites supercar radiators, Blender physics engines, and smartphone vapor chambers into one thermal engineering system. Narration generated with AI text-to-speech.",
-    "channel": "@Bytebeat",
-    "duration_s": 107,
-    "is_short": true,
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "vph": 0.0,
-    "eng_rate": 0.0,
-    "outperform": 0.0,
-    "score": 0.0
-   }
-  ],
-  "topic_top": [
-   {
-    "id": "ti-Jp0N4JNo",
-    "title": "How Cars, Games, and Blender Work Inside Your Gadget",
-    "description": "A tiny electron races through your device, turning code into realistic car crashes in Blender and games. Narration generated with AI text-to-speech. #Shorts",
-    "channel": "@Bytebeat",
-    "duration_s": 67,
-    "is_short": true,
-    "views": 11,
-    "likes": 0,
-    "comments": 0,
-    "vph": 0.1,
-    "eng_rate": 0.0,
-    "outperform": 0.05,
-    "score": 0.03
-   },
-   {
-    "id": "GG9kzfI8uoo",
-    "title": "How Cars, Video Games and Gadgets Actually Work",
-    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
-    "channel": "@Bytebeat",
-    "duration_s": 96,
-    "is_short": true,
-    "views": 2,
-    "likes": 1,
-    "comments": 0,
-    "vph": 0.0,
-    "eng_rate": 0.5,
-    "outperform": 0.01,
-    "score": 0.0
-   },
-   {
-    "id": "RmCa7j-9D5o",
-    "title": "How Cars, Video Games, 3D Graphics and Gadgets Work",
-    "description": "Discover how fluid dynamics math unites supercar radiators, Blender physics engines, and smartphone vapor chambers into one thermal engineering system. Narration generated with AI text-to-speech.",
-    "channel": "@Bytebeat",
-    "duration_s": 107,
-    "is_short": true,
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "vph": 0.0,
-    "eng_rate": 0.0,
-    "outperform": 0.0,
-    "score": 0.0
-   }
-  ],
-  "winners": [
-   {
-    "id": "ti-Jp0N4JNo",
-    "title": "How Cars, Games, and Blender Work Inside Your Gadget",
-    "description": "A tiny electron races through your device, turning code into realistic car crashes in Blender and games. Narration generated with AI text-to-speech. #Shorts",
-    "channel": "@Bytebeat",
-    "duration_s": 67,
-    "is_short": true,
-    "views": 11,
-    "likes": 0,
-    "comments": 0,
-    "vph": 0.1,
-    "eng_rate": 0.0,
-    "outperform": 0.05,
-    "score": 0.03
-   },
-   {
-    "id": "GG9kzfI8uoo",
-    "title": "How Cars, Video Games and Gadgets Actually Work",
-    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
-    "channel": "@Bytebeat",
-    "duration_s": 96,
-    "is_short": true,
-    "views": 2,
-    "likes": 1,
-    "comments": 0,
-    "vph": 0.0,
-    "eng_rate": 0.5,
-    "outperform": 0.01,
-    "score": 0.0
-   },
-   {
-    "id": "RmCa7j-9D5o",
-    "title": "How Cars, Video Games, 3D Graphics and Gadgets Work",
-    "description": "Discover how fluid dynamics math unites supercar radiators, Blender physics engines, and smartphone vapor chambers into one thermal engineering system. Narration generated with AI text-to-speech.",
-    "channel": "@Bytebeat",
-    "duration_s": 107,
-    "is_short": true,
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "vph": 0.0,
-    "eng_rate": 0.0,
-    "outperform": 0.0,
-    "score": 0.0
-   }
-  ],
-  "weak": [],
-  "synthesis": {
-   "niche_themes": [
-    "Bridging real-world vehicle physics with digital simulation",
-    "Microscopic journeys of electrons powering high-end rendering",
-    "Unifying hardware gadgets with software physics engines"
-   ],
-   "category_themes": [
-    "Narrative-driven exploration of hardware and software synergy",
-    "Dramatic pacing connecting microscopic components to massive physical events",
-    "Storytelling through the invisible math uniting cars, games, and 3D art"
-   ],
-   "youtube_ideas": [
-    "A tiny electron races through your device turning code into realistic crashes",
-    "How tiny MOSFET transistors drive real-time video games and car physics",
-    "How fluid dynamics math unites supercar radiators and Blender physics",
-    "Following a single frame from silicon transistor to final screen pixel"
-   ],
-   "viewer_questions": [
-    "How do video games and 3D software calculate physics so fast?",
-    "What connects a physical car engine to a smartphone processor?",
-    "How do electrons actually translate into visual motion on a screen?"
-   ],
-   "chosen_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
-   "unique_angle": "Follow the journey of a single pulse of electrical current as it splits its duties between heating a smartphone battery, calculating tire slip angles, and rendering vertex shaders. This narrative exposes the hidden computational choreography that lets a pocket gadget simulate a hypercar drift in real-time.",
-   "why_different": "It focuses on the simultaneous multitasking of silicon during an active simulation rather than just explaining isolated physics math or generic ray tracing. (Angle shifted to avoid past overlap.)",
-   "avoid_patterns": [
-    "Generic explanations of ray tracing or polygons",
-    "Reusing the Pacejka tire friction or LiDAR scanning angles",
-    "Listing hardware specs without a cohesive narrative thread"
-   ]
-  }
- },
  "c7bca449cb0495d4": {
   "ts": 1798881127.3088799,
   "date": "2027-01-02",
@@ -865,6 +681,188 @@
     "Generic explanations of basic GPU render pipelines without a clear historical story arc",
     "Re-using tired topics like tire friction algorithms (Pacejka model) or basic ray tracing",
     "Over-explaining basic transistor logic instead of focusing on mesh physics deformation math"
+   ]
+  }
+ },
+ "0bcc93ed44377dbf": {
+  "ts": 1798891011.777485,
+  "date": "2027-01-02",
+  "niche": "how cars, video games, 3D graphics (Blender) and gadgets work",
+  "domain": "",
+  "main_topic": "how cars, video games, 3D graphics (Blender) and gadgets work",
+  "sub_topic": "",
+  "category_type": "",
+  "format_kind": "short",
+  "niche_top": [],
+  "category_top": [
+   {
+    "id": "ti-Jp0N4JNo",
+    "title": "How Cars, Games, and Blender Work Inside Your Gadget",
+    "description": "A tiny electron races through your device, turning code into realistic car crashes in Blender and games. Narration generated with AI text-to-speech. #Shorts",
+    "channel": "@Bytebeat",
+    "duration_s": 67,
+    "is_short": true,
+    "views": 11,
+    "likes": 0,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.0,
+    "outperform": 0.05,
+    "score": 0.03
+   },
+   {
+    "id": "GG9kzfI8uoo",
+    "title": "How Cars, Video Games and Gadgets Actually Work",
+    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 96,
+    "is_short": true,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.5,
+    "outperform": 0.01,
+    "score": 0.0
+   },
+   {
+    "id": "RmCa7j-9D5o",
+    "title": "How Cars, Video Games, 3D Graphics and Gadgets Work",
+    "description": "Discover how fluid dynamics math unites supercar radiators, Blender physics engines, and smartphone vapor chambers into one thermal engineering system. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 107,
+    "is_short": true,
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.0,
+    "outperform": 0.0,
+    "score": 0.0
+   }
+  ],
+  "topic_top": [
+   {
+    "id": "ti-Jp0N4JNo",
+    "title": "How Cars, Games, and Blender Work Inside Your Gadget",
+    "description": "A tiny electron races through your device, turning code into realistic car crashes in Blender and games. Narration generated with AI text-to-speech. #Shorts",
+    "channel": "@Bytebeat",
+    "duration_s": 67,
+    "is_short": true,
+    "views": 11,
+    "likes": 0,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.0,
+    "outperform": 0.05,
+    "score": 0.03
+   },
+   {
+    "id": "GG9kzfI8uoo",
+    "title": "How Cars, Video Games and Gadgets Actually Work",
+    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 96,
+    "is_short": true,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.5,
+    "outperform": 0.01,
+    "score": 0.0
+   },
+   {
+    "id": "RmCa7j-9D5o",
+    "title": "How Cars, Video Games, 3D Graphics and Gadgets Work",
+    "description": "Discover how fluid dynamics math unites supercar radiators, Blender physics engines, and smartphone vapor chambers into one thermal engineering system. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 107,
+    "is_short": true,
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.0,
+    "outperform": 0.0,
+    "score": 0.0
+   }
+  ],
+  "winners": [
+   {
+    "id": "ti-Jp0N4JNo",
+    "title": "How Cars, Games, and Blender Work Inside Your Gadget",
+    "description": "A tiny electron races through your device, turning code into realistic car crashes in Blender and games. Narration generated with AI text-to-speech. #Shorts",
+    "channel": "@Bytebeat",
+    "duration_s": 67,
+    "is_short": true,
+    "views": 11,
+    "likes": 0,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.0,
+    "outperform": 0.05,
+    "score": 0.03
+   },
+   {
+    "id": "GG9kzfI8uoo",
+    "title": "How Cars, Video Games and Gadgets Actually Work",
+    "description": "Discover how tiny MOSFET transistors and powerful Intel microprocessors drive real-time video games, car physics, and 3D Blender graphics. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 96,
+    "is_short": true,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.5,
+    "outperform": 0.01,
+    "score": 0.0
+   },
+   {
+    "id": "RmCa7j-9D5o",
+    "title": "How Cars, Video Games, 3D Graphics and Gadgets Work",
+    "description": "Discover how fluid dynamics math unites supercar radiators, Blender physics engines, and smartphone vapor chambers into one thermal engineering system. Narration generated with AI text-to-speech.",
+    "channel": "@Bytebeat",
+    "duration_s": 107,
+    "is_short": true,
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "vph": 0.0,
+    "eng_rate": 0.0,
+    "outperform": 0.0,
+    "score": 0.0
+   }
+  ],
+  "weak": [],
+  "synthesis": {
+   "niche_themes": [
+    "Narrative journeys following micro-level physical events into macro-scale digital visuals",
+    "Deep-dive technical stories bridging physical automotive engineering with real-time rendering code"
+   ],
+   "category_themes": [
+    "Personifying physical phenomena (e.g., light rays or photons) traveling through digital pipelines",
+    "Comparing analog optical glass manufacturing with Blender shader path-tracing",
+    "Tracing the history of ray tracing math from offline Hollywood renders to handheld gaming hardware"
+   ],
+   "youtube_ideas": [
+    "How light bounciness creates photorealism in modern open-world driving games",
+    "The journey of a single photon through a supercar headlight assembly into a camera lens",
+    "Why rendering glass and chrome reflections in Blender takes billions of calculations per second",
+    "How modern smartphone chips fit dedicated ray-tracing hardware into pocket devices"
+   ],
+   "viewer_questions": [
+    "Why do car headlights look so hard to render realistically in video games?",
+    "How do modern mobile chips calculate light reflections in real time without overheating?"
+   ],
+   "chosen_topic": "How Cars, Video Games, 3D Graphics (Blender) and Gadgets Work | Sub-Topic: Ray-Traced Light Refraction & Photon Physics",
+   "unique_angle": "Follow the dramatic story of a single photon as it shoots through a real supercar's custom glass headlight lens, gets calculated mathematically inside Blender's Cycles engine, and ultimately gets simulated in nanoseconds by hardware RT cores inside handheld gaming gadgets. This narrative unveils how real-world optical glass dynamics inspired the exact algorithms that allow modern video games to render realistic chrome, shadows, and reflections on the go.",
+   "why_different": "Unlike past videos that focused on tire friction, LiDAR scanning, force feedback, or fluid cooling, this focus zeroes in strictly on optical photon paths and hardware-accelerated ray tracing math across real cars, Blender, and mobile GPUs.",
+   "avoid_patterns": [
+    "Generic surface-level high school physics explanations without linking to real-time game engines",
+    "Overusing basic clickbait tropes like 'Your phone is secretly a supercomputer'",
+    "Repeating previously used topics such as tire friction formulas, force feedback telemetry, or engine sound synthesis"
    ]
   }
  }
